@@ -46,3 +46,6 @@ Copied from the [FIRRTL Wiki](https://github.com/ucb-bar/firrtl/wiki/Submitting-
 * Feature addition should be accompanied with a suite of tests
 * Separate functional changes from style changes (make them two separate PR's)
 
+# Enforcing Best Practices
+* Configure your Github repo to have a protected master branch that requires a reviewer and status checks 
+  [Github Docs](https://help.github.com/articles/configuring-protected-branches/)
