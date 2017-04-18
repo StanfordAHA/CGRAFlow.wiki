@@ -37,7 +37,7 @@ git push -u origin <your_branch>
 8) Open a pull request to your master branch with at least one reviewer **that is not you**. Include a link to the passing Travis build for the CGRAFlow ([example](https://travis-ci.org/StanfordAHA/CGRAFlow/builds/221014784)).
 9) Once approved, merge both open PRs.
 ##### TODOs
-Implement a script for steps 4
+Implement a script for steps 4-6
 
 # Pull Request Best Practices
 Stolen the [FIRRTL Wiki](https://github.com/ucb-bar/firrtl/wiki/Submitting-a-Pull-Request/8719dc910cf8570001c3e56d8d396365c9d35e38)
