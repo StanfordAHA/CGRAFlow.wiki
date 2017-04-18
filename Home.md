@@ -20,6 +20,15 @@ git checkout -b refactor/python-api
 2) Write a test (preferably more than one)
 3) Make the test(s) pass
 4) Create a branch on the CGRAFlow repository and bump the commit of your submodule to the HEAD of your branch.
+```bash
+# In your repospitory
+$ git rev-parse HEAD  # Prints the hash of the current commit
+9c410e5857a5469c93b84b6494e23cb5a42ea4fb
+$ cd path/to/CGRAFlow
+$ git pull
+$ cd <your_subproject>
+$ git checkout 9c410e5857a5469c93b84b6494e23cb5a42ea4fb
+```
 5) Open a pull request from this branch to the master branch of the CGRAFlow repository.
 6) Ensure that the Travis build passes. If it fails due to another project (i.e. you changed your API), notify them (github issues, slack, in person).  
   **NOTE:** They will need to follow these same steps, **except** they can use your existing branch on the CGRAFlow repository to bump their submodule commit.
