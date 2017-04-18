@@ -19,25 +19,23 @@ git checkout -b refactor/python-api
 ```
 2) Write a test (preferably more than one)
 3) Make the test(s) pass
-4) Create a branch on the CGRAFlow repository and bump the commit of your submodule to the HEAD of your branch.
+4) Create a branch on the CGRAFlow repository.
 ```bash
-# In your repospitory
-$ git rev-parse HEAD  # Prints the hash of the current commit
-9c410e5857a5469c93b84b6494e23cb5a42ea4fb
-$ cd path/to/CGRAFlow
-$ git checkout -b subproject/update
-$ git pull
-$ cd coreir
-$ git checkout 9c410e5857a5469c93b84b6494e23cb5a42ea4fb
-$ cd ..
-$ git commit -am "Bump <subproject> commit"
-$ git push -u origin subproject/update 
+git checkout -b <your_branch>
 ```
-5) Open a pull request from this branch to the master branch of the CGRAFlow repository.
-6) Ensure that the Travis build passes. If it fails due to another project (i.e. you changed your API), notify them (github issues, slack, in person).  
+5) Edit the Travis script to checkout your branch.
+```diff
+-  - git clone https://github.com/cdonovick/smt-pnr
++  - git clone -b <your_branch> https://github.com/cdonovick/smt-pnr
+```
+6) Push this branch to Github to trigger a Travis build.
+```bash
+$ git push -u origin <your_branch>
+```
+7) Ensure that the Travis build passes. If it fails due to another project (i.e. you changed your API), notify them (github issues, slack, in person).  
   **NOTE:** They will need to follow these same steps, **except** they can use your existing branch on the CGRAFlow repository to bump their submodule commit.
-7) Open a pull request to your master branch with at least one reviewer **that is not you**. Include a link to the pull request on the CGRAFlow repository with a passing Travis build.
-8) Once approved, merge both open PRs.
+8) Open a pull request to your master branch with at least one reviewer **that is not you**. Include a link to the pull request on the CGRAFlow repository with a passing Travis build.
+9) Once approved, merge both open PRs.
 
 ##### TODOs
 Implement a script for steps 4
