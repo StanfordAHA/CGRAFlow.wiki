@@ -18,7 +18,7 @@ git checkout -b bugfix/off-by-one-error
 git checkout -b refactor/python-api
 ```
 2) Write a test (preferably more than one)
-3) Make the test(s) pass
+3) Make the test(s) pass and push your changes to Github.
 4) Create a branch on the CGRAFlow repository.
 ```bash
 git checkout -b <your_branch>
