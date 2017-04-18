@@ -9,7 +9,7 @@
 If you merge changes into the master branch of one of the above repos, you are **directly responsible** for ensuring that the CGRAFlow Travis badge stays green.  If you introduced a bug in your changes, fix it. If you changed your API, delegate the responsibility to the appropriate project/team/individual.
 
 # Workflow
-How to sleep easy at night knowing that you didn't break the master branch.
+How to sleep easy at night knowing that you didn't break the master branch
 
 1) Create a branch for every new feature, bug fix, or refactor. Examples:
 ```bash
