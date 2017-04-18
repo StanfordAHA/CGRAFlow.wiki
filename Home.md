@@ -25,11 +25,13 @@ git checkout -b refactor/python-api
 $ git rev-parse HEAD  # Prints the hash of the current commit
 9c410e5857a5469c93b84b6494e23cb5a42ea4fb
 $ cd path/to/CGRAFlow
+$ git checkout -b subproject/update
 $ git pull
-$ cd <your_subproject>
+$ cd coreir
 $ git checkout 9c410e5857a5469c93b84b6494e23cb5a42ea4fb
 $ cd ..
 $ git commit -am "Bump <subproject> commit"
+$ git push -u origin subproject/update 
 ```
 5) Open a pull request from this branch to the master branch of the CGRAFlow repository.
 6) Ensure that the Travis build passes. If it fails due to another project (i.e. you changed your API), notify them (github issues, slack, in person).  
@@ -38,4 +40,4 @@ $ git commit -am "Bump <subproject> commit"
 8) Once approved, merge both open PRs.
 
 ##### TODOs
-Implement a script for steps 4, 5
+Implement a script for steps 4
