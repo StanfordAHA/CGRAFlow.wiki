@@ -30,12 +30,19 @@ git checkout -b <your_branch>
 ```
 6) Push this branch to Github to trigger a Travis build.
 ```bash
-$ git push -u origin <your_branch>
+git push -u origin <your_branch>
 ```
-7) Ensure that the Travis build passes. If it fails due to another project (i.e. you changed your API), notify them (github issues, slack, in person).  
-  **NOTE:** They will need to follow these same steps, **except** they can use your existing branch on the CGRAFlow repository to bump their submodule commit.
-8) Open a pull request to your master branch with at least one reviewer **that is not you**. Include a link to the pull request on the CGRAFlow repository with a passing Travis build.
+7) Ensure that the Travis build passes -- [link to branch build statuses](https://travis-ci.org/StanfordAHA/CGRAFlow/branches). If it fails due to another project (i.e. you changed your API), notify them (github issues, slack, in person).
+  **NOTE:** They will need to follow these same steps, **except** they should use your existing branch on the CGRAFlow repository (editing the script to checkout their new branch).
+8) Open a pull request to your master branch with at least one reviewer **that is not you**. Include a link to the passing Travis build for the CGRAFlow ([example](https://travis-ci.org/StanfordAHA/CGRAFlow/builds/221014784)).
 9) Once approved, merge both open PRs.
-
 ##### TODOs
 Implement a script for steps 4
+
+# Pull Request Best Practices
+Stolen the [FIRRTL Wiki](https://github.com/ucb-bar/firrtl/wiki/Submitting-a-Pull-Request/8719dc910cf8570001c3e56d8d396365c9d35e38)
+* Small PR => Easy to understand PR => Fast to review PR => Happy Reviewer :)
+* Bugfix should be accompanied with a corresponding test case demonstrating the bug (and it must pass).
+* Feature addition should be accompanied with a suite of tests
+* Separate functional changes from style changes (make them two separate PR's)
+
