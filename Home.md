@@ -28,6 +28,8 @@ $ cd path/to/CGRAFlow
 $ git pull
 $ cd <your_subproject>
 $ git checkout 9c410e5857a5469c93b84b6494e23cb5a42ea4fb
+$ cd ..
+$ git commit -am "Bump <subproject> commit"
 ```
 5) Open a pull request from this branch to the master branch of the CGRAFlow repository.
 6) Ensure that the Travis build passes. If it fails due to another project (i.e. you changed your API), notify them (github issues, slack, in person).  
