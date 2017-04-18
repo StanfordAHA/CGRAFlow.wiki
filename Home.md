@@ -40,7 +40,7 @@ git push -u origin <your_branch>
 Implement a script for steps 4-6
 
 # Pull Request Best Practices
-Stolen the [FIRRTL Wiki](https://github.com/ucb-bar/firrtl/wiki/Submitting-a-Pull-Request/8719dc910cf8570001c3e56d8d396365c9d35e38)
+Copied from the [FIRRTL Wiki](https://github.com/ucb-bar/firrtl/wiki/Submitting-a-Pull-Request/8719dc910cf8570001c3e56d8d396365c9d35e38)
 * Small PR => Easy to understand PR => Fast to review PR => Happy Reviewer :)
 * Bugfix should be accompanied with a corresponding test case demonstrating the bug (and it must pass).
 * Feature addition should be accompanied with a suite of tests
