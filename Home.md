@@ -22,6 +22,7 @@ a) In your local project, create a branch for every new feature, bug fix, or ref
 % git checkout -b refactor/python-api
 ```
 b) Write a test (preferably more than one)
+
 c) Make the test(s) pass and push your changes to Github.
 
 ## 2. Make sure your changes work globally in CGRAFlow
