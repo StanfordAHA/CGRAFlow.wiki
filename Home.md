@@ -57,6 +57,7 @@ d) Ensure that the Travis build passes [[click here for branch build statuses](h
 
 ## 3. File a pull request to finalize changes in master branch(es)
 a) Open a pull request to your master branch with at least one reviewer **that is not you**. Include a link to the passing Travis build for the CGRAFlow ([example](https://travis-ci.org/StanfordAHA/CGRAFlow/builds/221014784)).
+
 b) Once approved, you can delete the branch on CGRAFlow ([Github Interface](https://github.com/StanfordAHA/CGRAFlow/branches))
 
 [SR: Missing a couple of steps, yes?  When/how do you merge <your_local_branch> back into your local repository's master and restore the CGRAFlow travis script to use that again?]
