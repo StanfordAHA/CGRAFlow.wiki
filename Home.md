@@ -40,13 +40,13 @@ b) Edit the Travis script in <your_new_cgraflow_branch> to use your repository's
 ```
 
 <s>c) Push <your_new_cgraflow_branch> to Github to trigger a Travis build.</s>
-```bash
-git push
-```
+
+<s><tt>git push -u origin <your_branch></tt></s>
+
 
 c) Push the travis script to trigger a CGRAFlow build.
 ```bash
-git push -u origin <your_branch>
+git push
 ```
 
 
