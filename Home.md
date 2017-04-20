@@ -11,11 +11,15 @@ If you merge changes into the master branch of one of the above repos, you are *
 # Workflow
 How to sleep easy at night knowing that you didn't break the master branch
 
-1) Create a branch for every new feature, bug fix, or refactor. Examples:
+1) In your local project, create a branch for every new feature, bug fix, or refactor. Examples:
 ```bash
-git checkout -b feature/line-buffers
-git checkout -b bugfix/off-by-one-error
-git checkout -b refactor/python-api
+% git rev-parse --show-toplevel
+  /nobackup/steveri/github/CGRAGenerator
+
+
+% git checkout -b feature/line-buffers
+% git checkout -b bugfix/off-by-one-error
+% git checkout -b refactor/python-api
 ```
 2) Write a test (preferably more than one)
 3) Make the test(s) pass and push your changes to Github.
