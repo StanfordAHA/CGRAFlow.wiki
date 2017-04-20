@@ -31,17 +31,25 @@ a) Create a branch on the CGRAFlow repository.
 ```bash
 % git rev-parse --show-toplevel
   /nobackup/steveri/github/CGRAFlow
-% git checkout -b <your_branch>
+% git checkout -b <your_new_cgraflow_branch>
 ```
-b) Edit the Travis script to checkout your branch.
+b) Edit the Travis script in <your_new_cgraflow_branch> to use your repository's new branch.
 ```diff
 -  - git clone https://github.com/cdonovick/smt-pnr
-+  - git clone -b <your_branch> https://github.com/cdonovick/smt-pnr
++  - git clone -b refactor/python-api https://github.com/cdonovick/smt-pnr
 ```
-c) Push this branch to Github to trigger a Travis build.
+
+<s>c) Push <your_new_cgraflow_branch> to Github to trigger a Travis build.</s>
+```bash
+git push
+```
+
+c) Push the travis script to trigger a CGRAFlow build.
 ```bash
 git push -u origin <your_branch>
 ```
+
+
 d) Ensure that the Travis build passes [[click here for branch build statuses](https://travis-ci.org/StanfordAHA/CGRAFlow/branches)]. If it fails due to another project (i.e. you changed your API), notify them (github issues, slack, in person).
   **NOTE:** They will need to follow these same steps, **except** they should use your existing branch on the CGRAFlow repository (editing the script to checkout their new branch).
 
