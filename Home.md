@@ -12,7 +12,7 @@ If you merge changes into the master branch of one of the above repos, you are *
 How to sleep easy at night knowing that you didn't break the master branch
 
 ## 1. Implement changes local to your project
-a) In your local project, create a branch for every new feature, bug fix, or refactor. Examples:
+a) In your local project, create a branch <your_local_branch> for every new feature, bug fix, or refactor. Examples:
 ```bash
 % git rev-parse --show-toplevel
   /nobackup/steveri/github/CGRAGenerator
@@ -31,17 +31,19 @@ a) Create a branch on the CGRAFlow repository.
 ```bash
 % git rev-parse --show-toplevel
   /nobackup/steveri/github/CGRAFlow
-% git checkout -b <your_new_cgraflow_branch>
+% git checkout -b <your_cgraflow_branch>
 ```
-b) Edit the Travis script in <your_new_cgraflow_branch> to use your repository's new branch.
+b) Edit the Travis script in <your_cgraflow_branch> to use your repository's new branch <your_local_branch>.
 ```diff
 -  - git clone https://github.com/cdonovick/smt-pnr
 +  - git clone -b refactor/python-api https://github.com/cdonovick/smt-pnr
 ```
 
-<s>c) Push <your_new_cgraflow_branch> to Github to trigger a Travis build.</s>
+<s>c) Push <your_cgraflow_branch> to Github to trigger a Travis build.</s>
 
-<s><tt>git push -u origin <your_branch></tt></s>
+<s><tt>git push -u origin <your_cgraflow_branch></tt></s>
+
+[SR: That doesn't trigger a CGRAFlow build I think?  See below]
 
 
 c) Push the travis script to trigger a CGRAFlow build.
