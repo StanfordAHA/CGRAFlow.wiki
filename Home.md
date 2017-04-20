@@ -11,39 +11,42 @@ If you merge changes into the master branch of one of the above repos, you are *
 # Workflow
 How to sleep easy at night knowing that you didn't break the master branch
 
-## 1. Implement changes locally
-1) In your local project, create a branch for every new feature, bug fix, or refactor. Examples:
+## 1. Implement changes local to your project
+a) In your local project, create a branch for every new feature, bug fix, or refactor. Examples:
 ```bash
 % git rev-parse --show-toplevel
   /nobackup/steveri/github/CGRAGenerator
-
 
 % git checkout -b feature/line-buffers
 % git checkout -b bugfix/off-by-one-error
 % git checkout -b refactor/python-api
 ```
-2) Write a test (preferably more than one)
-3) Make the test(s) pass and push your changes to Github.
+b) Write a test (preferably more than one)
+c) Make the test(s) pass and push your changes to Github.
 
-## 2. Make sure your changes work in CGRAFlow
+## 2. Make sure your changes work globally in CGRAFlow
 
-4) Create a branch on the CGRAFlow repository.
+a) Create a branch on the CGRAFlow repository.
 ```bash
-git checkout -b <your_branch>
+% git rev-parse --show-toplevel
+  /nobackup/steveri/github/CGRAFlow
+% git checkout -b <your_branch>
 ```
-5) Edit the Travis script to checkout your branch.
+b) Edit the Travis script to checkout your branch.
 ```diff
 -  - git clone https://github.com/cdonovick/smt-pnr
 +  - git clone -b <your_branch> https://github.com/cdonovick/smt-pnr
 ```
-6) Push this branch to Github to trigger a Travis build.
+c) Push this branch to Github to trigger a Travis build.
 ```bash
 git push -u origin <your_branch>
 ```
-7) Ensure that the Travis build passes -- [link to branch build statuses](https://travis-ci.org/StanfordAHA/CGRAFlow/branches). If it fails due to another project (i.e. you changed your API), notify them (github issues, slack, in person).
+d) Ensure that the Travis build passes -- [link to branch build statuses](https://travis-ci.org/StanfordAHA/CGRAFlow/branches). If it fails due to another project (i.e. you changed your API), notify them (github issues, slack, in person).
   **NOTE:** They will need to follow these same steps, **except** they should use your existing branch on the CGRAFlow repository (editing the script to checkout their new branch).
-8) Open a pull request to your master branch with at least one reviewer **that is not you**. Include a link to the passing Travis build for the CGRAFlow ([example](https://travis-ci.org/StanfordAHA/CGRAFlow/builds/221014784)).
-9) Once approved, you can delete the branch on CGRAFlow ([Github Interface](https://github.com/StanfordAHA/CGRAFlow/branches))
+
+## 3. File a pull request to finalize changesin master branch(es)
+a) Open a pull request to your master branch with at least one reviewer **that is not you**. Include a link to the passing Travis build for the CGRAFlow ([example](https://travis-ci.org/StanfordAHA/CGRAFlow/builds/221014784)).
+b) Once approved, you can delete the branch on CGRAFlow ([Github Interface](https://github.com/StanfordAHA/CGRAFlow/branches))
 ##### TODOs
 Implement a script for steps 4-6
 
