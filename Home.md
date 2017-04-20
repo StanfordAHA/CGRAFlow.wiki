@@ -42,7 +42,7 @@ c) Push this branch to Github to trigger a Travis build.
 ```bash
 git push -u origin <your_branch>
 ```
-d) Ensure that the Travis build passes [[link to branch build statuses](https://travis-ci.org/StanfordAHA/CGRAFlow/branches)]. If it fails due to another project (i.e. you changed your API), notify them (github issues, slack, in person).
+d) Ensure that the Travis build passes [[click here for branch build statuses](https://travis-ci.org/StanfordAHA/CGRAFlow/branches)]. If it fails due to another project (i.e. you changed your API), notify them (github issues, slack, in person).
   **NOTE:** They will need to follow these same steps, **except** they should use your existing branch on the CGRAFlow repository (editing the script to checkout their new branch).
 
 ## 3. File a pull request to finalize changesin master branch(es)
