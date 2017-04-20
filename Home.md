@@ -11,6 +11,7 @@ If you merge changes into the master branch of one of the above repos, you are *
 # Workflow
 How to sleep easy at night knowing that you didn't break the master branch
 
+## 1. Implement changes locally
 1) In your local project, create a branch for every new feature, bug fix, or refactor. Examples:
 ```bash
 % git rev-parse --show-toplevel
@@ -23,6 +24,9 @@ How to sleep easy at night knowing that you didn't break the master branch
 ```
 2) Write a test (preferably more than one)
 3) Make the test(s) pass and push your changes to Github.
+
+## 2. Make sure your changes work in CGRAFlow
+
 4) Create a branch on the CGRAFlow repository.
 ```bash
 git checkout -b <your_branch>
