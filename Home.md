@@ -12,7 +12,7 @@ If you merge changes into the master branch of one of the above repos, you are *
 How to sleep easy at night knowing that you didn't break the master branch
 
 ## 1. Implement changes local to your project
-a) In your local project, create a branch <your_local_branch> for every new feature, bug fix, or refactor. Examples:
+a) In your local project, create a branch `<your_local_branch>` for every new feature, bug fix, or refactor. Examples:
 ```bash
 % git rev-parse --show-toplevel
   /nobackup/steveri/github/CGRAGenerator
@@ -33,7 +33,7 @@ a) Create a branch on the CGRAFlow repository.
   /nobackup/steveri/github/CGRAFlow
 % git checkout -b <your_cgraflow_branch>
 ```
-b) Edit the Travis script in <your_cgraflow_branch> to use your repository's new branch <your_local_branch>.
+b) Edit the Travis script in `<your_cgraflow_branch>` to use your repository's new branch `<your_local_branch>`.
 ```diff
 -  - git clone https://github.com/cdonovick/smt-pnr
 +  - git clone -b refactor/python-api https://github.com/cdonovick/smt-pnr
@@ -45,12 +45,13 @@ git push -u origin <your_cgraflow_branch>
 ```
 
 d) Ensure that the Travis build passes [[click here for branch build statuses](https://travis-ci.org/StanfordAHA/CGRAFlow/branches)]. If it fails due to another project (i.e. you changed your API), notify them (github issues, slack, in person).
-  **NOTE:** They will need to follow these same steps, **except** they should use <your_cgraflow_branch> on the CGRAFlow repository (editing the script to checkout their new branch).
+  **NOTE:** They will need to follow these same steps, **except** they should use `<your_cgraflow_branch>` on the CGRAFlow repository (editing the script to checkout their new branch).
 
-## 3. File a pull request to finalize changes in master branch(es)
-a) Open a pull request to your master branch with at least one reviewer **that is not you**. Include a link to the passing Travis build for the CGRAFlow ([example](https://travis-ci.org/StanfordAHA/CGRAFlow/builds/221014784)).
+## 3. File a pull request to finalize your changes
 
-b) Once approved, you can merge <your_local_branch> back into your local repository's master and delete the branch on CGRAFlow ([Github Interface](https://github.com/StanfordAHA/CGRAFlow/branches)).
+a) Open a pull request [see link](https://help.github.com/articles/about-pull-requests) to merge `<your_local_branch>` back into your local repository's master.  Request at least one reviewer **that is not you**. Include a link to the passing Travis build for the CGRAFlow (example).
+
+b) Once the review is completed and the pull request approved, you (or one of the reviewers) can merge the pull request back into the master branch of your local repository [see link](https://help.github.com/articles/merging-a-pull-request/) and then delete `<your_local_branch>` as well as the no-longer-needed CGRAFlow branch `<your_cgraflow_branch>`.
 
 ##### TODOs
 Implement a script for steps 3a-3c
