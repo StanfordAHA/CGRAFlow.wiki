@@ -47,14 +47,14 @@ git push -u origin <your_cgraflow_branch>
 d) Ensure that the Travis build passes [[click here for branch build statuses](https://travis-ci.org/StanfordAHA/CGRAFlow/branches)]. If it fails due to another project (i.e. you changed your API), notify them (github issues, slack, in person).
   **NOTE:** They will need to follow these same steps, **except** they should use `<your_cgraflow_branch>` on the CGRAFlow repository (editing the script to checkout their new branch).
 
+##### TODOs
+Implement a script for steps 2a-c
+
 ## 3. File a pull request to finalize your changes
 
 a) Open a pull request [see link](https://help.github.com/articles/about-pull-requests) to merge `<your_local_branch>` back into your local repository's master.  Request at least one reviewer **that is not you**. Include a link to the passing Travis build for the CGRAFlow (example).
 
 b) Once the review is completed and the pull request approved, you (or one of the reviewers) can merge the pull request back into the master branch of your local repository [see link](https://help.github.com/articles/merging-a-pull-request/) and then delete `<your_local_branch>` as well as the no-longer-needed CGRAFlow branch `<your_cgraflow_branch>`.
-
-##### TODOs
-Implement a script for steps 3a-3c
 
 # Pull Request Best Practices
 Copied from the [FIRRTL Wiki](https://github.com/ucb-bar/firrtl/wiki/Submitting-a-Pull-Request/8719dc910cf8570001c3e56d8d396365c9d35e38)
