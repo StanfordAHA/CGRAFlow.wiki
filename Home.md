@@ -9,7 +9,7 @@
 # Directly Responsible Individual (You!)
 If you merge changes into the master branch of one of the above repos, you are **directly responsible** for ensuring that the CGRAFlow Travis badge stays green.  If your changes introduce a bug, fix it. If you changed your API, delegate the task to the appropriate project/team/individual. 
 
-**IMPORTANT**: Even though you may have delegated tasks to someone else, you are still responsible for keeping the flow green. That means you should not merge any changes until any issues you introduced have been resolved.
+**IMPORTANT**: Even though you may have delegated tasks to someone else, you are still responsible for keeping the flow green. That means you should not merge any of your changes until any issues have been resolved. That also means that you are the one responsible for ensuring that your delegated tasks are completed.
 
 # Workflow
 How to sleep easy at night knowing that you didn't break the master branch
