@@ -48,7 +48,8 @@ git push -u origin <your_cgraflow_branch>
 ```
 
 d) Ensure that the Travis build passes: [CGRAFlow Travis branch page](https://travis-ci.org/StanfordAHA/CGRAFlow/branches). If it fails due to another project (i.e. you changed your API), notify them (github issues, slack, in person).
-  **NOTE:** They will need to follow these same steps, **except** they should use `<your_cgraflow_branch>` on the CGRAFlow repository (editing the script to checkout their new branch). **TODO**: Clarify, this is confusing. If you are confused reading this, ask someone for clarification on the procedure.
+  **NOTE:** They will need to follow these same steps, **except** they should use `<your_cgraflow_branch>` on the CGRAFlow repository (editing the script to checkout their new branch).  
+  **TODO**: Clarify, this (step d) is confusing. If you are confused reading this, ask someone for clarification on the procedure.
 
 ##### TODOs
 Implement a script for steps 2a-c
