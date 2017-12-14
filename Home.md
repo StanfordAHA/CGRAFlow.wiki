@@ -1,6 +1,7 @@
 # Projects
 * [Halide_CoreIR](https://github.com/jeffsetter/Halide_CoreIR.git)
 * [CoreIR](https://github.com/rdaly525/coreir.git)
+* [pycoreir](https://github.com/leonardt/pycoreir)
 * [CGRAMapper](https://github.com/StanfordAHA/CGRAMapper.git)
 * [CGRAGenerator](https://github.com/StanfordAHA/CGRAGenerator.git)
 * [smt-pnr](https://github.com/cdonovick/smt-pnr)
