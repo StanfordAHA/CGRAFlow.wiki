@@ -14,7 +14,7 @@ If you merge changes into the master branch of one of the above repos, you are *
 # Workflow
 How to sleep easy at night knowing that you didn't break the master branch
 
-## 1. Implement changes local to your project
+## Step 1: Implement changes local to your project
 1. In your local project, create a branch `<your_local_branch>` for every new feature, bug fix, or refactor. 
   Examples:
   ```bash
@@ -29,7 +29,7 @@ How to sleep easy at night knowing that you didn't break the master branch
 
 3. Make the test(s) pass and push your changes to Github.
 
-## 2. Make sure your changes work globally in CGRAFlow
+## Step 2: Make sure your changes work globally in CGRAFlow
 
 1. Create a branch on the CGRAFlow repository.
 ```bash
@@ -55,7 +55,7 @@ git push -u origin <your_cgraflow_branch>
 ##### TODOs
 Implement a script for steps 2a-c
 
-## 3. File a pull request to finalize your changes
+## Step 3: File a pull request to finalize your changes
 
 1. Open a pull request [see link](https://help.github.com/articles/about-pull-requests) to merge `<your_local_branch>` back into your local repository's master.  Request at least one reviewer **that is not you**. Include a link to the passing Travis build for the CGRAFlow (example).
 
