@@ -3,7 +3,6 @@ Time/place: Gates 358, 1:30pm on Wednesdays.
 
 <b>Upcoming</b>
 <pre>
-5/23 Scheduler group issues (Kayvon/Pat)
 5/29 small groups
 6/06 CoreIR group presentation
 
@@ -53,4 +52,5 @@ mar 14: Christian: Formal testing, Lenny: Unit testing
 mar 21: small group meetings
 mar 28: spring break, no meeting
 apr  4: Peter Kogge talk
+may 23: 5/23 Scheduler group issues (Kayvon/Pat)
 </pre>
