@@ -22,6 +22,7 @@ CoreIR
 PnR
 </pre>
 
+'''Calendar'''
 <pre>
 % cal 4 2018 -A 2
 
@@ -35,9 +36,9 @@ Su Mo Tu We Th Fr Sa  Su Mo Tu We Th Fr Sa  Su Mo Tu We Th Fr Sa
 
 </pre>
 
-<pre>
 ---
-Past events:
+'''Past events:'''
+<pre>
 dec 07: ISTC Agile Annual Review at Intel
 jan 17: whole group meet, create goals and a schedule
 jan 24: small group meetings
