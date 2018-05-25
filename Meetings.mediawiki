@@ -1,0 +1,56 @@
+= Schedule: Spring 2017/2018 =
+
+We currently meet in Gates 358 at 1:30pm on Wednesdays.
+
+<b>Upcoming</b>
+<pre>
+5/23 Scheduler group issues (Kayvon/Pat)
+5/29 small groups
+6/06 CoreIR group presentation
+
+6/22 - 6/23 AHA retreat (friday afternoon + all day saturday )
+</pre>
+
+'''Next quarter: continue with group rotations'''
+<pre>
+PnR
+CGRA
+Formal/verification
+Halide
+Scheduler
+CoreIR
+PnR
+</pre>
+
+<pre>
+% cal 4 2018 -A 2
+
+       April                  May                   June          
+Su Mo Tu We Th Fr Sa  Su Mo Tu We Th Fr Sa  Su Mo Tu We Th Fr Sa  
+ 1  2  3  4  5  6  7         1  2  3  4  5                  1  2  
+ 8  9 10 11 12 13 14   6  7  8  9 10 11 12   3  4  5  6  7  8  9  
+15 16 17 18 19 20 21  13 14 15 16 17 18 19  10 11 12 13 14 15 16  
+22 23 24 25 26 27 28  20 21 22 23 24 25 26  17 18 19 20 21 22 23  
+29 30                 27 28 29 30 31        24 25 26 27 28 29 30  
+
+</pre>
+
+<pre>
+---
+Past events:
+dec 07: ISTC Agile Annual Review at Intel
+jan 17: whole group meet, create goals and a schedule
+jan 24: small group meetings
+jan 31: big group
+  - Ross coordinated discussion/presentation of global/stall signals
+  - testing infrastructure plan
+  - validation, stall, watchpoints;
+  - visualization
+feb 7: intel was present
+  - Xuan talked about machine learning in Halide
+mar 14: Intel was here, Hongbo Rong presented his work
+mar 14: Christian: Formal testing, Lenny: Unit testing
+mar 21: small group meetings
+mar 28: spring break, no meeting
+apr  4: Peter Kogge talk
+</pre>
