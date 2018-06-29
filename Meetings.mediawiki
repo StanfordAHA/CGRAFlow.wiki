@@ -21,6 +21,7 @@ PnR
 </pre>
 
 '''Calendar'''
+[https://registrar.stanford.edu/academic-calendar (link to Stanford Academic Calendar)]
 <pre>
 % cal 4 2018 -A 2
 
