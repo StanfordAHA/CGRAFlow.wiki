@@ -3,10 +3,9 @@ Time/place: Gates 358, 1:30pm on Wednesdays.
 
 <b>Upcoming</b>
 <pre>
-5/29 small groups
-6/06 CoreIR group presentation
-
-6/22 - 6/23 AHA retreat (friday afternoon + all day saturday )
+7/04 July Fourth holiday---no meeting
+7/05 (thu) Large group meeting (tentative)
+7/11 Continue with weekly meetings?
 </pre>
 
 '''Next quarter: continue with group rotations'''
@@ -35,8 +34,14 @@ Su Mo Tu We Th Fr Sa  Su Mo Tu We Th Fr Sa  Su Mo Tu We Th Fr Sa
 
 </pre>
 
----
-'''Past events:'''
+'''Past events - Spring 2018:'''
+<pre>
+5/29 small groups
+6/06 CoreIR group presentation
+6/22 - 6/23 AHA retreat (friday afternoon + all day saturday )
+</pre>
+
+'''Past events - further back:'''
 <pre>
 dec 07: ISTC Agile Annual Review at Intel
 jan 17: whole group meet, create goals and a schedule
