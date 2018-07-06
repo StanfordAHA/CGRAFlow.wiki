@@ -1,6 +1,5 @@
-==== Spring 2017/2018 ====
+==== Summer 2018 ====
 Time/place: Gates 358, 1:30pm on Wednesdays.
-
 <b>Upcoming</b>
 <pre>
 7/04 July Fourth holiday---no meeting
@@ -8,7 +7,8 @@ Time/place: Gates 358, 1:30pm on Wednesdays.
 7/11 Continue with weekly meetings?
 </pre>
 
-'''Next quarter: continue with group rotations'''
+
+'''Later(?): continue with group rotations'''
 <pre>
 PnR
 CGRA
