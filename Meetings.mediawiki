@@ -13,19 +13,11 @@ Time/place: Gates 358, 1:30pm on Wednesdays.
 </pre>
 
 
-'''Later(?): continue with group rotations'''
-<pre>
-PnR
-CGRA
-Formal/verification
-Halide
-Scheduler
-CoreIR
-PnR
-</pre>
 
 '''Calendar'''
+
 [https://registrar.stanford.edu/academic-calendar (link to Stanford Academic Calendar)]
+
 <pre>
 % cal 7 2018 -A 2
                             2018
@@ -64,3 +56,15 @@ mar 28: spring break, no meeting
 apr  4: Peter Kogge talk
 may 23: 5/23 Scheduler group issues (Kayvon/Pat)
 </pre>
+
+'''Later(?): continue with group rotations'''
+<pre>
+PnR
+CGRA
+Formal/verification
+Halide
+Scheduler
+CoreIR
+PnR
+</pre>
+
