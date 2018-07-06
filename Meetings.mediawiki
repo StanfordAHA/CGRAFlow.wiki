@@ -14,9 +14,7 @@ Time/place: Gates 358, 1:30pm on Wednesdays.
 
 
 
-'''Calendar'''
-
-[https://registrar.stanford.edu/academic-calendar Stanford Academic Calendar]
+[https://registrar.stanford.edu/academic-calendar Stanford Academic Calendar] https://registrar.stanford.edu/academic-calendar
 <pre>
 % cal 7 2018 -A 2
                             2018
