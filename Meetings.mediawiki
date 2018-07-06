@@ -2,9 +2,14 @@
 Time/place: Gates 358, 1:30pm on Wednesdays.
 <b>Upcoming</b>
 <pre>
-7/04 July Fourth holiday---no meeting
-7/05 (thu) Large group meeting?
-7/11 Continue with weekly meetings?
+7/11 Next gen gen discussion, with Raj, Pat and Mark, maybe Ofer will join 
+7/18 NO MEETING (DSSOC)
+7/25 NO MEETING (ERI summit)
+8/01 BIG MEETING w/affiliates - Halide->Verilog->FormalProof
+8/08 Small group meetings?
+8/15 Virtual tapeout, coordinated by Lenny?
+8/29 Ankita review 
+9/05 BIG MEETING w/affiliates - Steven Herbst fast analog simulation?
 </pre>
 
 
