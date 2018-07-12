@@ -7,11 +7,11 @@ Time/place: Gates 358, 1:30pm on Wednesdays.
 7/18 NO MEETING (DSSOC)
 7/25 NO MEETING (ERI summit)
 8/01 BIG MEETING w/affiliates - Halide->Verilog->FormalProof
-8/08 Small group meetings?
-8/15 Virtual tapeout, coordinated by Lenny?
-8/22 Small group meetings?
+8/08 Small group meetings
+8/15 Virtual tapeout, coordinated by Lenny
+8/22 Small group meetings
 8/29 Ankita coordinates next gen architecture review
-9/05 BIG MEETING w/affiliates - Steven Herbst fast analog simulation?
+9/05 BIG MEETING w/affiliates - Steven Herbst fast analog simulation
 </pre>
 
 
