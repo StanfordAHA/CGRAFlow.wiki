@@ -12,6 +12,7 @@ Time/place: Gates 358, 1:30pm on Wednesdays EXCEPT
 
 9/05 11am BIG MEETING w/affiliates - Steven Herbst fast analog simulation
 </pre>
+<!-- note: to work correctly, the reminder robot needs the above schedule to be framed by "Upcoming" and "\pre" -->
 
 
 <b>Calendars</b>
