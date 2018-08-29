@@ -4,10 +4,6 @@ Time/place: Gates 358, 1:30pm on Wednesdays EXCEPT
 
 <b>Upcoming</b>
 <pre>
-8/01 11am BIG MEETING w/affiliates - Halide->Verilog->FormalProof
-8/08 Small group meetings
-8/15 Virtual tapeout, coordinated by Lenny
-8/22 Small group meetings
 8/29 Ankita coordinates next gen architecture review
 -----
 9/05 11am BIG MEETING w/affiliates - Steven Herbst fast analog simulation
@@ -16,7 +12,11 @@ Time/place: Gates 358, 1:30pm on Wednesdays EXCEPT
 9/19 Halide compiler, coordinated by Kayvon
 9/26 Small group meetings
 -----
+10/3  Mac
+10/10 Small group meetings
 10/15 (Mon) Stanford/UCB Agile Hardware meeting at Intel Santa Clara
+10/17 Intel debrief, goal setting
+10/24 Small group meetings
 </pre>
 <!-- note: to work correctly, the reminder robot needs the above schedule to be framed by "Upcoming" and "\pre" -->
 
