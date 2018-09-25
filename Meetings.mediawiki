@@ -1,13 +1,9 @@
-==== Summer 2018 ====
-Time/place: Gates 358, 1:30pm on Wednesdays EXCEPT
-"BIG MEETINGs" with affiliates, first Wednesday of each month, begin at 11am and include lunch.
+==== Fall 2018 ====
+Time/place: Gates 304, 3pm on Wednesdays 
+<s>?EXCEPT "BIG MEETINGs" with affiliates, first Wednesday of each month, begin at ?11am? and ?include lunch.??</s>
 
 <b>Upcoming</b>
 <pre>
-9/12 Small group meetings
-9/19 Halide compiler, coordinated by Kayvon
-9/26 Small group meetings
------
 10/3  Michael McNamara, Adapt IP - "How High is High-Level Synthesis?"
 10/10 Small group meetings
 10/15 (Mon) Stanford/UCB Agile Hardware meeting at Intel Santa Clara
@@ -33,7 +29,7 @@ Su Mo Tu We Th Fr Sa  Su Mo Tu We Th Fr Sa  Su Mo Tu We Th Fr Sa
 (https://registrar.stanford.edu)/academic-calendar)
 
 
-==== Past events - Spring 2018 ====
+==== Past events - Spring/Summer 2018 ====
 <pre>
 5/29 small groups
 6/06 CoreIR group presentation
@@ -41,6 +37,10 @@ Su Mo Tu We Th Fr Sa  Su Mo Tu We Th Fr Sa  Su Mo Tu We Th Fr Sa
 7/11 Next gen gen discussion, with Raj, Pat and Mark, maybe Ofer will join 
 7/18 NO MEETING (DSSOC)
 7/25 NO MEETING (ERI summit)
+-----
+9/12 Small group meetings
+9/19 Halide compiler, coordinated by Kayvon
+9/26 Small group meetings
 </pre>
 
 '''Past events - further back:'''
