@@ -1,9 +1,11 @@
 ==== Fall 2018 ====
 Time/place: Gates 304, 3pm on Wednesdays 
-<s>?EXCEPT "BIG MEETINGs" with affiliates, first Wednesday of each month, begin at ?11am? and ?include lunch.??</s>
+* EXCEPT "BIG MEETINGs" with affiliates, first Wednesday of each month, begin at 11am and include lunch
+* EXCEPT Wed. 10/3, no "big meeting," we will meet at 3pm as usual
 
 <b>Upcoming</b>
 <pre>
+10/3  NOTE no big meeting this week, meet at 3pm as usual
 10/3  Michael McNamara, Adapt IP - "How High is High-Level Synthesis?"
 10/10 Small group meetings
 10/15 (Mon) Stanford/UCB Agile Hardware meeting at Intel Santa Clara
