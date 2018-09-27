@@ -7,7 +7,7 @@ Here is our tentative list of posters for the upcoming Intel meeting:
 | Lenny/Pat/Raj | Stanford | Magma - Python embedded hardware language | | |
 | Lenny/Pat/Raj | Stanford | Fault - Magma library for verification | | |
 | Makai/Christian/Clark | Stanford | Verification/CoSA | | |
-| David Durst | Stanford | Aetherling | | Tentative - Please note this is a working title and will change before the meeting. Therefore, please check with David before doing anything official with the title.
+| David Durst | Stanford | Aetherling | | Tentative - Please check with David for the final poster title.
 please check with David before  |
 | Steven Herbst | Stanford | Mixed Signal Emulation | | |
 | Xuan Yang | Stanford | ML flow | | |
