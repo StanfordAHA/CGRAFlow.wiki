@@ -1,3 +1,8 @@
+Note this document has been superceded by the following shared Google doc:
+
+https://docs.google.com/spreadsheets/d/1ITzPFgwxXYtGRzJXhe66Te2neuvF3o6zXdDp3p3SUQU/edit#gid=0
+
+<s>
 Here is our tentative list of posters for the upcoming Intel meeting:
 
 | Who   | School | What | Needs | Notes |
@@ -15,5 +20,6 @@ please check with David before  |
 | Ankita/Alex      | Stanford | Next-gen CGRA Architecture | | |
 
 Also Ankita says she is available to do a poster on space/time tradeoffs for virtual computing etc. if we want/need that...
+</s>
 
 
