@@ -9,7 +9,7 @@ Time/place: Gates 304, 3pm on Wednesdays
 10/15 (Mon) Stanford/UCB Agile Hardware meeting at Intel Santa Clara
 10/17 Intel debrief, goal setting
 10/24 Small group meetings
-10/31 Full tool-flow walkthrough (Steve Richardson)
+10/31 Full tool-flow walkthrough (Keyi Zhang)
 
 11/7  Big meeting: 11:00 Garnet/next-gen (Raj); afternoon: Makai (formal); Priyanka/Alex (physical design)
 11/14 Small group meetings
