@@ -5,16 +5,14 @@ Time/place: Gates 304, 3pm on Wednesdays
 
 <b>Upcoming</b>
 <pre>
-10/10 Small group meetings
-10/15 (Mon) Stanford/UCB Agile Hardware meeting at Intel Santa Clara
-10/17 Intel debrief, goal setting
-10/24 Small group meetings
-10/31 Full tool-flow walkthrough (Keyi Zhang)
-
-11/7  Big meeting: 11:00 Garnet/next-gen (Raj); afternoon: Makai (formal); Priyanka/Alex (physical design)
-11/14 Small group meetings
+11/7  Small group meetings
+11/14 Garnet (DAC paper - Raj and Alex)
 11/21 No meeting (Thanksgiving break)
-11/28 
+11/28 Big meeting: 11:00 Applications; afternoon: Makai (formal); Priyanka/Alex (physical design)
+
+12/5  Small group meetings
+12/12 TBD
+
 </pre>
 <!-- note: to work correctly, the reminder robot needs the above schedule to be framed by "Upcoming" and "\pre" -->
 
@@ -48,6 +46,11 @@ Su Mo Tu We Th Fr Sa  Su Mo Tu We Th Fr Sa  Su Mo Tu We Th Fr Sa
 9/19 Halide compiler, coordinated by Kayvon
 9/26 Small group meetings
 10/3  Michael McNamara, Adapt IP - "How High is High-Level Synthesis?"
+10/10 Small group meetings
+10/15 (Mon) Stanford/UCB Agile Hardware meeting at Intel Santa Clara
+10/17 Intel debrief, goal setting
+10/24 Small group meetings
+10/31 Full tool-flow walkthrough (Keyi Zhang)
 </pre>
 
 '''Past events - further back:'''
