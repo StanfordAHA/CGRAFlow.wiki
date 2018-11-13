@@ -1,17 +1,20 @@
 ==== Fall 2018 ====
 Time/place: Gates 304, 3pm on Wednesdays 
-* EXCEPT "BIG MEETINGs" with affiliates, first Wednesday of each month, begin at 11am and include lunch
-* EXCEPT Wed. 10/3, no "big meeting," we will meet at 3pm as usual
+* EXCEPT "BIG MEETINGs" with affiliates, usually on first Wednesday of each month, begin at 11am and include lunch
 
 <b>Upcoming</b>
 <pre>
-11/7  3pm Small group meetings
 11/14 3pm Garnet (DAC paper - Raj and Alex)
 11/21 No meeting (Thanksgiving break)
-11/28 11am Big meeting: 11:00 Applications; afternoon: Makai (formal); Priyanka/Alex (physical design)
+11/28 Big meeting: 11:00 Applications (Kayvon); afternoon: Makai (formal); Priyanka/Alex (physical design)
 
 12/5  3pm Small group meetings
-12/12 TBD
+12/12 HLS - Dillon
+12/19 Planning meeting
+12/26 No meetings
+
+1/2   No meetings
+1/9   Big meeting: TBD
 
 </pre>
 <!-- note: to work correctly, the reminder robot needs the above schedule to be framed by "Upcoming" and "\pre" -->
@@ -51,6 +54,8 @@ Su Mo Tu We Th Fr Sa  Su Mo Tu We Th Fr Sa  Su Mo Tu We Th Fr Sa
 10/17 Intel debrief, goal setting
 10/24 Small group meetings
 10/31 Full tool-flow walkthrough (Keyi Zhang)
+
+11/7  3pm Small group meetings
 </pre>
 
 '''Past events - further back:'''
