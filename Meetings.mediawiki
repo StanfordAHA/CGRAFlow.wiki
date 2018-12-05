@@ -4,10 +4,6 @@ Time/place: Gates 304, 3pm on Wednesdays
 
 <b>Upcoming</b>
 <pre>
-11/14 3pm Garnet (DAC paper - Raj and Alex)
-11/21 No meeting (Thanksgiving break)
-11/28 Big meeting: 11:00 Applications (Kayvon); afternoon: Makai (formal); Priyanka/Alex (physical design)
-
 12/5  3pm Small group meetings
 12/12 HLS - Dillon
 12/19 Issue review and planning
@@ -36,7 +32,7 @@ Su Mo Tu We Th Fr Sa  Su Mo Tu We Th Fr Sa  Su Mo Tu We Th Fr Sa
 (https://registrar.stanford.edu)/academic-calendar)
 
 
-==== Past events - Spring/Summer 2018 ====
+==== Past events - 2018 ====
 <pre>
 5/29 small groups
 6/06 CoreIR group presentation
@@ -56,6 +52,9 @@ Su Mo Tu We Th Fr Sa  Su Mo Tu We Th Fr Sa  Su Mo Tu We Th Fr Sa
 10/31 Full tool-flow walkthrough (Keyi Zhang)
 
 11/7  3pm Small group meetings
+11/14 3pm Garnet (DAC paper - Raj and Alex)
+11/21 No meeting (Thanksgiving break)
+11/28 Big meeting: 11:00 Applications (Kayvon); afternoon: Makai (formal); Priyanka/Alex (physical design)
 </pre>
 
 '''Past events - further back:'''
