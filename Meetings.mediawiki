@@ -10,7 +10,11 @@ Time/place: Gates 304, 3pm on Wednesdays
 12/26 No meetings
 
 1/2   No meetings
-1/9   Big meeting: TBD
+1/9   Big meeting: 11:00 DNN Flow (Xuan); afternoon: SMT-based PnR (Caleb); FSM using co-routines (Lenny)
+1/16  Small group meetings
+1/23  TBD
+1/30  Small group meetings
+
 
 </pre>
 <!-- note: to work correctly, the reminder robot needs the above schedule to be framed by "Upcoming" and "\pre" -->
