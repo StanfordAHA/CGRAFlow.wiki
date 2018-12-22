@@ -4,15 +4,10 @@ Time/place: Gates 304, 3pm on Wednesdays
 
 <b>Upcoming</b>
 <pre>
-12/5  3pm Small group meetings
-12/12 HLS - Dillon
-12/19 Issue review and planning
-12/26 No meetings
-
 1/2   No meetings
 1/9   Big meeting: 11:00 DNN Flow (Xuan); afternoon: SMT-based PnR (Caleb); FSM using co-routines (Lenny)
 1/16  Small group meetings
-1/23  TBD
+1/23  Group meeting: discussion of goals and plans
 1/30  Small group meetings
 
 
