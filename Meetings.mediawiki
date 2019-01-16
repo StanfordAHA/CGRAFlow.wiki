@@ -16,7 +16,6 @@ Time/place: Gates 304, 3pm on Wednesdays
 <b>Calendars</b>
 <pre>
 % cal 1 2019 -A 2
-                            2019
       January               February               March          
 Su Mo Tu We Th Fr Sa  Su Mo Tu We Th Fr Sa  Su Mo Tu We Th Fr Sa  
        1  2  3  4  5                  1  2                  1  2  
