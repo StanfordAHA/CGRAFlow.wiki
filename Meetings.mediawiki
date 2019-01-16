@@ -1,11 +1,9 @@
-==== Fall 2018 ====
+==== Winter 2019 ====
 Time/place: Gates 304, 3pm on Wednesdays
 * EXCEPT "BIG MEETINGs" with affiliates, usually on first Wednesday of each month, begin at 11am and include lunch
 
 <b>Upcoming</b>
 <pre>
-1/2   No meetings
-1/9   Big meeting: 11:00 DNN Flow (Xuan); afternoon: SMT-based PnR (Caleb); FSM using co-routines (Lenny)
 1/16  Small group meetings
 1/23  Group meeting: discussion of goals and plans
 1/30  Small group meetings
@@ -30,6 +28,11 @@ Su Mo Tu We Th Fr Sa  Su Mo Tu We Th Fr Sa  Su Mo Tu We Th Fr Sa
 [https://registrar.stanford.edu/academic-calendar Stanford Academic Calendar] 
 (https://registrar.stanford.edu)/academic-calendar)
 
+==== Past events - 2019 ====
+<pre>
+1/2   No meetings
+1/9   Big meeting: 11:00 DNN Flow (Xuan); afternoon: SMT-based PnR (Caleb); FSM using co-routines (Lenny)
+</pre>
 
 ==== Past events - 2018 ====
 <pre>
