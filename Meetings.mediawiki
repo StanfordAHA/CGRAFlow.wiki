@@ -8,6 +8,10 @@ Time/place: Gates 304, 3pm on Wednesdays
 1/23  Group meeting: discussion of goals and plans
 1/30  Small group meetings
 
+2/6   Big meeting: Zach/Max - chip results (15min) Keyi - interconnect design/PnR (45min); afternoon: Gideon - SoC; Taeyoung - second-level memory
+2/13  Group reports: Apps (Jeff); Peak/Mapper/PE (Ross)
+2/20  Small groups
+2/27  Group reports: Validation (Lenny); Garnet (Raj)
 
 </pre>
 <!-- note: to work correctly, the reminder robot needs the above schedule to be framed by "Upcoming" and "\pre" -->
