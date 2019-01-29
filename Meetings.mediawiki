@@ -4,11 +4,9 @@ Time/place: Gates 304, 3pm on Wednesdays
 
 <b>Upcoming</b>
 <pre>
-1/16  Small group meetings
-1/23  Group meeting: discussion of goals and plans
-1/30  Small group meetings
+1/30  ARM will be here to talk about IP
 
-2/6   Big meeting: Zach/Max - chip results (15min) Keyi - interconnect design/PnR (45min); afternoon: Gideon - SoC; Taeyoung - second-level memory
+2/6   Big meeting: Zach/Max - chip results (15min) Keyi - interconnect design/PnR (45min); afternoon: Gedeon - SoC; Taeyoung - second-level memory
 2/13  Group reports: Apps (Jeff); Peak/Mapper/PE (Ross)
 2/20  Small groups
 2/27  Group reports: Validation (Lenny); Garnet (Raj)
@@ -36,6 +34,8 @@ Su Mo Tu We Th Fr Sa  Su Mo Tu We Th Fr Sa  Su Mo Tu We Th Fr Sa
 <pre>
 1/2   No meetings
 1/9   Big meeting: 11:00 DNN Flow (Xuan); afternoon: SMT-based PnR (Caleb); FSM using co-routines (Lenny)
+1/16  Small group meetings
+1/23  Group meeting: discussion of goals and plans
 </pre>
 
 ==== Past events - 2018 ====
