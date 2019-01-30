@@ -1,3 +1,4 @@
+<pre>
 Teguh Notes (in org-mode as usual):
 
 * [2019-01-23] Winter Quarter Goals
@@ -133,3 +134,4 @@ For Discussion:
   power domains
 - generator in upf files
 
+</pre>
