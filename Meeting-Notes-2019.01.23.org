@@ -1,4 +1,3 @@
-<pre>
 Teguh Notes (in org-mode as usual):
 
 * [2019-01-23] Winter Quarter Goals
@@ -133,5 +132,3 @@ For Discussion:
 - mapper and pnr should be aware of power domain and signals crossing
   power domains
 - generator in upf files
-
-</pre>
