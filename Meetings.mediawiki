@@ -7,7 +7,7 @@ Time/place: Gates 304, 3pm on Wednesdays
 1/30  ARM will be here to talk about IP
 
 2/6   Big meeting: Zach/Max - chip results (15min) Keyi - interconnect design/PnR (45min); afternoon: Gedeon - SoC; Taeyoung - second-level memory
-2/13  Group reports: Apps (Jeff); Peak/Mapper/PE (Ross)
+2/13  Group reports: Apps/Compiler (Jeff,David); Peak/Mapper/PE (Ross)
 2/20  Small groups
 2/27  Group reports: Validation (Lenny); Garnet (Raj)
 
