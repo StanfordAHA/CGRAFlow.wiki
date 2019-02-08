@@ -62,7 +62,8 @@ Su Mo Tu We Th Fr Sa  Su Mo Tu We Th Fr Sa  Su Mo Tu We Th Fr Sa
 11/7  3pm Small group meetings
 11/14 3pm Garnet (DAC paper - Raj and Alex)
 11/21 No meeting (Thanksgiving break)
-11/28 Big meeting: 11:00 Applications (Kayvon); afternoon: Makai (formal); Priyanka/Alex (physical design)
+11/28 Big meeting: 11:00 Applications (Kayvon); afternoon: Makai (formal);
+      Priyanka/Alex (physical design)
 </pre>
 
 '''Past events - further back:'''
