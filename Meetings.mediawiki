@@ -6,7 +6,7 @@ Time/place: Gates 304, 3pm on Wednesdays
 <pre>
 2/27  Group reports: Validation (Lenny); Garnet (Raj)
 
-3/6   Big meeting: Tool Flow (); Fault (Lenny); HLS (Dillon)
+3/6   Big meeting: Tool Flow (Pat); Fault (Lenny); HLS (Dillon)
 3/13  Small groups
 3/20  Compiler (Jeff); Memory Tile (Max)
 3/27  No meeting (spring break)
