@@ -4,7 +4,6 @@ Time/place: Gates 304, 3pm on Wednesdays
 
 <b>Upcoming</b>
 <pre>
-3/13  Integration Hackathon
 3/20  Quarter review; Compiler (Jeff); Memory Tile (Max)
 3/27  No meeting (spring break)
 
@@ -42,6 +41,7 @@ Su Mo Tu We Th Fr Sa  Su Mo Tu We Th Fr Sa  Su Mo Tu We Th Fr Sa
 2/20  Small groups
 2/27  Group reports: Validation (Lenny); Garnet (Raj)
 3/6   Big meeting: Tool Flow (Pat); Fault (Lenny); HLS (Dillon)
+3/13  Integration Hackathon
 </pre>
 
 ==== Past events - 2018 ====
