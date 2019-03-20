@@ -7,6 +7,11 @@ Time/place: Gates 304, 3pm on Wednesdays
 3/20  Quarter review; Compiler (Jeff); Memory Tile (Max)
 3/27  No meeting (spring break)
 
+4/3   Validation and Testing hackathon
+4/10  SoC status report (Rick)
+4/18  DARPA site visit with industry affliates
+4/24  Small groups
+
 </pre>
 <!-- note: to work correctly, the reminder robot needs the above schedule to be framed by "Upcoming" and "\pre" -->
 
