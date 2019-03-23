@@ -4,12 +4,11 @@ Time/place: Gates 304, 3pm on Wednesdays
 
 <b>Upcoming</b>
 <pre>
-3/20  Quarter review; Compiler (Jeff); Memory Tile (Max)
 3/27  No meeting (spring break)
 
 4/3   Validation and Testing hackathon
 4/10  SoC status report (Rick)
-4/18  DARPA site visit with industry affliates
+4/18  9am DARPA site visit with industry affliates (AHA program review) 9am-130pm Gates 358
 4/24  Small groups
 
 </pre>
@@ -48,6 +47,7 @@ Su Mo Tu We Th Fr Sa  Su Mo Tu We Th Fr Sa  Su Mo Tu We Th Fr Sa
 2/27  Group reports: Validation (Lenny); Garnet (Raj)
 3/6   Big meeting: Tool Flow (Pat); Fault (Lenny); HLS (Dillon)
 3/13  Integration Hackathon
+3/20  Quarter review; Compiler (Jeff); Memory Tile (Max)
 </pre>
 
 ==== Past events - 2018 ====
