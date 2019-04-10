@@ -1,7 +1,8 @@
 ==== Winter 2019 ====
 Time/place: Gates 304, 3pm on Wednesdays
+<br/>NOTE April 18 meeting is on THURSDAY instead
 * EXCEPT "BIG MEETINGs" with affiliates, usually on first Wednesday of each month, begin at 11am and include lunch
-** April "big meeting" will be 4/18, beginning 9am in room 358
+** April "big meeting" will be THURSDAY 4/18, beginning 9am in room 358
 
 <b>Upcoming</b>
 <pre>
@@ -9,7 +10,7 @@ Time/place: Gates 304, 3pm on Wednesdays
 
 4/3   Validation and Testing hackathon
 4/10  SoC status report (Rick)
-4/18  9am DARPA site visit with industry affliates (AHA program review) 9am-130pm Gates 358
+4/18  THURSDAY 9am DARPA site visit with industry affliates (AHA program review) 9am-130pm Gates 358
 4/24  Small groups
 
 </pre>
