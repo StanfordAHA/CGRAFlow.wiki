@@ -4,7 +4,7 @@ Time/place: Gates 304, 3pm on Wednesdays
 
 <b>Upcoming</b>
 <pre>
-4/24  Small groups
+4/24  1. Quick status update from the whole group; then 2) disperse into small-group meetings.
 
 </pre>
 <!-- note: to work correctly, the reminder robot needs the above schedule to be framed by "Upcoming" and "\pre" -->
