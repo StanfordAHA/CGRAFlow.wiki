@@ -1,11 +1,14 @@
 ==== Winter 2019 ====
 Time/place: Gates 304, 3pm on Wednesdays
 * EXCEPT "BIG MEETINGs" with affiliates, usually on first Wednesday of each month, begin at 11am and include lunch
+* Note there will be no "big meeting" in May (originally was scheduled for May 1)
 
 <b>Upcoming</b>
 <pre>
 4/24  1. Quick status update from the whole group to clear outdated goals;
       2. disperse into small-group meetings.
+
+5/31-6/01 AHA Retreat in Asilomar
 
 </pre>
 <!-- note: to work correctly, the reminder robot needs the above schedule to be framed by "Upcoming" and "\pre" -->
