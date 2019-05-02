@@ -8,9 +8,9 @@ Time/place: Gates 304, 3pm on Wednesdays
 4/24  1. Quick status update from the whole group to clear outdated goals;
       2. disperse into small-group meetings.
 5/1  SoC: Overview of CGRA (Priyanka)
-5/8  SoC: Overview of architecture (Gideon)
-5/15 TBD
-5/22 TBD
+5/8  SoC: Power domains, memory, SoC RTL (Priyanka, Rick)
+5/15 SoC: Verification and Software (Rick)
+5/22 Tapeout checklist and testing strategy meeting
 5/29 Review plans for retreat
 
 5/31-6/01 AHA Retreat in Asilomar
