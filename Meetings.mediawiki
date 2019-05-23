@@ -7,10 +7,7 @@ Time/place: Gates 304, 3pm on Wednesdays
 <pre>
 
 5/8  SoC: Power domains, memory (Priyanka); Weekly scrum plan (Pat)
-5/15 SoC: RTL, Verification, Software (Rick)
-5/22 Tapeout strategy
-5/29 Review plans for retreat
-
+5/29 Tapeout strategy; finalize retreat plans
 5/31-6/01 AHA Retreat in Asilomar
 
 </pre>
@@ -58,6 +55,8 @@ Su Mo Tu We Th Fr Sa  Su Mo Tu We Th Fr Sa  Su Mo Tu We Th Fr Sa
 4/24  1. Quick status update from the whole group to clear outdated goals;
       2. disperse into small-group meetings.
 5/1  SoC: Overview of CGRA (Priyanka)
+5/15 SoC: RTL, Verification, Software (Rick)
+5/22 Review plans for retreat
 </pre>
 
 ==== Past events - 2018 ====
