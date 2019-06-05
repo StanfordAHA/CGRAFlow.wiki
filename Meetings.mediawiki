@@ -7,6 +7,7 @@ Time/place: Gates 304, 3pm on Wednesdays
 <pre>
 6/05 Tapeout status
 6/07-12 Finals week---do we meet?
+6/24 First day of Summer Quarter
 
 </pre>
 <!-- note: to work correctly, the reminder robot needs the above schedule to be framed by "Upcoming" and "\pre" -->
