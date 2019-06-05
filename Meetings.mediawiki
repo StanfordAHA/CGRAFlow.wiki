@@ -6,9 +6,6 @@ Time/place: Gates 304, 3pm on Wednesdays
 <b>Upcoming</b>
 <pre>
 6/05 Tapeout status
-5/8  SoC: Power domains, memory (Priyanka); Weekly scrum plan (Pat)
-5/29 Tapeout strategy; finalize retreat plans
-5/31-6/01 AHA Retreat in Asilomar
 
 </pre>
 <!-- note: to work correctly, the reminder robot needs the above schedule to be framed by "Upcoming" and "\pre" -->
@@ -57,6 +54,9 @@ Su Mo Tu We Th Fr Sa  Su Mo Tu We Th Fr Sa  Su Mo Tu We Th Fr Sa
 5/1  SoC: Overview of CGRA (Priyanka)
 5/15 SoC: RTL, Verification, Software (Rick)
 5/22 Review plans for retreat
+5/8  SoC: Power domains, memory (Priyanka); Weekly scrum plan (Pat)
+5/29 Tapeout strategy; finalize retreat plans
+5/31-6/01 AHA Retreat in Asilomar
 </pre>
 
 ==== Past events - 2018 ====
