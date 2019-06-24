@@ -8,7 +8,7 @@ Time/place: Gates 304, 3pm on Wednesdays
 6/12 Tapeout status
 6/19 Tapeout status
 6/26 Tapeout status
-7/03 ?
+7/03 Post-mortem / prep for big meeting next week
 7/10 Big meeting: Post-mortem, 11am-230pm, Room 358, inc. lunch
 
 </pre>
