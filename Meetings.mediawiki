@@ -1,7 +1,6 @@
 ==== Spring 2019 ====
 Time/place: Gates 304, 3pm on Wednesdays
 * EXCEPT MONTHLY "BIG MEETINGs" with affiliates, usually on first Wednesday of each month, begin at 11am and include lunch
-* Note there will be no monthly "big meeting" in June, per Eiko email.
 
 <b>Upcoming</b>
 <pre>
@@ -9,7 +8,8 @@ Time/place: Gates 304, 3pm on Wednesdays
 6/12 Tapeout status
 6/19 Tapeout status
 6/26 Tapeout status
-7/3  Big meeting: Post-mortem
+7/03 Post-mortem / prep for big meeting
+7/10 Big meeting: Post-mortem
 
 </pre>
 <!-- note: to work correctly, the reminder robot needs the above schedule to be framed by "Upcoming" and "\pre" -->
