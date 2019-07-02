@@ -4,10 +4,6 @@ Time/place: Gates 304, 3pm on Wednesdays
 
 <b>Upcoming</b>
 <pre>
-6/05 Tapeout status
-6/12 Tapeout status
-6/19 Tapeout status
-6/26 Tapeout status
 7/03 Post-mortem / prep for big meeting next week
 7/10 Big meeting: Post-mortem, 11am-230pm, Room 358, inc. lunch
 
@@ -60,6 +56,10 @@ Su Mo Tu We Th Fr Sa  Su Mo Tu We Th Fr Sa  Su Mo Tu We Th Fr Sa
 5/8  SoC: Power domains, memory (Priyanka); Weekly scrum plan (Pat)
 5/29 Tapeout strategy; finalize retreat plans
 5/31-6/01 AHA Retreat in Asilomar
+6/05 Tapeout status
+6/12 Tapeout status
+6/19 Tapeout status
+6/26 Tapeout status
 </pre>
 
 ==== Past events - 2018 ====
