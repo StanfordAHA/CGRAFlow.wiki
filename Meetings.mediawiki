@@ -4,9 +4,8 @@ Time/place: Gates 304, 3pm on Wednesdays
 
 <b>Upcoming</b>
 <pre>
-7/03 Post-mortem / prep for big meeting next week
-7/10 Big meeting: Post-mortem, 11am-230pm, Room 358, inc. lunch
-7/17 Feedback on HotChips presentation (Keyi)
+7/24 Goal-a-thon: catch up on goals and milestones
+7/31 Raj - plans for physical design through gemstone
 
 </pre>
 <!-- note: to work correctly, the reminder robot needs the above schedule to be framed by "Upcoming" and "\pre" -->
@@ -61,6 +60,9 @@ Su Mo Tu We Th Fr Sa  Su Mo Tu We Th Fr Sa  Su Mo Tu We Th Fr Sa
 6/12 Tapeout status
 6/19 Tapeout status
 6/26 Tapeout status
+7/03 Post-mortem / prep for big meeting next week
+7/10 Big meeting: Post-mortem, 11am-230pm, Room 358, inc. lunch
+7/17 Feedback on HotChips presentation (Keyi)
 </pre>
 
 ==== Past events - 2018 ====
