@@ -9,10 +9,13 @@ Time/place: Gates 304, 3pm on Wednesdays
 
 8/7  Small groups
 8/14 Magma and CoreIR: limitations and future directions - Lenny and Ross
+8/19-20 Hot Chips
 8/21 Small groups
 8/28 Full application execution on SoC-FPGA system - Gedeon and Teguh
 
 9/4  Big meeting: Unified image and vision hardware generator - Joey and Jeff
+9/9  Review at Intel
+9/17 ARM workshop
 
 </pre>
 <!-- note: to work correctly, the reminder robot needs the above schedule to be framed by "Upcoming" and "\pre" -->
