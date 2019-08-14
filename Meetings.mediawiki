@@ -4,10 +4,6 @@ Time/place: Gates 304, 3pm on Wednesdays
 
 <b>Upcoming</b>
 <pre>
-7/24 Goal-a-thon: catch up on goals and milestones
-7/31 Raj - plans for physical design through gemstone
-
-8/7  Small groups
 8/14 Magma and CoreIR: limitations and future directions - Lenny and Ross
 8/19-20 Hot Chips
 8/21 Small groups
@@ -74,6 +70,9 @@ Su Mo Tu We Th Fr Sa  Su Mo Tu We Th Fr Sa  Su Mo Tu We Th Fr Sa
 7/03 Post-mortem / prep for big meeting next week
 7/10 Big meeting: Post-mortem, 11am-230pm, Room 358, inc. lunch
 7/17 Feedback on HotChips presentation (Keyi)
+7/24 Goal-a-thon: catch up on goals and milestones
+7/31 Raj - plans for physical design through gemstone
+8/7  Small groups
 </pre>
 
 ==== Past events - 2018 ====
