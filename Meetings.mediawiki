@@ -11,12 +11,12 @@ Time/place: Gates 304, 3pm on Wednesdays
 TENTATIVE/PROPOSED NEW SCHEDULE FOR FALL
 11 Sep - Quick meeting about progress on milestones
 18 Sep - Full application flow (Teguh)
-25 Sep - Goal/milestone setting for Fall
+25 Sep - Test-driven development (Pat), goal/milestone setting for Fall
 02 Oct - Big meeting -- Aetherling (David), Validation (Clark/Lenny), Auto Mapper (Ross)
-09 Oct - Small groups
-16 Oct - Lake plan (Joey, Max, Keyi), physical design generator plan (Alex, Raj)
-23 Oct - Small groups
-30 Oct - PE exploration (Ross, Caleb, Nikhil), SoC Generator (Gedeon)
+09 Oct - Lake plan (Joey, Max, Keyi), physical design generator plan (Alex, Raj)
+16 Oct - Small groups
+23 Oct - PE exploration (Ross, Caleb, Nikhil), SoC Generator (Gedeon)
+30 Oct - Small groups
 06 Nov - Big meeting -- Lake, PE exploration, physical design generator
 13 Nov - Goals update
 20 Nov - Debug (Lenny, Keyi)
