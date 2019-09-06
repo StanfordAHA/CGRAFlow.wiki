@@ -5,11 +5,12 @@ Time/place: Gates 304, 3pm on Wednesdays
 <b>Upcoming</b>
 <pre>
 9/9  Review at Intel
-9/11 Full application execution on SoC-FPGA system - Gedeon and Teguh
+9/11 Progress on summer milestones
 9/17 ARM workshop
+9/18 Full application execution on SoC-FPGA system - Teguh and Gedeon
 
 TENTATIVE/PROPOSED NEW SCHEDULE FOR FALL
-11 Sep - Quick meeting about progress on milestones
+11 Sep - Progress on summer milestones
 18 Sep - Full application flow (Teguh)
 25 Sep - Test-driven development (Pat), goal/milestone setting for Fall
 02 Oct - Big meeting -- Aetherling (David), Validation (Clark/Lenny), Auto Mapper (Ross)
