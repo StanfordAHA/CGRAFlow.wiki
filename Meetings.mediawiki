@@ -4,12 +4,25 @@ Time/place: Gates 304, 3pm on Wednesdays
 
 <b>Upcoming</b>
 <pre>
-9/4  Big meeting, Unified image and vision hardware generator - Joey and Jeff
-     11:00am-1:30pm, rm 304 NOTE ROOM CHANGE
-
 9/9  Review at Intel
 9/11 Full application execution on SoC-FPGA system - Gedeon and Teguh
 9/17 ARM workshop
+
+TENTATIVE/PROPOSED NEW SCHEDULE FOR FALL
+11 Sep - Quick meeting about progress on milestones
+18 Sep - Full application flow (Teguh)
+25 Sep - Goal/milestone setting for Fall
+02 Oct - Big meeting -- Aetherling (David), Validation (Clark/Lenny), Auto Mapper (Ross)
+09 Oct - Small groups
+16 Oct - Lake plan (Joey, Max, Keyi), physical design generator plan (Alex, Raj)
+23 Oct - Small groups
+30 Oct - PE exploration (Ross, Caleb, Nikhil), SoC Generator (Gedeon)
+06 Nov - Big meeting -- Lake, PE exploration, physical design generator
+13 Nov - Goals update
+20 Nov - Debug (Lenny, Keyi)
+27 Nov - Thanksgiving
+04 Dec - Big meeting - Debug
+11 Dec - Quarter wrap-up
 
 </pre>
 <!-- note: to work correctly, the reminder robot needs the above schedule to be framed by "Upcoming" and "\pre" -->
@@ -74,6 +87,8 @@ Su Mo Tu We Th Fr Sa  Su Mo Tu We Th Fr Sa  Su Mo Tu We Th Fr Sa
 8/19-20 Hot Chips
 8/21 Small groups
 8/28 Reflections on Agile Hardware Center - Jeff Parkhurst, Intel
+9/4  Big meeting, Unified image and vision hardware generator - Joey and Jeff
+     11:00am-1:30pm, rm 304 NOTE ROOM CHANGE
 </pre>
 
 ==== Past events - 2018 ====
