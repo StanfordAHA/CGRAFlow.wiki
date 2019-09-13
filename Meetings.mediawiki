@@ -8,7 +8,6 @@ Time/place: Gates 304, 3pm on Wednesdays
 9/18 Full application execution on SoC-FPGA system - Teguh and Gedeon
 
 TENTATIVE/PROPOSED NEW SCHEDULE FOR FALL
-18 Sep - Full application flow (Teguh)
 25 Sep - Test-driven development (Pat), goal/milestone setting for Fall
 02 Oct - Big meeting -- Aetherling (David), Validation (Clark/Lenny), Auto Mapper (Ross)
 09 Oct - Lake plan (Joey, Max, Keyi), physical design generator plan (Alex, Raj)
