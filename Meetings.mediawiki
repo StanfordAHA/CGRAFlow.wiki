@@ -4,13 +4,10 @@ Time/place: Gates 304, 3pm on Wednesdays
 
 <b>Upcoming</b>
 <pre>
-9/9  Review at Intel
-9/11 Progress on summer milestones
 9/17 ARM workshop
 9/18 Full application execution on SoC-FPGA system - Teguh and Gedeon
 
 TENTATIVE/PROPOSED NEW SCHEDULE FOR FALL
-11 Sep - Progress on summer milestones
 18 Sep - Full application flow (Teguh)
 25 Sep - Test-driven development (Pat), goal/milestone setting for Fall
 02 Oct - Big meeting -- Aetherling (David), Validation (Clark/Lenny), Auto Mapper (Ross)
@@ -90,6 +87,8 @@ Su Mo Tu We Th Fr Sa  Su Mo Tu We Th Fr Sa  Su Mo Tu We Th Fr Sa
 8/28 Reflections on Agile Hardware Center - Jeff Parkhurst, Intel
 9/4  Big meeting, Unified image and vision hardware generator - Joey and Jeff
      11:00am-1:30pm, rm 304 NOTE ROOM CHANGE
+9/9  Review at Intel
+9/11 Progress on summer milestones
 </pre>
 
 ==== Past events - 2018 ====
