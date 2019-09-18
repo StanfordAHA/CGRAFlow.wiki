@@ -4,7 +4,7 @@ Time/place: Gates 304, 3pm on Wednesdays
 
 <b>Upcoming</b>
 <pre>
-9/17 (Tuesday) ARM workshop
+9/17 (Tuesday) ARM workshop in Austin TX
 9/18 Full application execution on SoC-FPGA system - Teguh and Gedeon
 
 TENTATIVE/PROPOSED NEW SCHEDULE FOR FALL
