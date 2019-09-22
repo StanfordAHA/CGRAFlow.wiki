@@ -4,9 +4,10 @@ Time/place: Gates 304, 3pm on Wednesdays
 
 <b>Upcoming</b>
 <pre>
-TENTATIVE/PROPOSED NEW SCHEDULE FOR FALL
 25 Sep - Test-driven development (Pat), goal/milestone setting for Fall
-02 Oct - Big meeting -- Aetherling (David), Validation (Clark/Lenny), Auto Mapper (Ross)
+02 Oct - No meeting, moved to Thursday 3 Oct, see below
+03 Oct - (THURSDAY) Big meeting, 1030am-1pm, Room 358:
+         Aetherling (David), Validation (Clark/Lenny), Auto Mapper (Ross)
 09 Oct - Lake plan (Joey, Max, Keyi), physical design generator plan (Alex, Raj)
 16 Oct - Small groups
 23 Oct - PE exploration (Ross, Caleb, Nikhil), SoC Generator (Gedeon)
