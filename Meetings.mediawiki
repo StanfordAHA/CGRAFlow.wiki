@@ -5,17 +5,19 @@ Time/place: Gates 304, 3pm on Wednesdays
 <b>Upcoming</b>
 <pre>
 25 Sep - Test-driven development (Pat), goal/milestone setting for Fall
-02 Oct - No meeting, moved to Thursday 3 Oct, see below
+02 Oct - No Wed. mtg, big Thu. mtg instead.
 03 Oct - (THURSDAY) Big meeting, 1030am-1pm, Room 358:
          Aetherling (David), Validation (Clark/Lenny), Auto Mapper (Ross)
 09 Oct - Lake plan (Joey, Max, Keyi), physical design generator plan (Alex, Raj)
 16 Oct - Small groups
 23 Oct - PE exploration (Ross, Caleb, Nikhil), SoC Generator (Gedeon)
 30 Oct - Small groups
+06 Nov - No Wed. mtg today, big Thu. mtg tomorrow instead.
 07 Nov - (THURSDAY) Big meeting - Lake, PE exploration, physical design generator
 13 Nov - Goals update
 20 Nov - Debug (Lenny, Keyi)
 27 Nov - Thanksgiving
+04 Nov - No Wed. mtg today, big Thu. mtg tomorrow instead.
 05 Dec - (THURSDAY) Big meeting - Debug
 11 Dec - Quarter wrap-up
 
