@@ -89,7 +89,7 @@ Su Mo Tu We Th Fr Sa  Su Mo Tu We Th Fr Sa  Su Mo Tu We Th Fr Sa
 25 Sep - Test-driven development (Pat), goal/milestone setting for Fall
 02 Oct - No Wed. mtg, big Thu. mtg instead.
 03 Oct - (THURSDAY) Big meeting, 1030am-1pm, Room 358:
-         Aetherling (David), Validation (Clark/Lenny), Auto Mapper (Ross)
+         Aetherling (David), Validation (Clark/Lenny), Fine Grain Power Domains (Ankita)
 </pre>
 
 ==== Past events - 2018 ====
