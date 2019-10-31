@@ -4,9 +4,6 @@ Time/place: Gates 304, 3pm on Wednesdays
 
 <b>Upcoming</b>
 <pre>
-09 Oct - Lake plan (Joey, Max, Keyi), physical design generator plan (Alex, Raj)
-16 Oct - Small groups
-23 Oct - PE exploration (Ross, Caleb, Nikhil), SoC Generator (Gedeon)
 30 Oct - Small groups
 06 Nov - No Wed. mtg today, big Thu. mtg tomorrow instead.
 07 Nov - (THURSDAY) Big meeting - Lake, PE exploration, physical design generator
@@ -90,6 +87,9 @@ Su Mo Tu We Th Fr Sa  Su Mo Tu We Th Fr Sa  Su Mo Tu We Th Fr Sa
 02 Oct - No Wed. mtg, big Thu. mtg instead.
 03 Oct - (THURSDAY) Big meeting, 1030am-1pm, Room 358:
          Aetherling (David), Validation (Clark/Lenny), Fine Grain Power Domains (Ankita)
+09 Oct - Lake plan (Joey, Max, Keyi), physical design generator plan (Alex, Raj)
+16 Oct - Small groups
+23 Oct - PE exploration (Ross, Caleb, Nikhil), SoC Generator (Gedeon)
 </pre>
 
 ==== Past events - 2018 ====
