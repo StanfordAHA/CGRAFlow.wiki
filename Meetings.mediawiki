@@ -4,16 +4,26 @@ Time/place: Gates 304, 3pm on Wednesdays
 
 <b>Upcoming</b>
 <pre>
+09 Oct - Lake plan (Joey, Max, Keyi), physical design generator plan (Alex, Raj)
+16 Oct - Small groups
+23 Oct - PE exploration (Ross, Caleb, Nikhil), SoC Generator (Gedeon)
 30 Oct - Small groups
-06 Nov - No Wed. mtg today, big Thu. mtg tomorrow instead.
-07 Nov - (THURSDAY) Big meeting - Lake, PE exploration, physical design generator
+06 Nov - No BIG MEETING this week, see SystemX on the 19th instead
 13 Nov - Goals update
+19 Nov - SystemX November Conference, see details below
 20 Nov - Debug (Lenny, Keyi)
 27 Nov - Thanksgiving
 04 Nov - No Wed. mtg today, big Thu. mtg tomorrow instead.
 05 Dec - (THURSDAY) Big meeting - Debug
 11 Dec - Quarter wrap-up
 
+  SystemX November Conference - Design Productivity section
+  Tuesday, Nov. 19th, 2019
+  Li Ka Shing Conference Center, Stanford - 2nd Floor
+    12:30 - 1:30  Focus Area Poster Session
+     1:30 - 4:30  Talks
+  The agenda is available at SystemX November Conf website.
+  (The agenda will be updated on this website if there is any change.)
 </pre>
 <!-- note: to work correctly, the reminder robot needs the above schedule to be framed by "Upcoming" and "\pre" -->
 
