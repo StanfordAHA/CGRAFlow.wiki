@@ -5,7 +5,7 @@ Time/place: Gates 304, 3pm on Wednesdays
 <b>Upcoming</b>
 <pre>
 06 Nov - No BIG MEETING this week, see SystemX on the 19th instead
-13 Nov - Goals update
+13 Nov - Repo organization - all repo owners should attend
 19 Nov - SystemX November Conference, see details below
 20 Nov - Debug (Lenny, Keyi)
 27 Nov - Thanksgiving
