@@ -4,10 +4,7 @@ Time/place: Gates 304, 3pm on Wednesdays
 
 <b>Upcoming</b>
 <pre>
-06 Nov - No BIG MEETING this week, see SystemX on the 19th instead
-13 Nov - Repo organization - all repo owners should attend
-19 Nov - SystemX November Conference, see details below
-20 Nov - Debug (Lenny, Keyi)
+20 Nov - Rick: Agile practices in commercial chip design
 27 Nov - Thanksgiving
 04 Nov - No Wed. mtg today, big Thu. mtg tomorrow instead.
 05 Dec - (THURSDAY) Big meeting - Debug
@@ -97,6 +94,9 @@ Su Mo Tu We Th Fr Sa  Su Mo Tu We Th Fr Sa  Su Mo Tu We Th Fr Sa
 16 Oct - Small groups
 23 Oct - PE exploration (Ross, Caleb, Nikhil), SoC Generator (Gedeon)
 30 Oct - Small groups
+06 Nov - No BIG MEETING this week, see SystemX on the 19th instead
+13 Nov - Repo organization - all repo owners should attend
+19 Nov - SystemX November Conference, see details below
 </pre>
 
 ==== Past events - 2018 ====
