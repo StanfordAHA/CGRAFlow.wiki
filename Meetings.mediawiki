@@ -4,9 +4,6 @@ Time/place: Gates 304, 3pm on Wednesdays
 
 <b>Upcoming</b>
 <pre>
-20 Nov - Rick: Agile practices in commercial chip design
-27 Nov - Thanksgiving
-04 Nov - No Wed. mtg today, big Thu. mtg tomorrow instead.
 05 Dec - (THURSDAY) Big meeting - Debug
 11 Dec - Quarter wrap-up
 
@@ -97,6 +94,8 @@ Su Mo Tu We Th Fr Sa  Su Mo Tu We Th Fr Sa  Su Mo Tu We Th Fr Sa
 06 Nov - No BIG MEETING this week, see SystemX on the 19th instead
 13 Nov - Repo organization - all repo owners should attend
 19 Nov - SystemX November Conference, see details below
+20 Nov - Rick: Agile practices in commercial chip design
+27 Nov - Thanksgiving
 </pre>
 
 ==== Past events - 2018 ====
