@@ -1,19 +1,12 @@
-==== Summer 2019 ====
-Time/place: Gates 304, 3pm on Wednesdays
+==== Winter 2019 ====
+Beginning in January, our meeting time will change to 1:30 instead of 3.
+
+Time/place: Gates 304, 1:30pm on Wednesdays
 * EXCEPT MONTHLY "BIG MEETINGs" with affiliates, usually on first Wednesday of each month, begin at 11am and include lunch
 
 <b>Upcoming</b>
 <pre>
-05 Dec - (THURSDAY) Big meeting - Debug
-11 Dec - Quarter wrap-up
-
-  SystemX November Conference - Design Productivity section
-  Tuesday, Nov. 19th, 2019
-  Li Ka Shing Conference Center, Stanford - 2nd Floor
-    12:30 - 1:30  Focus Area Poster Session
-     1:30 - 4:30  Talks
-  The agenda is available at SystemX November Conf website.
-  (The agenda will be updated on this website if there is any change.)
+08 Jan - Quarter kickoff / goal setting, please be prepared
 </pre>
 <!-- note: to work correctly, the reminder robot needs the above schedule to be framed by "Upcoming" and "\pre" -->
 
@@ -96,6 +89,16 @@ Su Mo Tu We Th Fr Sa  Su Mo Tu We Th Fr Sa  Su Mo Tu We Th Fr Sa
 19 Nov - SystemX November Conference, see details below
 20 Nov - Rick: Agile practices in commercial chip design
 27 Nov - Thanksgiving
+05 Dec - (THURSDAY) Big meeting - Debug
+11 Dec - Quarter wrap-up
+
+  SystemX November Conference - Design Productivity section
+  Tuesday, Nov. 19th, 2019
+  Li Ka Shing Conference Center, Stanford - 2nd Floor
+    12:30 - 1:30  Focus Area Poster Session
+     1:30 - 4:30  Talks
+  The agenda is available at SystemX November Conf website.
+  (The agenda will be updated on this website if there is any change.)
 </pre>
 
 ==== Past events - 2018 ====
