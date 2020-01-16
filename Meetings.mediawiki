@@ -1,13 +1,18 @@
-==== Winter 2019 ====
-Time/place: Gates 304, 1:30pm on Wednesdays
+==== Winter 2020 ====
+Time/place: Gates 358, 1:30pm on Wednesdays
 NOTE: Beginning in January, our meeting time has changed to 1:30 instead of 3.
 
-* EXCEPT MONTHLY "BIG MEETINGs" with affiliates, usually on first Wednesday of each month, begin at 11am and include lunch
+* EXCEPT MONTHLY "BIG MEETINGs" with affiliates, usually on first Thursday of each month, beginning at 10:30am and including lunch
 
 <b>Upcoming</b>
 <pre>
-08 Jan - Quarter kickoff / goal setting, please be prepared
-09 Jan (thu) - Monthly big meeting 1030-1230 in room 358
+15 Jan - Quarter kickoff / goal setting, please be prepared
+22 Jan - Small group meetings
+29 Jan - Polyhedral analysis - Dillon
+6 Feb - Aetherling - David
+12 Feb - TBA
+19 Feb - Validation Plan - Nestan
+
 </pre>
 <!-- note: to work correctly, the reminder robot needs the above schedule to be framed by "Upcoming" and "\pre" -->
 
