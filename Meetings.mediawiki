@@ -6,13 +6,17 @@ NOTE: Beginning in January, our meeting time has changed to 1:30 instead of 3.
 
 <b>Upcoming</b>
 <pre>
-15 Jan - Quarter kickoff / goal setting, please be prepared
-22 Jan - Small group meetings
 29 Jan - Polyhedral analysis - Dillon
-6 Feb - Aetherling - David
-12 Feb - TBA
+6 Feb - Big meeting: Aetherling - David, AQED Memory Tile case study - Clark
+12 Feb - Lake - Joey
 19 Feb - Validation Plan - Nestan
-
+26 Feb - PE automapper/DSE - Ross, Jackson
+5 Mar - Big meeting: Cosa2 - Makai; Applications - Kayvon
+11 Mar - Garnet Flow - Teguh
+18 Mar - SOC generator - Gedeon, Raj
+25 Mar - break
+1 Apr - goals
+9 Apr - Big meeting: Lake - Joey; DSE - Jackson
 </pre>
 <!-- note: to work correctly, the reminder robot needs the above schedule to be framed by "Upcoming" and "\pre" -->
 
