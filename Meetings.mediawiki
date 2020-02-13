@@ -6,9 +6,6 @@ NOTE: Beginning in January, our meeting time has changed to 1:30 instead of 3.
 
 <b>Upcoming</b>
 <pre>
-29 Jan - Polyhedral analysis - Dillon
-6 Feb - Big meeting: Aetherling - David, AQED Memory Tile case study - Clark
-12 Feb - Lake - Joey
 19 Feb - Validation Plan - Nestan
 26 Feb - PE automapper/DSE - Ross, Jackson
 5 Mar - Big meeting: Cosa2 - Makai; Applications - Kayvon
@@ -35,6 +32,11 @@ Su Mo Tu We Th Fr Sa  Su Mo Tu We Th Fr Sa  Su Mo Tu We Th Fr Sa
 
 [https://registrar.stanford.edu/academic-calendar Stanford Academic Calendar] 
 (https://registrar.stanford.edu)/academic-calendar)
+
+==== Past events - 2020 ====
+29 Jan - Polyhedral analysis - Dillon
+6 Feb - Big meeting: Aetherling - David, AQED Memory Tile case study - Clark
+12 Feb - Lake - Joey
 
 ==== Past events - 2019 ====
 <pre>
