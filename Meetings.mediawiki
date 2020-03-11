@@ -6,9 +6,6 @@ NOTE: Beginning in January, our meeting time has changed to 1:30 instead of 3.
 
 <b>Upcoming</b>
 <pre>
-19 Feb - Validation Plan - Nestan
-26 Feb - PE automapper/DSE - Ross, Jackson
-5 Mar - Big meeting: Cosa2 - Makai; Applications - Kayvon
 11 Mar - Garnet Flow - Teguh
 18 Mar - SOC generator - Gedeon, Raj
 25 Mar - break
@@ -37,6 +34,9 @@ Su Mo Tu We Th Fr Sa  Su Mo Tu We Th Fr Sa  Su Mo Tu We Th Fr Sa
 29 Jan - Polyhedral analysis - Dillon
 6 Feb - Big meeting: Aetherling - David, AQED Memory Tile case study - Clark
 12 Feb - Lake - Joey
+19 Feb - Validation Plan - Nestan
+26 Feb - PE automapper/DSE - Ross, Jackson
+5 Mar - Big meeting: Cosa2 - Makai; Applications - Kayvon
 
 ==== Past events - 2019 ====
 <pre>
