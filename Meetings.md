@@ -13,8 +13,8 @@ Time/place: https://stanford.zoom.us/j/7574194213, 1:30pm on Wednesdays
 <b>Upcoming</b>
 <pre>
 25 Mar - break
-1 Apr - goals
-9 Apr - Big meeting: Lake - Joey; DSE - Jackson
+01 Apr - goals
+09 Apr - Big meeting: Lake - Joey; DSE - Jackson
 </pre>
 <!-- note: to work correctly, the reminder robot needs the above schedule to be framed by "Upcoming" and "\pre" -->
 
@@ -35,14 +35,16 @@ Su Mo Tu We Th Fr Sa  Su Mo Tu We Th Fr Sa  Su Mo Tu We Th Fr Sa
 (https://registrar.stanford.edu)/academic-calendar)
 
 #### Past events - 2020
-29 Jan - Polyhedral analysis - Dillon
-6 Feb - Big meeting: Aetherling - David, AQED Memory Tile case study - Clark
-12 Feb - Lake - Joey
-19 Feb - Validation Plan - Nestan
-26 Feb - PE automapper/DSE - Ross, Jackson
-5 Mar - Big meeting: Cosa2 - Makai; Applications - Kayvon
-11 Mar - Garnet Flow - Teguh
-18 Mar - SOC generator - Gedeon, Raj
+```
+29 Jan - Polyhedral analysis - Dillon`
+06 Feb - Big meeting: Aetherling - David, AQED Memory Tile case study - Clark`
+12 Feb - Lake - Joey`
+19 Feb - Validation Plan - Nestan`
+26 Feb - PE automapper/DSE - Ross, Jackson`
+05 Mar - Big meeting: Cosa2 - Makai; Applications - Kayvon`
+11 Mar - Garnet Flow - Teguh`
+18 Mar - SOC generator - Gedeon, Raj`
+```
 
 #### Past events - 2019
 <pre>
