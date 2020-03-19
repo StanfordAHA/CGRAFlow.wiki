@@ -1,8 +1,14 @@
-==== Winter 2020 ====
-Time/place: Gates 358, 1:30pm on Wednesdays
-NOTE: Beginning in January, our meeting time has changed to 1:30 instead of 3.
+### Winter 2020
 
-* EXCEPT MONTHLY "BIG MEETINGs" with affiliates, usually on first Thursday of each month, beginning at 10:30am and including lunch
+Time/place: https://stanford.zoom.us/j/7574194213, 1:30pm on Wednesdays
+* EXCEPT MONTHLY "BIG MEETINGs" with affiliates, usually on first Thursday of each month.
+
+**ZOOM remote meeting info:** https://stanford.zoom.us/j/7574194213
+<br/>- iPhone one-tap (US Toll) `+18333021536,,7574194213#` or `+16507249799,,7574194213#`
+<br/>- or Telephone `+1 650 724 9799` Meeting ID `757 419 4213`
+<br/>- or Telephone `+1 833 302 1536` Meeting ID `757 419 4213`
+<br/>- Int'l numbers available: https://stanford.zoom.us/u/aeEEQ9RrQb Meeting ID `757 419 4213`
+<br/>- SIP `7574194213@zoomcrc.com`
 
 <b>Upcoming</b>
 <pre>
@@ -30,7 +36,7 @@ Su Mo Tu We Th Fr Sa  Su Mo Tu We Th Fr Sa  Su Mo Tu We Th Fr Sa
 [https://registrar.stanford.edu/academic-calendar Stanford Academic Calendar] 
 (https://registrar.stanford.edu)/academic-calendar)
 
-==== Past events - 2020 ====
+#### Past events - 2020
 29 Jan - Polyhedral analysis - Dillon
 6 Feb - Big meeting: Aetherling - David, AQED Memory Tile case study - Clark
 12 Feb - Lake - Joey
@@ -38,7 +44,7 @@ Su Mo Tu We Th Fr Sa  Su Mo Tu We Th Fr Sa  Su Mo Tu We Th Fr Sa
 26 Feb - PE automapper/DSE - Ross, Jackson
 5 Mar - Big meeting: Cosa2 - Makai; Applications - Kayvon
 
-==== Past events - 2019 ====
+#### Past events - 2019
 <pre>
 1/2   No meetings
 1/9   Big meeting: 11:00 DNN Flow (Xuan); afternoon: SMT-based PnR (Caleb);
@@ -113,7 +119,7 @@ Su Mo Tu We Th Fr Sa  Su Mo Tu We Th Fr Sa  Su Mo Tu We Th Fr Sa
   (The agenda will be updated on this website if there is any change.)
 </pre>
 
-==== Past events - 2018 ====
+#### Past events - 2018 ====
 <pre>
 5/29 small groups
 6/06 CoreIR group presentation
@@ -139,7 +145,7 @@ Su Mo Tu We Th Fr Sa  Su Mo Tu We Th Fr Sa  Su Mo Tu We Th Fr Sa
       Priyanka/Alex (physical design)
 </pre>
 
-'''Past events - further back:'''
+**Past events - further back:**
 <pre>
 dec 07: ISTC Agile Annual Review at Intel
 jan 17: whole group meet, create goals and a schedule
@@ -159,7 +165,7 @@ apr  4: Peter Kogge talk
 may 23: 5/23 Scheduler group issues (Kayvon/Pat)
 </pre>
 
-'''Later(?): continue with group rotations'''
+**Later(?): continue with group rotations**
 <pre>
 PnR
 CGRA
