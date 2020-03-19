@@ -5,15 +5,13 @@ Time/place: https://stanford.zoom.us/j/7574194213, 1:30pm on Wednesdays
 
 **ZOOM remote meeting info:** https://stanford.zoom.us/j/7574194213
 <br/>- iPhone one-tap (US Toll) `+18333021536,,7574194213#` or `+16507249799,,7574194213#`
-<br/>- or Telephone `+1 650 724 9799` Meeting ID `757 419 4213`
-<br/>- or Telephone `+1 833 302 1536` Meeting ID `757 419 4213`
+<br/>- or telephone `+1 650 724 9799` Meeting ID `757 419 4213`
+<br/>- or toll free `+1 833 302 1536` Meeting ID `757 419 4213`
 <br/>- Int'l numbers available: https://stanford.zoom.us/u/aeEEQ9RrQb Meeting ID `757 419 4213`
 <br/>- SIP `7574194213@zoomcrc.com`
 
 <b>Upcoming</b>
 <pre>
-11 Mar - Garnet Flow - Teguh
-18 Mar - SOC generator - Gedeon, Raj
 25 Mar - break
 1 Apr - goals
 9 Apr - Big meeting: Lake - Joey; DSE - Jackson
@@ -43,6 +41,8 @@ Su Mo Tu We Th Fr Sa  Su Mo Tu We Th Fr Sa  Su Mo Tu We Th Fr Sa
 19 Feb - Validation Plan - Nestan
 26 Feb - PE automapper/DSE - Ross, Jackson
 5 Mar - Big meeting: Cosa2 - Makai; Applications - Kayvon
+11 Mar - Garnet Flow - Teguh
+18 Mar - SOC generator - Gedeon, Raj
 
 #### Past events - 2019
 <pre>
