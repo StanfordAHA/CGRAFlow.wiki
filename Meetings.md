@@ -2,6 +2,7 @@
 
 Time/place: https://stanford.zoom.us/j/7574194213, 1:30pm on Wednesdays
 * EXCEPT MONTHLY "BIG MEETINGs" with affiliates, usually on first Thursday of each month.
+* ===> NOTE April 2020 "big meeting" has been canceled <===
 
 **ZOOM remote meeting info:** https://stanford.zoom.us/j/7574194213
 <br/>- iPhone one-tap (US Toll) `+18333021536,,7574194213#` or `+16507249799,,7574194213#`
@@ -14,7 +15,7 @@ Time/place: https://stanford.zoom.us/j/7574194213, 1:30pm on Wednesdays
 <pre>
 25 Mar - break
 01 Apr - goals
-09 Apr - Big meeting: Lake - Joey; DSE - Jackson
+09 Apr - Big meeting <s>Lake - Joey; DSE - Jackson</s> CANCELED
 </pre>
 <!-- note: to work correctly, the reminder robot needs the above schedule to be framed by "Upcoming" and "\pre" -->
 
