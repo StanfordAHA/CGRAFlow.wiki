@@ -1,8 +1,8 @@
 ### Winter 2020
 
-Time/place: https://stanford.zoom.us/j/7574194213, 1:30pm on Wednesdays
-* EXCEPT MONTHLY "BIG MEETINGs" with affiliates, usually on first Thursday of each month.
-* ===> NOTE April 2020 "big meeting" has been canceled <===
+Time/place: https://stanford.zoom.us/j/7574194213, 1:30pm biweekly on Wednesdays (*)
+
+(*) See "upcoming" schedule below to see if there is a meeting this week. Meanwhile, continue with regular scrums.
 
 **ZOOM remote meeting info:** https://stanford.zoom.us/j/7574194213
 <br/>- iPhone one-tap (US Toll) `+18333021536,,7574194213#` or `+16507249799,,7574194213#`
@@ -13,13 +13,17 @@ Time/place: https://stanford.zoom.us/j/7574194213, 1:30pm on Wednesdays
 
 <b>Upcoming</b>
 <pre>
-Full group meetings biweekly. Regular scrums will take place if there isn't a full group meeting on a Wednesday.
+Full group meetings biweekly. Regular scrums will take 
+place if there isn't a full group meeting on a Wednesday.
 
 29 Apr - Update on magma: Lenny
 13 May - PE DSE: Jack
 27 May - Compiler: Fred
 08 Jun - Lake: Nestan, Max, Joey, Kavya
 </pre>
+
+* Note: special "BIG MEETINGs" with affiliates have been canceled until further notice
+
 <!-- note: to work correctly, the reminder robot needs the above schedule to be framed by "Upcoming" and "\pre" -->
 
 
