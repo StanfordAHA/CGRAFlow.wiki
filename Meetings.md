@@ -18,7 +18,7 @@ Full group meetings biweekly. Regular scrums will take place if there isn't a fu
 29 Apr - Update on magma: Lenny
 13 May - PE DSE: Jack
 27 May - Compiler: Fred
-08 Jun - Lake: Nestan, Max, Joey, Kavya (Tentative)
+08 Jun - Lake: Nestan, Max, Joey, Kavya
 </pre>
 <!-- note: to work correctly, the reminder robot needs the above schedule to be framed by "Upcoming" and "\pre" -->
 
