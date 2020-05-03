@@ -1,15 +1,29 @@
 ### Winter 2020
 
-Time/place: https://stanford.zoom.us/j/7574194213, 1:30pm biweekly on Wednesdays (*)
+Default time/place: https://stanford.zoom.us/j/7574194213, 1:30pm biweekly on Wednesdays (*)
 
+NOTE Thursday, May 7 will be a *big meeting* with the affiliates, beginning at 10:30 a.m. Details:
+```
+Join from PC, Mac, Linux, iOS or Android: https://stanford.zoom.us/j/94808050496?pwd=ZDFZd0xFNGdOYzFUbS9saDR0SktvUT09 
+    Password: see email and/or ask Eiko for password
+
+Or iPhone one-tap (US Toll): +18333021536,,94808050496# or +16507249799,,94808050496#
+
+Or Telephone:
+    Dial: +1 650 724 9799 (US, Canada, Caribbean Toll) or +1 833 302 1536 (US, Canada, Caribbean Toll Free)
+         
+    Meeting ID: 948 0805 0496
+    Password: see email and/or ask Eiko for password
+    International numbers available: https://stanford.zoom.us/u/at4Ut8UvW 
+
+    Meeting ID: 948 0805 0496
+    Password: see email and/or ask Eiko for password
+    SIP: 94808050496@zoomcrc.com
+    Password: see email and/or ask Eiko for password
+```
 (*) See "upcoming" schedule below to see if there is a meeting this week. Meanwhile, continue with regular scrums.
 
-**ZOOM remote meeting info:** https://stanford.zoom.us/j/7574194213
-<br/>- iPhone one-tap (US Toll) `+18333021536,,7574194213#` or `+16507249799,,7574194213#`
-<br/>- or telephone `+1 650 724 9799` Meeting ID `757 419 4213`
-<br/>- or toll free `+1 833 302 1536` Meeting ID `757 419 4213`
-<br/>- Int'l numbers available: https://stanford.zoom.us/u/aeEEQ9RrQb Meeting ID `757 419 4213`
-<br/>- SIP `7574194213@zoomcrc.com`
+Default weekly meetings use Marks' zoom room, see email or contact Eiko for details.
 
 <b>Upcoming</b>
 <pre>
@@ -17,6 +31,7 @@ Full group meetings biweekly. Regular scrums will take
 place if there isn't a full group meeting on a Wednesday.
 
 29 Apr - Update on magma: Lenny
+07 May - BIG MEETING with affiliates see above and/or email for details
 13 May - PE DSE: Jack
 27 May - Compiler: Fred
 10 Jun - Lake: Nestan, Max, Joey, Kavya
