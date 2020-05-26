@@ -1,4 +1,4 @@
-### Winter 2020
+### Spring 2020
 
 Default time/place: https://stanford.zoom.us/j/7574194213, 1:30pm biweekly on Wednesdays (*)
 
