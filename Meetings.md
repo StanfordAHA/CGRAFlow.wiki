@@ -37,7 +37,6 @@ place if there isn't a full group meeting on a Wednesday.
 08 Jul - Sparsity Deep-dive - Fred
 </pre>
 
-* Note: special "BIG MEETINGs" with affiliates have been canceled until further notice
 
 <!-- note: to work correctly, the reminder robot needs the above schedule to be framed by "Upcoming" and "\pre" -->
 
