@@ -30,13 +30,11 @@ Default weekly meetings use Marks' zoom room, see email or contact Eiko for deta
 Full group meetings biweekly. Regular scrums will take 
 place if there isn't a full group meeting on a Wednesday.
 
-29 Apr - Update on magma: Lenny
-07 May - BIG MEETING with affiliates see above and/or email for details
-13 May - PE DSE: Jack
-27 May - Compiler: Fred
-10 Jun - Lake: Nestan, Max, Joey, Kavya
-24 Jun - Hardware Optimizations for PE: Nikhil
-08 Jul - Sparsity Deep-dive: Fred
+27 May - Compiler - Fred
+07 May - Big meeting with affiliates: Clockwork - Dillon and Mflowgen - Chris
+10 Jun - Lake Memory DSL- Nestan, Max, Joey, Kavya
+24 Jun - Hardware Optimizations for PE - Nikhil
+08 Jul - Sparsity Deep-dive - Fred
 </pre>
 
 * Note: special "BIG MEETINGs" with affiliates have been canceled until further notice
@@ -69,6 +67,9 @@ Su Mo Tu We Th Fr Sa  Su Mo Tu We Th Fr Sa  Su Mo Tu We Th Fr Sa
 05 Mar - Big meeting: Cosa2 - Makai; Applications - Kayvon`
 11 Mar - Garnet Flow - Teguh`
 18 Mar - SOC generator - Gedeon, Raj`
+29 Apr - Update on magma - Lenny
+07 May - BIG MEETING with affiliates see above and/or email for details
+13 May - PE DSE - Jack
 ```
 
 #### Past events - 2019
