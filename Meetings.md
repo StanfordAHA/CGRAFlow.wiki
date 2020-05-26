@@ -1,6 +1,6 @@
 ### Spring 2020
 
-Default time/place: https://stanford.zoom.us/j/7574194213, 1:30pm biweekly on Wednesdays (*)
+Default time/place: https://stanford.zoom.us/j/7574194213, 1:30 pm biweekly on Wednesdays.
 
 NOTE Thursday, June 4 will be a *big meeting* with the affiliates, beginning at 10:30 a.m. Details:
 ```
@@ -21,9 +21,6 @@ Or Telephone:
     SIP: 94808050496@zoomcrc.com
     Password: see email and/or ask Eiko for password
 ```
-(*) See "upcoming" schedule below to see if there is a meeting this week. Meanwhile, continue with regular scrums.
-
-Default weekly meetings use Marks' zoom room, see email or contact Eiko for details.
 
 <b>Upcoming</b>
 <pre>
