@@ -2,7 +2,7 @@
 
 Default time/place: https://stanford.zoom.us/j/7574194213, 1:30 pm biweekly on Wednesdays.
 
-NOTE Thursday, June 4 will be a *big meeting* with the affiliates, beginning at 10:30 a.m. Details:
+NOTE: Thursday, June 4 will be a *big meeting* with the affiliates, beginning at 10:30 am. Details:
 ```
 Join from PC, Mac, Linux, iOS or Android: https://stanford.zoom.us/j/94808050496?pwd=ZDFZd0xFNGdOYzFUbS9saDR0SktvUT09 
     Password: see email and/or ask Eiko for password
