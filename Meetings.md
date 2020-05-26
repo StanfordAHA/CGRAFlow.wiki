@@ -35,6 +35,8 @@ place if there isn't a full group meeting on a Wednesday.
 13 May - PE DSE: Jack
 27 May - Compiler: Fred
 10 Jun - Lake: Nestan, Max, Joey, Kavya
+24 Jun - Hardware Optimizations for PE: Nikhil
+08 Jul - Sparsity Deep-dive: Fred
 </pre>
 
 * Note: special "BIG MEETINGs" with affiliates have been canceled until further notice
