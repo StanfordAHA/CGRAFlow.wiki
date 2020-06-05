@@ -31,6 +31,7 @@ place if there isn't a full group meeting on a Wednesday.
 04 Jun - Big meeting with affiliates: Clockwork - Dillon and Mflowgen - Chris
 17 Jun - Lake Memory DSL - Nestan, Max, Joey, Kavya
 24 Jun - Hardware Optimizations for PE - Nikhil
+01 Jul - Predictable Accelerator Design with Time-Sensitive Affine Types - Rachit Nigam
 08 Jul - Sparsity Deep-dive - Fred
 22 Jul - Hardware Support for Sparse Applications - Joel Emer
 29, 30 Jul - AHA Retreat
