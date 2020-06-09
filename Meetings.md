@@ -27,8 +27,6 @@ Or Telephone:
 Full group meetings biweekly. Regular scrums will take 
 place if there isn't a full group meeting on a Wednesday.
 
-27 May - Compiler - Fred
-04 Jun - Big meeting with affiliates: Clockwork - Dillon and Mflowgen - Chris
 17 Jun - Lake Memory DSL - Nestan, Max, Joey, Kavya
 24 Jun - Hardware Optimizations for PE - Nikhil
 01 Jul - Predictable Accelerator Design with Time-Sensitive Affine Types - Rachit Nigam
@@ -70,6 +68,8 @@ Su Mo Tu We Th Fr Sa  Su Mo Tu We Th Fr Sa  Su Mo Tu We Th Fr Sa
 29 Apr - Update on magma - Lenny
 07 May - BIG MEETING with affiliates see above and/or email for details
 13 May - PE DSE - Jack
+27 May - Compiler - Fred
+04 Jun - Big meeting with affiliates: Clockwork - Dillon and Mflowgen - Chris
 ```
 
 #### Past events - 2019
