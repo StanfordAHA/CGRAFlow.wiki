@@ -28,10 +28,12 @@ Or Telephone:
 Full group meetings biweekly. Regular scrums will take 
 place if there isn't a full group meeting on a Wednesday.
 
-15 Jul - Sparsity Deep-dive - Fred
-22 Jul - Hardware Support for Sparse Applications - Joel Emer
 29, 30 Jul - AHA Retreat
-05 Aug - Available
+12 Aug - Available
+26 Aug - Available
+09 Sep - Available
+23 Sep - Available
+07 Oct - Available
 </pre>
 
 
@@ -71,6 +73,8 @@ Su Mo Tu We Th Fr Sa  Su Mo Tu We Th Fr Sa  Su Mo Tu We Th Fr Sa
 17 Jun - Lake Memory DSL - Nestan, Max, Joey, Kavya
 24 Jun - Hardware Optimizations for PE - Nikhil
 01 Jul - Predictable Accelerator Design with Time-Sensitive Affine Types - Rachit Nigam
+15 Jul - Sparsity Deep-dive - Fred
+22 Jul - Hardware Support for Sparse Applications - Joel Emer
 ```
 
 #### Past events - 2019
