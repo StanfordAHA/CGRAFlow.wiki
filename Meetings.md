@@ -29,7 +29,7 @@ Full group meetings biweekly. Regular scrums will take
 place if there isn't a full group meeting on a Wednesday.
 
 29, 30 Jul - AHA Retreat
-12 Aug - Caroline Trippel
+12 Aug - Application Reliability and Security via Formal Methods for Systems - Caroline Trippel
 26 Aug - Available
 09 Sep - Available
 23 Sep - Available
