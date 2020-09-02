@@ -36,8 +36,12 @@ place if there isn't a full group meeting on a Wednesday.
 
 09 Sep - Unified buffer paper report out (Joey, Dillon, Jeff) (30 minutes) + DSE paper report out (Jack, Kathleen) (30 minutes)
 23 Sep - Amber architecture discussion (Chris), ARM vs RISC-V discussion (Kalhan, Gedeon)
+01 Oct - (Thu) 1:30-3:00pm - AHA monthly meeting
 07 Oct - MLIR overview, relation between CoreIR and MLIR (Ross, Raj, David, Dillon)
 21 Oct - Cryptography hardware opportunities (Chris/Riad)
+05 Nov - (Thu) 1:30-3:00pm - AHA monthly meeting
+03 Dec - (Thu) 1:30-3:00pm - AHA monthly meeting
+
 </pre>
 
 
