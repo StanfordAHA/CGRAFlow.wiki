@@ -1,12 +1,6 @@
-### Summer 2020
-
-Default time/place: https://stanford.zoom.us/j/7574194213, 1:30 pm biweekly on Wednesdays. For password see email, or ask Eiko or any fellow group member.
-
 ### Autumn 2020
-Starting Sep. 14, meetings will take place 1:30-3:00pm *Thursday* instead of Wednesday. Monthly "big" meetings with industry members will take place on the first Thursday of each month Oct, Nov, and Dec, also at 1:30-3:00pm. Default time/place still on zoom: https://stanford.zoom.us/j/7574194213.
 
-
-
+Default time/place: https://stanford.zoom.us/j/7574194213, 1:30 pm biweekly on Thursdays. Monthly "big" meetings with industry members will take place on the first Thursday of each month Oct, Nov, and Dec, also at 1:30-3:00pm. For password see email, or ask Eiko or any fellow group member. 
 
 <!--
 Occasionally we will have a *big meeting* with the affiliates, usually on a Thursday beginning at 10:30 am. Details:
