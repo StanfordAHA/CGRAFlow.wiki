@@ -1,1 +1,1 @@
-[[Deleteme|deleteme.pdf]]
+[[Deleteme|deleteme.jpg]]
