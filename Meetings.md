@@ -32,6 +32,7 @@ place if there isn't a full group meeting on a given week.
 24 Sep - Amber architecture discussion (Chris), ARM vs RISC-V discussion (Kalhan, Gedeon)
 01 Oct - AHA monthly meeting
 08 Oct - MLIR overview, relation between CoreIR and MLIR (Ross, Raj, David, Dillon)
+15 Oct - Xilinx AI engine (Kees Vissers)
 22 Oct - Cryptography hardware opportunities (Chris/Riad)
 05 Nov - AHA monthly meeting
 03 Dec - AHA monthly meeting
