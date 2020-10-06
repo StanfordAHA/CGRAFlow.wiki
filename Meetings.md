@@ -28,9 +28,6 @@ Or Telephone:
 Full group meetings biweekly. Regular scrums will take 
 place if there isn't a full group meeting on a given week.
 
-09 Sep - Unified buffer paper report out (Joey, Dillon, Jeff) (30 minutes) + DSE paper report out (Jack, Kathleen) (30 minutes)
-24 Sep - Amber architecture discussion (Chris), ARM vs RISC-V discussion (Kalhan, Gedeon)
-01 Oct - AHA monthly meeting
 08 Oct - MLIR overview, relation between CoreIR and MLIR (Ross, Raj, David, Dillon)
 15 Oct - Xilinx AI engine (Kees Vissers)
 22 Oct - Cryptography hardware opportunities (Chris/Riad)
@@ -82,6 +79,9 @@ Su Mo Tu We Th Fr Sa  Su Mo Tu We Th Fr Sa  Su Mo Tu We Th Fr Sa
 29, 30 Jul - AHA Retreat
 12 Aug - Application Reliability and Security via Formal Methods for Systems - Caroline Trippel
 26 Aug - RDAI update (Gedeon, Charles) (30 minutes) + Meta-mapper paper report out (Ross, Caleb) (30 minutes)
+09 Sep - Unified buffer paper report out (Joey, Dillon, Jeff) (30 minutes) + DSE paper report out (Jack, Kathleen) (30 minutes)
+24 Sep - Amber architecture discussion (Chris), ARM vs RISC-V discussion (Kalhan, Gedeon)
+01 Oct - AHA monthly meeting
 ```
 
 #### Past events - 2019
