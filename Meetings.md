@@ -35,6 +35,7 @@ place if there isn't a full group meeting on a given week.
 15 Oct - Xilinx AI engine (Kees Vissers)
 22 Oct - Cryptography hardware opportunities (Chris/Riad)
 05 Nov - AHA monthly meeting
+19 Nov - Available
 03 Dec - AHA monthly meeting
 
 </pre>
