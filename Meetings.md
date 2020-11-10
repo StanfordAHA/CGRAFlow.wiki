@@ -28,10 +28,6 @@ Or Telephone:
 Full group meetings biweekly. Regular scrums will take 
 place if there isn't a full group meeting on a given week.
 
-08 Oct - MLIR overview, relation between CoreIR and MLIR (Ross, Raj, David, Dillon)
-15 Oct - Xilinx AI engine (Kees Vissers)
-22 Oct - Cryptography hardware opportunities (Chris/Riad)
-05 Nov - AHA monthly meeting
 12 Nov - Tony Nowatzki
 19 Nov - Open source EDA tools (Raj)
 03 Dec - AHA monthly meeting
@@ -83,6 +79,10 @@ Su Mo Tu We Th Fr Sa  Su Mo Tu We Th Fr Sa  Su Mo Tu We Th Fr Sa
 09 Sep - Unified buffer paper report out (Joey, Dillon, Jeff) (30 minutes) + DSE paper report out (Jack, Kathleen) (30 minutes)
 24 Sep - Amber architecture discussion (Chris), ARM vs RISC-V discussion (Kalhan, Gedeon)
 01 Oct - AHA monthly meeting
+08 Oct - MLIR overview, relation between CoreIR and MLIR (Ross, Raj, David, Dillon)
+15 Oct - Xilinx AI engine (Kees Vissers)
+22 Oct - Cryptography hardware opportunities (Chris/Riad)
+05 Nov - AHA monthly meeting
 ```
 
 #### Past events - 2019
