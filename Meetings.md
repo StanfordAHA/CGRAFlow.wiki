@@ -25,8 +25,7 @@ Or Telephone:
 -->
 <b>Upcoming</b>
 <pre>
-Full group meetings biweekly. Regular scrums will take 
-place if there isn't a full group meeting on a given week.
+Full group meetings biweekly.
 
 14 Jan - Goals for winter quarter
 28 Jan - Available
