@@ -32,6 +32,12 @@ Full group meetings biweekly.
 04 Feb - Big meeting with affiliates
 18 Feb - Available
 25 Feb - Available
+11 Mar - Available
+ 1 Apr - Available
+15 Apr - Available
+29 Apr - Available
+13 May - Available
+27 May - Available
 </pre>
 
 
