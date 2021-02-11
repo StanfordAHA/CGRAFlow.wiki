@@ -30,7 +30,7 @@ Full group meetings biweekly.
 14 Jan - Goals for winter quarter
 28 Jan - Available
 04 Feb - Big meeting with affiliates
-11 Feb - Available
+18 Feb - Available
 25 Feb - Available
 </pre>
 
