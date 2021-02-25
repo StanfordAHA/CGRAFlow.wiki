@@ -32,6 +32,7 @@ Full group meetings biweekly.
 04 Feb - Big meeting with affiliates
 18 Feb - Symbol table generation (Raj)
 25 Feb - Ultra-elastic CGRAs (Chris) 
+ 4 Mar - Big meeting w/ affiliates; guest speaker Ryan Senanayake from Reservoir Labs; see Eiko email for details.
 11 Mar - Available
  1 Apr - Available
 15 Apr - Available
