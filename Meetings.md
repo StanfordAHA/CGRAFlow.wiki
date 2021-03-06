@@ -35,7 +35,7 @@ Full group meetings biweekly.
  4 Mar - Big meeting w/ affiliates; guest speaker
          Ryan Senanayake of Reservoir Labs;
          see Eiko email for details.
-11 Mar - Available
+11 Mar - Static scheduling vs ready-valid (Dillon) 
  1 Apr - Available
 15 Apr - Available
 29 Apr - Available
