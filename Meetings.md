@@ -1,9 +1,9 @@
-### Winter 2021
+### Spring 2021
 
-Default time/place: https://stanford.zoom.us/j/7574194213, 1:30 pm biweekly on Thursdays. Monthly "big" meetings with industry members will take place on the first Thursday of each month Oct, Nov, and Dec, also at 1:30-3:00pm. For password see email, or ask Eiko or any fellow group member. 
+Default time/place: https://stanford.zoom.us/j/7574194213, 1:00 pm biweekly on Thursdays. Monthly "big" meetings with industry members generally take place on the first Thursday of each month, check your email for updates. For password see email, or ask Eiko or any fellow group member. 
 
 <!--
-Occasionally we will have a *big meeting* with the affiliates, usually on a Thursday beginning at 10:30 am. Details:
+Details for attending the *big meeting* with affiliates:
 ```
 Join from PC, Mac, Linux, iOS or Android: https://stanford.zoom.us/j/94808050496?pwd=ZDFZd0xFNGdOYzFUbS9saDR0SktvUT09 
     Password: see email and/or ask Eiko for password
@@ -27,20 +27,19 @@ Or Telephone:
 <pre>
 Full group meetings biweekly.
 
-14 Jan - Goals for winter quarter
-28 Jan - Available
-04 Feb - Big meeting with affiliates
-18 Feb - Symbol table generation (Raj)
-25 Feb - Ultra-elastic CGRAs (Chris) 
- 4 Mar - Big meeting w/ affiliates; guest speaker
-         Ryan Senanayake of Reservoir Labs;
-         see Eiko email for details.
-11 Mar - Static scheduling vs ready-valid (Dillon) 
- 1 Apr - Available
-15 Apr - Available
-29 Apr - Available
-13 May - Available
-27 May - Available
+15 Apr - Chip bringup: Practice for the DARPA meeting – Gedeon about software 
+         and emulation platform, review of board, testing plan.  Known bugs in
+         the chip. Since everyone is going to be smashed next week, we are looking
+         for a discussion, not polished slides.
+22 Apr - No meeting.
+29 Apr – Lenny/Pat have some ideas that they would like feedback on
+06 May - No meeting.
+13 May – Post-silicon update.  What works, and are the issues, if we have data.
+         If not, we can talk about the new improved Physical Design Tools that 
+         Raj and Alex have been working on.
+19 May - No meeting.
+27 May – Goals for the next chip
+
 </pre>
 
 
@@ -49,19 +48,31 @@ Full group meetings biweekly.
 
 <b>Calendars</b>
 <pre>
-% cal 1 2020 -A 2
-      January               February               March          
-Su Mo Tu We Th Fr Sa  Su Mo Tu We Th Fr Sa  Su Mo Tu We Th Fr Sa  
-          1  2  3  4                     1   1  2  3  4  5  6  7  
- 5  6  7  8  9 10 11   2  3  4  5  6  7  8   8  9 10 11 12 13 14  
-12 13 14 15 16 17 18   9 10 11 12 13 14 15  15 16 17 18 19 20 21  
-19 20 21 22 23 24 25  16 17 18 19 20 21 22  22 23 24 25 26 27 28  
-26 27 28 29 30 31     23 24 25 26 27 28 29  29 30 31                   
+% cal 4 2021 -A 2
+       April                    May                     June          
+Su Mo Tu We Th Fr Sa    Su Mo Tu We Th Fr Sa    Su Mo Tu We Th Fr Sa  
+             1  2  3                       1           1  2  3  4  5  
+ 4  5  6  7  8  9 10     2  3  4  5  6  7  8     6  7  8  9 10 11 12  
+11 12 13 14 15 16 17     9 10 11 12 13 14 15    13 14 15 16 17 18 19  
+18 19 20 21 22 23 24    16 17 18 19 20 21 22    20 21 22 23 24 25 26  
+25 26 27 28 29 30       23 24 25 26 27 28 29    27 28 29 30           
+                        30 31                                       
 </pre>
 
 [https://registrar.stanford.edu/academic-calendar Stanford Academic Calendar] 
 (https://registrar.stanford.edu)/academic-calendar)
 
+#### Past events - 2021
+```
+14 Jan - Goals for winter quarter
+28 Jan - Available
+04 Feb - Big meeting with affiliates
+18 Feb - Symbol table generation (Raj)
+25 Feb - Ultra-elastic CGRAs (Chris) 
+ 4 Mar - Big meeting w/ affiliates; guest speaker Ryan Senanayake of Reservoir Labs;
+11 Mar - Static scheduling vs ready-valid (Dillon) 
+
+```
 #### Past events - 2020
 ```
 29 Jan - Polyhedral analysis - Dillon`
