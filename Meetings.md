@@ -27,16 +27,13 @@ Or Telephone:
 <pre>
 Full group meetings biweekly.
 
-15 Apr - Chip bringup: Practice for the DARPA meeting – Gedeon about software 
-         and emulation platform, review of board, testing plan.  Known bugs in
-         the chip. Since everyone is going to be smashed next week, we are looking
-         for a discussion, not polished slides.
+15 Apr - Chip bringup: Practice for the DARPA meeting – Chris with chip status and testing plans and known bugs in the chip. Gedeon about software and emulation platform, and Zach with review of board. Since everyone is going to be smashed next week, we are looking for a discussion, not polished slides.
 22 Apr - No meeting.
-29 Apr – Lenny/Pat have some ideas that they would like feedback on
+29 Apr – Lenny/Pat have an updated vision for magma that they would like feedback on.
 06 May - No meeting.
-13 May – Post-silicon update.  What works, and are the issues, if we have data.
-         If not, we can talk about the new improved Physical Design Tools that 
-         Raj and Alex have been working on.
+13 May – Post-silicon update -- What works and what are the issues, if we have data.
+       - If not, we can talk about the new improved Physical Design Tools 
+that Chris and Raj and Alex have been working on.
 19 May - No meeting.
 27 May – Goals for the next chip
 
