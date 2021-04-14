@@ -38,7 +38,7 @@ Full group meetings biweekly.
 13 May – Post-silicon update -- What works, what are the issues, if we have data.
        - If not, we can talk about the new improved physical design
            tools that Chris and Raj and Alex have been working on.
-19 May - No meeting.
+20 May - No meeting.
 27 May – Goals for the next chip
 
 </pre>
