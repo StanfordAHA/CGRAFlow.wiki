@@ -27,12 +27,6 @@ Or Telephone:
 <pre>
 Full group meetings biweekly.
 
-15 Apr - Chip bringup: Practice for the DARPA meeting – Chris with chip
-           status and testing plans and known bugs in the chip. Gedeon
-           about software and emulation platform, and Zach with review
-           of board. Since everyone is going to be smashed next week,
-           we are looking for a discussion, not polished slides.
-22 Apr - No meeting.
 29 Apr – Lenny/Pat -- Updated vision for magma that they would like feedback on.
 06 May - No meeting.
 13 May – Post-silicon update -- What works, what are the issues, if we have data.
@@ -72,6 +66,12 @@ Su Mo Tu We Th Fr Sa    Su Mo Tu We Th Fr Sa    Su Mo Tu We Th Fr Sa
 25 Feb - Ultra-elastic CGRAs (Chris) 
  4 Mar - Big meeting w/ affiliates; guest speaker Ryan Senanayake of Reservoir Labs;
 11 Mar - Static scheduling vs ready-valid (Dillon) 
+15 Apr - Chip bringup: Practice for the DARPA meeting – Chris with chip
+           status and testing plans and known bugs in the chip. Gedeon
+           about software and emulation platform, and Zach with review
+           of board. Since everyone is going to be smashed next week,
+           we are looking for a discussion, not polished slides.
+22 Apr - No meeting.
 
 ```
 #### Past events - 2020
