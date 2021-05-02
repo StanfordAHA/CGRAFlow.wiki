@@ -28,7 +28,7 @@ Or Telephone:
 Full group meetings biweekly.
 
 29 Apr – Lenny/Pat -- Updated vision for magma that they would like feedback on.
-06 May - No meeting.
+06 May - Monthly "big" meeting with affiliates, see Eiko mail for details.
 13 May – Post-silicon update -- What works, what are the issues, if we have data.
        - If not, we can talk about the new improved physical design
            tools that Chris and Raj and Alex have been working on.
