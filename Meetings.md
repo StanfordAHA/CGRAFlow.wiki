@@ -27,13 +27,8 @@ Or Telephone:
 <pre>
 Full group meetings biweekly.
 
-29 Apr – Lenny/Pat -- Updated vision for magma that they would like feedback on.
-06 May - Monthly "big" meeting with affiliates, see Eiko mail for details.
-13 May – Post-silicon update -- What works, what are the issues, if we have data.
-       - If not, we can talk about the new improved physical design
-           tools that Chris and Raj and Alex have been working on.
-20 May - No meeting.
-27 May – Goals for the next chip
+03 Jun - No meeting.
+10 Jun - We will meet, but no itinerary yet.
 
 </pre>
 
@@ -71,6 +66,13 @@ Su Mo Tu We Th Fr Sa    Su Mo Tu We Th Fr Sa    Su Mo Tu We Th Fr Sa
            of board. Since everyone is going to be smashed next week,
            we are looking for a discussion, not polished slides.
 22 Apr - No meeting.
+29 Apr – Lenny/Pat -- Updated vision for magma that they would like feedback on.
+06 May - Monthly "big" meeting with affiliates, see Eiko mail for details.
+13 May – Post-silicon update -- What works, what are the issues, if we have data.
+       - If not, we can talk about the new improved physical design
+           tools that Chris and Raj and Alex have been working on.
+20 May - No meeting.
+27 May – Chip/board bring-up status report by Taeyoung (and Gedeon)
 
 ```
 #### Past events - 2020
