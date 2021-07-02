@@ -1,4 +1,4 @@
-### Spring 2021
+### Summer 2021
 
 Default time/place: https://stanford.zoom.us/j/7574194213, 1:00 pm biweekly on Thursdays. Monthly "big" meetings with industry members generally take place on the first Thursday of each month, check your email for updates. For password see email, or ask Eiko or any fellow group member. 
 
@@ -27,9 +27,14 @@ Or Telephone:
 <pre>
 Full group meetings biweekly.
 
-03 Jun - No meeting.
-10 Jun - We will meet, but no itinerary yet.
-
+08 Jul - Talk 1: Amber Measurements (Kalhan, Kathleen), Talk 2: Sky130 Tapeout Experience (Priyanka)
+21 Jul - DARPA Meeting
+05 Aug - Talk 1: Crypto Accelerator (Kavya), Talk 2: Peak Paper (Ross, Caleb)
+19 Aug - Waiting for confirmation from speakers
+25 Aug - AHA Retreat
+26 Aug - AHA Retreat
+02 Sep - Talk 1: (Adrian Sampson), Talk 2: Magma Revision (Lenny, Raj)
+16 Sep - Fall Planning
 </pre>
 
 
