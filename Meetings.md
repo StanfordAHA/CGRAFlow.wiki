@@ -28,13 +28,14 @@ Or Telephone:
 Full group meetings biweekly.
 
 08 Jul - Talk 1: Amber Measurements (Kalhan, Kathleen), Talk 2: Sky130 Tapeout Experience (Priyanka)
+15 Jul - Practice talks for DARPA meeting
 21 Jul - DARPA Meeting
 05 Aug - Talk 1: Crypto Accelerator (Kavya), Talk 2: Peak Paper (Ross, Caleb)
 19 Aug - Waiting for confirmation from speakers
 25 Aug - AHA Retreat
 26 Aug - AHA Retreat
 02 Sep - Talk 1: (Adrian Sampson), Talk 2: Magma Revision (Lenny, Raj)
-16 Sep - Fall Planning
+16 Sep - Talk 1: Sparse Compiler (Olivia), Fall Planning
 </pre>
 
 
