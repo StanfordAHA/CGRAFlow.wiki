@@ -29,7 +29,7 @@ Full group meetings biweekly.
 
 08 Jul - Talk 1: Amber Measurements (Kalhan, Kathleen), Talk 2: Sky130 Tapeout Experience (Priyanka)
 15 Jul - Practice talks for DARPA meeting
-21 Jul - *WEDNESDAY* DARPA Meeting *WEDNESDAY*
+21 Jul - *WEDNESDAY 11AM* DARPA Meeting *WEDNESDAY 11AM*
 05 Aug - Talk 1: Crypto Accelerator (Kavya), Talk 2: Peak Paper (Ross, Caleb)
 19 Aug - Waiting for confirmation from speakers
 25 Aug - AHA Retreat
