@@ -27,14 +27,6 @@ Or Telephone:
 <pre>
 Full group meetings biweekly.
 
-08 Jul - Talk 1: Amber Measurements (Kalhan, Kathleen), Talk 2: Sky130 Tapeout Experience (Priyanka)
-15 Jul - Practice talks for DARPA meeting
-21 Jul - *WEDNESDAY 11AM* DARPA Meeting *WEDNESDAY 11AM*
-05 Aug - Talk 1: Crypto Accelerator (Kavya), Talk 2: Peak Paper (Ross, Caleb)
-19 Aug - Waiting for confirmation from speakers
-25 Aug - AHA Retreat
-26 Aug - AHA Retreat
-02 Sep - Adrian Sampson
 09 Sep - Magma Revision (Lenny, Raj)
 16 Sep - Talk 1: Sparse Compiler (Olivia), Fall Planning
 </pre>
@@ -80,6 +72,14 @@ Su Mo Tu We Th Fr Sa    Su Mo Tu We Th Fr Sa    Su Mo Tu We Th Fr Sa
            tools that Chris and Raj and Alex have been working on.
 20 May - No meeting.
 27 May – Chip/board bring-up status report by Taeyoung (and Gedeon)
+08 Jul - Talk 1: Amber Measurements (Kalhan, Kathleen), Talk 2: Sky130 Tapeout Experience (Priyanka)
+15 Jul - Practice talks for DARPA meeting
+21 Jul - *WEDNESDAY 11AM* DARPA Meeting *WEDNESDAY 11AM*
+05 Aug - Talk 1: Crypto Accelerator (Kavya), Talk 2: Peak Paper (Ross, Caleb)
+19 Aug - Waiting for confirmation from speakers
+25 Aug - AHA Retreat
+26 Aug - AHA Retreat
+02 Sep - Adrian Sampson
 
 ```
 #### Past events - 2020
