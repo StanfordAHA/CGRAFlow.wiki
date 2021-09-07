@@ -34,7 +34,8 @@ Full group meetings biweekly.
 19 Aug - Waiting for confirmation from speakers
 25 Aug - AHA Retreat
 26 Aug - AHA Retreat
-02 Sep - Talk 1: (Adrian Sampson), Talk 2: Magma Revision (Lenny, Raj)
+02 Sep - Adrian Sampson
+09 Sep - TMagma Revision (Lenny, Raj)
 16 Sep - Talk 1: Sparse Compiler (Olivia), Fall Planning
 </pre>
 
