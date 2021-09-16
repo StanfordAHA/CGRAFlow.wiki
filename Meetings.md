@@ -1,7 +1,7 @@
 ### Autumn 2021
 
 AHA meetings will be in person in the autumn quarter in Packard 204 on Thursdays, 1 - 2:30 pm.
-We will also connect to Zoom: https://stanford.zoom.us/j/7574194213. 
+We will also stream over Zoom: https://stanford.zoom.us/j/7574194213. 
 Monthly "big" meetings with industry members generally take place on the first Thursday of each month, check your email for updates. For password see email, or ask Eiko or any fellow group member. 
 
 <!--
@@ -81,7 +81,7 @@ Su Mo Tu We Th Fr Sa    Su Mo Tu We Th Fr Sa    Su Mo Tu We Th Fr Sa
 26 Aug - AHA Retreat
 02 Sep - Adrian Sampson
 09 Sep - Magma Revision (Lenny, Raj)
-16 Sep - Talk 1: Sparse Compiler (Olivia)
+16 Sep - Sparse Compiler (Olivia)
 ```
 #### Past events - 2020
 ```
