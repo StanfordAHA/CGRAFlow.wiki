@@ -1,6 +1,8 @@
-### Summer 2021
+### Autumn 2021
 
-Default time/place: https://stanford.zoom.us/j/7574194213, 1:00 pm biweekly on Thursdays. Monthly "big" meetings with industry members generally take place on the first Thursday of each month, check your email for updates. For password see email, or ask Eiko or any fellow group member. 
+AHA meetings will be in person in the autumn quarter in Packard 204 on Thursdays, 1 - 2:30 pm.
+We will also connect to Zoom: https://stanford.zoom.us/j/7574194213. 
+Monthly "big" meetings with industry members generally take place on the first Thursday of each month, check your email for updates. For password see email, or ask Eiko or any fellow group member. 
 
 <!--
 Details for attending the *big meeting* with affiliates:
@@ -26,9 +28,7 @@ Or Telephone:
 <b>Upcoming</b>
 <pre>
 Full group meetings biweekly.
-
-09 Sep - Magma Revision (Lenny, Raj)
-16 Sep - Talk 1: Sparse Compiler (Olivia), Fall Planning
+23 Sep - Autumn Goals
 </pre>
 
 
@@ -80,7 +80,8 @@ Su Mo Tu We Th Fr Sa    Su Mo Tu We Th Fr Sa    Su Mo Tu We Th Fr Sa
 25 Aug - AHA Retreat
 26 Aug - AHA Retreat
 02 Sep - Adrian Sampson
-
+09 Sep - Magma Revision (Lenny, Raj)
+16 Sep - Talk 1: Sparse Compiler (Olivia)
 ```
 #### Past events - 2020
 ```
