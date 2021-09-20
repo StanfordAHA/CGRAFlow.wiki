@@ -28,7 +28,18 @@ Or Telephone:
 <b>Upcoming</b>
 <pre>
 Full group meetings biweekly.
-23 Sep - Autumn Goals
+23 Sep - How to think about systems - Kayvon Fatahalian, Autumn goals - Faculty
+30 Sep - Autumn goals - Students
+07 Oct - TBD 
+14 Oct - TBD
+21 Oct - TBD
+28 Oct - TBD
+04 Nov - TBD
+11 Nov - TBD
+18 Nov - TBD
+25 Nov - TBD
+02 Dec - TBD
+09 Dec - TBD
 </pre>
 
 
