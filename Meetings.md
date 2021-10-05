@@ -28,12 +28,12 @@ Or Telephone:
 <b>Upcoming</b>
 <pre>
 Full group meetings biweekly.
-23 Sep - How to think about systems - Kayvon Fatahalian
-30 Sep - Priyanka leads the discussion
-07 Oct - Autumn goals - Students
+23 Sep - Kayvon Fatahalian: How to think about systems
+30 Sep - Priyanka Raina: AHA goals
+07 Oct - All Students: Autumn goals
 14 Oct - Affiliates meeting
-21 Oct - TBD
-28 Oct - TBD
+21 Oct - Jeff: How to schedule a Halide program for a CGRA, ideas on syntactic sugar for easier scheduling, TBD (Maybe Chris or Alex: PDQ)
+28 Oct - Jack: Application pipelining for CGRAs, TBD (Maybe Kalhan + Po-Han: Improved Amber results)
 04 Nov - TBD
 11 Nov - TBD
 18 Nov - TBD
