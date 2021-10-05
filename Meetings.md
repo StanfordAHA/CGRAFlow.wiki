@@ -28,10 +28,10 @@ Or Telephone:
 <b>Upcoming</b>
 <pre>
 Full group meetings biweekly.
-23 Sep - How to think about systems - Kayvon Fatahalian, Autumn goals - Faculty
-30 Sep - Autumn goals - Students
-07 Oct - TBD 
-14 Oct - TBD
+23 Sep - How to think about systems - Kayvon Fatahalian
+30 Sep - Priyanka leads the discussion
+07 Oct - Autumn goals - Students
+14 Oct - Affiliates meeting
 21 Oct - TBD
 28 Oct - TBD
 04 Nov - TBD
