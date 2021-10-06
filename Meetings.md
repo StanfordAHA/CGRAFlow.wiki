@@ -32,13 +32,13 @@ Full group meetings biweekly.
 30 Sep - Priyanka Raina: AHA goals
 07 Oct - All Students: Autumn goals
 14 Oct - Affiliates meeting
-21 Oct - Jeff: How to schedule a Halide program for a CGRA, ideas on syntactic sugar for easier scheduling, TBD (Maybe Chris or Alex: PDQ)
-28 Oct - Jack: Application pipelining for CGRAs, TBD (Maybe Kalhan + Po-Han: Improved Amber results)
-04 Nov - TBD
-11 Nov - TBD
-18 Nov - TBD
+21 Oct - Jeff: How to schedule a Halide program for a CGRA, ideas on syntactic sugar for easier scheduling, Raj: PDQ
+28 Oct - Jack: Application pipelining for CGRAs, Kalhan + Po-Han: Improved Amber results
+04 Nov - Max + Olivia: Initial sketch for sparse memory hardware, and how to compile to it, TBD
+11 Nov - SystemX fall conference
+18 Nov - Pat, TBD
 25 Nov - TBD
-02 Dec - TBD
+02 Dec - Affiliates meeting
 09 Dec - TBD
 </pre>
 
