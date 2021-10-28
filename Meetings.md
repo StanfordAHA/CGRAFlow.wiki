@@ -28,11 +28,6 @@ Or Telephone:
 <b>Upcoming</b>
 <pre>
 Full group meetings biweekly.
-23 Sep - Kayvon Fatahalian: How to think about systems
-30 Sep - Priyanka Raina: AHA goals
-07 Oct - All Students: Autumn goals
-14 Oct - Affiliates meeting
-21 Oct - Jeff: How to schedule a Halide program for a CGRA, ideas on syntactic sugar for easier scheduling, Raj: PDQ
 28 Oct - Jack: Application pipelining for CGRAs, Kalhan + Po-Han: Improved Amber results
 04 Nov - Max + Olivia: Initial sketch for sparse memory hardware, and how to compile to it, TBD
 11 Nov - SystemX fall conference
@@ -93,6 +88,11 @@ Su Mo Tu We Th Fr Sa    Su Mo Tu We Th Fr Sa    Su Mo Tu We Th Fr Sa
 02 Sep - Adrian Sampson
 09 Sep - Magma Revision (Lenny, Raj)
 16 Sep - Sparse Compiler (Olivia)
+23 Sep - Kayvon Fatahalian: How to think about systems
+30 Sep - Priyanka Raina: AHA goals
+07 Oct - All Students: Autumn goals
+14 Oct - Affiliates meeting
+21 Oct - Jeff: How to schedule a Halide program for a CGRA, ideas on syntactic sugar for easier scheduling, Raj: PDQ
 ```
 #### Past events - 2020
 ```
