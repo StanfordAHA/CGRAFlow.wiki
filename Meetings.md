@@ -32,7 +32,7 @@ Full group meetings biweekly.
 04 Nov - Max + Olivia: Initial sketch for sparse memory hardware, and how to compile to it, TBD
 11 Nov - SystemX fall conference
 18 Nov - Pat: Denotational hardware, TBD
-25 Nov - TBD
+25 Nov - No meeting (Thanksgiving)
 02 Dec - Affiliates meeting
 09 Dec - TBD
 </pre>
