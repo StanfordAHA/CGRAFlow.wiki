@@ -31,7 +31,7 @@ Full group meetings biweekly.
 28 Oct - Jack: Application pipelining for CGRAs, Kalhan + Po-Han: Improved Amber results
 04 Nov - Max + Olivia: Initial sketch for sparse memory hardware, and how to compile to it, TBD
 11 Nov - SystemX fall conference
-18 Nov - Pat, TBD
+18 Nov - Pat: Denotational hardware, TBD
 25 Nov - TBD
 02 Dec - Affiliates meeting
 09 Dec - TBD
