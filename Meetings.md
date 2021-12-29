@@ -12,7 +12,7 @@ For the second week and on, we'll let you know later.
     If we resume meeting in person: Wed 1:30-3pm in Fujitsu Room 403 in Gates. 
 
 Zoom:
-Join from PC, Mac, Linux, iOS or Android: https://stanford.zoom.us/j/92743153085?pwd=c3B6WEU4aFZvRmJaTmd0UDFYZmczUT09
+Join from PC, Mac, Linux, iOS or Android: https://stanford.zoom.us/j/92743153085
 See Eiko e-mail for password and more details about how to join the Zoom meeting.
 
 ```
