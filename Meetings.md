@@ -1,10 +1,25 @@
-### Autumn 2021
+### Winter 2021
 
-AHA meetings will be in person in the autumn quarter in Packard 204 on Thursdays, 1 - 2:30 pm.
-We will also stream over Zoom: https://stanford.zoom.us/j/7574194213. 
-Monthly "big" meetings with industry members generally take place on the first Thursday of each month, check your email for updates. For password see email, or ask Eiko or any fellow group member. 
+From Eiko email 12/29/2021:
+```
+We have updates for the AHA weekly group meeting schedule in Winter. It'll be moved to Wednesday.
+
+The first meeting is on January 5 (Wed) at 1:00-2:30pm on Zoom. 
+
+For the second week and on, we'll let you know later.
+
+    If we stay on Zoom: Wed 1-2:30pm via the same link.
+    If we resume meeting in person: Wed 1:30-3pm in Fujitsu Room 403 in Gates. 
+
+Zoom:
+Join from PC, Mac, Linux, iOS or Android: https://stanford.zoom.us/j/92743153085?pwd=c3B6WEU4aFZvRmJaTmd0UDFYZmczUT09
+See Eiko e-mail for password and more details about how to join the Zoom meeting.
+
+```
 
 <!--
+Monthly "big" meetings with industry members generally take place on the first Thursday of each month, check your email for updates. For password see email, or ask Eiko or any fellow group member. 
+
 Details for attending the *big meeting* with affiliates:
 ```
 Join from PC, Mac, Linux, iOS or Android: https://stanford.zoom.us/j/94808050496?pwd=ZDFZd0xFNGdOYzFUbS9saDR0SktvUT09 
@@ -27,14 +42,7 @@ Or Telephone:
 -->
 <b>Upcoming</b>
 <pre>
-Full group meetings biweekly.
-28 Oct - Jack: Application pipelining for CGRAs, Kalhan + Po-Han: Improved Amber results
-04 Nov - Max + Olivia: Initial sketch for sparse memory hardware, and how to compile to it, TBD
-11 Nov - SystemX fall conference
-18 Nov - Pat: Denotational hardware, TBD
-25 Nov - No meeting (Thanksgiving)
-02 Dec - Affiliates meeting
-09 Dec - TBD
+05 Jan (WED) - First meeting of 2022
 </pre>
 
 
@@ -43,15 +51,17 @@ Full group meetings biweekly.
 
 <b>Calendars</b>
 <pre>
-% cal 4 2021 -A 2
-       April                    May                     June          
-Su Mo Tu We Th Fr Sa    Su Mo Tu We Th Fr Sa    Su Mo Tu We Th Fr Sa  
-             1  2  3                       1           1  2  3  4  5  
- 4  5  6  7  8  9 10     2  3  4  5  6  7  8     6  7  8  9 10 11 12  
-11 12 13 14 15 16 17     9 10 11 12 13 14 15    13 14 15 16 17 18 19  
-18 19 20 21 22 23 24    16 17 18 19 20 21 22    20 21 22 23 24 25 26  
-25 26 27 28 29 30       23 24 25 26 27 28 29    27 28 29 30           
-                        30 31                                       
+%  cal 1 2022 -A 2
+
+      January                 February                 March
+Su Mo Tu We Th Fr Sa    Su Mo Tu We Th Fr Sa    Su Mo Tu We Th Fr Sa
+                   1           1  2  3  4  5           1  2  3  4  5
+ 2  3  4  5  6  7  8     6  7  8  9 10 11 12     6  7  8  9 10 11 12
+ 9 10 11 12 13 14 15    13 14 15 16 17 18 19    13 14 15 16 17 18 19
+16 17 18 19 20 21 22    20 21 22 23 24 25 26    20 21 22 23 24 25 26
+23 24 25 26 27 28 29    27 28                   27 28 29 30 31
+30 31
+
 </pre>
 
 [https://registrar.stanford.edu/academic-calendar Stanford Academic Calendar] 
@@ -93,6 +103,13 @@ Su Mo Tu We Th Fr Sa    Su Mo Tu We Th Fr Sa    Su Mo Tu We Th Fr Sa
 07 Oct - All Students: Autumn goals
 14 Oct - Affiliates meeting
 21 Oct - Jeff: How to schedule a Halide program for a CGRA, ideas on syntactic sugar for easier scheduling, Raj: PDQ
+28 Oct - Jack: Application pipelining for CGRAs, Kalhan + Po-Han: Improved Amber results
+04 Nov - Max + Olivia: Initial sketch for sparse memory hardware, and how to compile to it, TBD
+11 Nov - SystemX fall conference
+18 Nov - Pat: Denotational hardware, TBD
+25 Nov - No meeting (Thanksgiving)
+02 Dec - Affiliates meeting
+09 Dec - TBD
 ```
 #### Past events - 2020
 ```
