@@ -42,7 +42,17 @@ Or Telephone:
 -->
 <b>Upcoming</b>
 <pre>
-05 Jan (WED) - First meeting of 2022
+05 Jan - First meeting of 2022
+12 Jan - Winter Goals (Everyone presenting)
+19 Jan - Available
+26 Jan - Available
+02 Feb - Available
+09 Feb - Affiliates meeting. Talk 1: Amber architecture and results (Kathleen Feng), Talk 2: Automatic pipelining for CGRAs - Techniques, analysis and future directions (Jack Melchert) 
+16 Feb - Available
+23 Feb - Available
+02 Mar - Affiliates meeting. Talk 1: Sara Achour, Talk 2: TBD
+09 Mar - Available
+
 </pre>
 
 
