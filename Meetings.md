@@ -44,7 +44,7 @@ Or Telephone:
 <pre>
 05 Jan - First meeting of 2022
 12 Jan - Winter Goals (Everyone presenting)
-19 Jan - Talk 1: DISTAL: The distributed tensor algebra compiler (Rohan Yadav), Talk 2: Available
+19 Jan - Talk 1: DISTAL: The distributed tensor algebra compiler (Rohan Yadav), Talk 2: Discussion on CGRA memories with a ready/valid interface (Qiaoyi Liu, Max Strange, Taeyoung Kong)
 26 Jan - Available
 02 Feb - Available
 09 Feb - Affiliates meeting. Talk 1: Amber architecture and results (Kathleen Feng), Talk 2: Automatic pipelining for CGRAs - Techniques, analysis and future directions (Jack Melchert) 
