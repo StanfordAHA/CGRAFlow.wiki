@@ -1,15 +1,7 @@
 ### Winter 2021
 
-From Eiko email 12/29/2021:
 ```
-We have updates for the AHA weekly group meeting schedule in Winter. It'll be moved to Wednesday.
-
-The first meeting is on January 5 (Wed) at 1:00-2:30pm on Zoom. 
-
-For the second week and on, we'll let you know later.
-
-    If we stay on Zoom: Wed 1-2:30pm via the same link.
-    If we resume meeting in person: Wed 1:30-3pm in Fujitsu Room 403 in Gates. 
+Wed 1:30-3pm in Fujitsu Room 403 in Gates. 
 
 Zoom:
 Join from PC, Mac, Linux, iOS or Android: https://stanford.zoom.us/j/92743153085
