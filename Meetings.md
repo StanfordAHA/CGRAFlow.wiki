@@ -1,13 +1,11 @@
 ### Winter 2021
 
-```
 Wed 1:30-3pm in Fujitsu Room 403 in Gates. 
 
 Zoom:
 Join from PC, Mac, Linux, iOS or Android: https://stanford.zoom.us/j/92743153085
 See Eiko e-mail for password and more details about alternative ways to join the Zoom meeting.
 
-```
 
 <!--
 Monthly "big" meetings with industry members generally take place on the first Thursday of each month, check your email for updates. For password see email, or ask Eiko or any fellow group member. 
