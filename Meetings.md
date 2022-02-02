@@ -2,8 +2,8 @@
 
 Wed 1:30-3pm in Fujitsu Room 403 in Gates. 
 
-Zoom:
-Join from PC, Mac, Linux, iOS or Android: https://stanford.zoom.us/j/92743153085
+Zoom: <br>
+Join from PC, Mac, Linux, iOS or Android: https://stanford.zoom.us/j/92743153085 <br>
 See Eiko e-mail for password and more details about alternative ways to join the Zoom meeting.
 
 
