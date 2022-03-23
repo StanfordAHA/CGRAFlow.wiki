@@ -36,14 +36,6 @@ Or Telephone:
 -->
 <b>Upcoming</b>
 <pre>
-05 Jan - First meeting of 2022
-12 Jan - Winter Goals (Everyone presenting)
-19 Jan - Talk 1: DISTAL: The distributed tensor algebra compiler (Rohan Yadav), Talk 2: Discussion on CGRA memories with a ready/valid interface (Qiaoyi Liu, Max Strange, Taeyoung Kong)
-26 Jan - Talk 1: Smart component demonstration on Onyx (Lenny), Talk 2: Available
-02 Feb - Available
-09 Feb - Affiliates meeting. Talk 1: Amber architecture and results (Kathleen Feng), Talk 2: Automatic pipelining for CGRAs - Techniques, analysis and future directions (Jack Melchert) 
-16 Feb - Onyx Magma Update Hackathon
-23 Feb - Talk 1: Global buffer power optimizations and DPR improvements (Taeyoung, Kalhan), Talk 2: GOMACTech practice talk (Ross)
 02 Mar - Affiliates meeting. Talk 1: Sara Achour, Talk 2: Fuzzing SMT Solvers (Aina Niemetz)
 09 Mar - Talk 1: CGRA DSE for Onyx including PE, MEM and interconnect exploration (Po-Han), Talk 2: Memory hardware with sparsity support (Max)
 </pre>
@@ -70,6 +62,19 @@ Su Mo Tu We Th Fr Sa    Su Mo Tu We Th Fr Sa    Su Mo Tu We Th Fr Sa
 [https://registrar.stanford.edu/academic-calendar Stanford Academic Calendar] 
 (https://registrar.stanford.edu)/academic-calendar)
 
+#### Past events - 2022
+```
+05 Jan - First meeting of 2022
+12 Jan - Winter Goals (Everyone presenting)
+19 Jan - Talk 1: DISTAL: The distributed tensor algebra compiler (Rohan Yadav), Talk 2: Discussion on CGRA memories with a ready/valid interface (Qiaoyi Liu, Max Strange, Taeyoung Kong)
+26 Jan - Talk 1: Smart component demonstration on Onyx (Lenny), Talk 2: Available
+02 Feb - Available
+09 Feb - Affiliates meeting. Talk 1: Amber architecture and results (Kathleen Feng), Talk 2: Automatic pipelining for CGRAs - Techniques, analysis and future directions (Jack Melchert) 
+16 Feb - Onyx Magma Update Hackathon
+23 Feb - Talk 1: Global buffer power optimizations and DPR improvements (Taeyoung, Kalhan), Talk 2: GOMACTech practice talk (Ross)
+02 Mar - Affiliates meeting. Talk 1: Sara Achour, Talk 2: Fuzzing SMT Solvers (Aina Niemetz)
+09 Mar - Talk 1: CGRA DSE for Onyx including PE, MEM and interconnect exploration (Po-Han), Talk 2: Memory hardware with sparsity support (Max)
+```
 #### Past events - 2021
 ```
 14 Jan - Goals for winter quarter
