@@ -35,8 +35,15 @@ Or Telephone:
 -->
 <b>Upcoming</b>
 <pre>
-02 Mar - Affiliates meeting. Talk 1: Sara Achour, Talk 2: Fuzzing SMT Solvers (Aina Niemetz)
-09 Mar - Talk 1: CGRA DSE for Onyx including PE, MEM and interconnect exploration (Po-Han), Talk 2: Memory hardware with sparsity support (Max)
+Mar 30 - Spring quarter goals meeting
+Apr 6 (Affiliates meeting) -
+    Talk 1: Use of MLIR in magma (Raj, Ross, Lenny) 
+    Talk 2: Formalizing sparse tensor algebra (Scott)
+Apr 13 - 
+    Talk 1: Onyx architecture and tapeout update (Kalhan)
+Apr 20 - 
+    Talk 1: Sparse neural network framework (Fred)
+    Talk 2: Kavya's chip architecture and tapeout update (Kavya)
 </pre>
 
 
