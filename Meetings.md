@@ -43,7 +43,8 @@ Apr 13 -
     Talk 1: Onyx architecture and tapeout update (Kalhan)
 Apr 20 - 
     Talk 1: Sparse neural network framework (Fred)
-    Talk 2: Kavya's chip architecture and tapeout update (Kavya)
+Apr 27 - 
+    Talk 1: Kavya's chip architecture and tapeout update (Kavya)
 </pre>
 
 
