@@ -43,8 +43,17 @@ Apr 13 -
     Talk 1: Onyx architecture and tapeout update (Kalhan)
 Apr 20 - 
     Talk 1: Sparse neural network framework (Fred)
-Apr 27 - 
-    Talk 1: Kavya's chip architecture and tapeout update (Kavya)
+Apr 27 - Cancelled
+May 4 - Talk 1: Kavya's chip architecture and tapeout update (Kavya), Talk 2: hgdb (Keyi)
+May 11 
+May 18
+May 25 Talk 1: Stream abstractions (Pat), Talk 2: Dense memory tile optimizations (Jake)
+June 1 (Affiliates Meeting) Talk 1: Algorithms, Architectures, and Silicon for Accurate and Energy-Efficient Natural Language Processing (Thierry Tambe, Harvard University), Talk 2: Available
+June 8 Talk 1: Amber VLSI practice talk, Talk 2: Available
+June 15 
+June 22 
+June 29 Talk 1: Mflowgen DAC practice talk, Talk 2: Available
+July 6 (Affiliates Meeting)
 </pre>
 
 
