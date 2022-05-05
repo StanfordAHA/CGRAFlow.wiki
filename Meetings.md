@@ -1,4 +1,4 @@
-### Spring 2021
+### Spring 2022
 
 Wed 1:30-3pm in Fujitsu Room 403 in Gates. 
 
