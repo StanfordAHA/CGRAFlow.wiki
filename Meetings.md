@@ -44,7 +44,7 @@ June 1 (Affiliates Meeting) -
     Talk 1: Algorithms, Architectures, and Silicon for Accurate and Energy-Efficient Natural Language Processing (Thierry Tambe, Harvard University)
     Talk 2: Available
 June 8 - 
-    Talk 1: Amber VLSI practice talk
+    Talk 1: Amber VLSI practice talk (Alex)
     Talk 2: Available
 June 15 
 June 22 
