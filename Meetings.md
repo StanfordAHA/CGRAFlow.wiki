@@ -35,7 +35,7 @@ Or Telephone:
 -->
 <b>Upcoming</b>
 <pre>
-May 11 
+May 11 - How to maintain large codebases (Chris, Clark)
 May 18
 May 25 - 
     Talk 1: Stream abstractions (Pat)
