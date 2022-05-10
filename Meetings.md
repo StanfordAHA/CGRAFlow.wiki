@@ -50,7 +50,7 @@ June 15
 June 22 
 June 29 -
     Talk 1: Mflowgen DAC practice talk
-    Talk 2: Available
+    Talk 2: Multi-tenancy on CGRAs (Taeyoung)
 July 6 (Affiliates Meeting)
 </pre>
 
