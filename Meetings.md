@@ -35,8 +35,6 @@ Or Telephone:
 -->
 <b>Upcoming</b>
 <pre>
-May 11 - Cancelled
-May 18 - How to maintain large codebases (Chris, Clark)
 May 25 - 
     Talk 1: Stream abstractions (Pat)
     Talk 2: Dense memory tile optimizations (Jake)
@@ -98,6 +96,8 @@ Apr 20 -
     Talk 1: Sparse neural network framework (Fred)
 Apr 27 - Cancelled
 May 4 - Talk 1: Kavya's chip architecture and tapeout update (Kavya), Talk 2: hgdb (Keyi)
+May 11 - Cancelled
+May 18 - How to maintain large codebases (Chris, Clark)
 ```
 #### Past events - 2021
 ```
