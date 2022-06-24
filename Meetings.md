@@ -49,7 +49,7 @@ July 27 -
 Aug 3
 Aug 10 -
     Talk 1: Amber JSSC paper review (Kathleen)
-    Talk 2: Chip design review (Kavya)
+    Talk 2: VDF and ECC point multiplication chip design review (Kavya)
 Aug 17
 Aug 24 - AHA Retreat
 Aug 31
