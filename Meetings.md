@@ -38,22 +38,28 @@ Or Telephone:
 June 29 -
     Talk 1: Mflowgen DAC practice talk (Chris)
     Talk 2: Available
-July 6 (Affiliates Meeting)
-July 13
+July 6 
+July 13 (Affiliates Meeting)
+    Talk 1:
+    Talk 2:
 July 20
-July 27 - 
+July 27 -
     Talk 1: Sneha
     Talk 2: Analysis of fully statically scheduled vs valid only vs ready-valid dense memories for CGRAs (Jake)
 Aug 3
-Aug 10 - 
+Aug 10 -
     Talk 1: Amber JSSC paper review (Kathleen)
     Talk 2: Chip design review (Kavya)
 Aug 17
 Aug 24 - AHA Retreat
 Aug 31
 Sep 7 (Affiliates Meeting)
+    Talk 1:
+    Talk 2:
 Sep 14
 Sep 21
+    Talk 1: 
+    Talk 2:
 </pre>
 
 
