@@ -1,4 +1,4 @@
-### Spring 2022
+### Summer 2022
 
 Wed 1:30-3pm in Fujitsu Room 403 in Gates. 
 
@@ -35,21 +35,25 @@ Or Telephone:
 -->
 <b>Upcoming</b>
 <pre>
-May 25 - 
-    Talk 1: Stream abstractions (Pat)
-    Talk 2: Dense memory tile optimizations (Jake)
-June 1 (Affiliates Meeting) - 
-    Talk 1: Algorithms, Architectures, and Silicon for Accurate and Energy-Efficient Natural Language Processing (Thierry Tambe, Harvard University)
-    Talk 2: Available
-June 8 - 
-    Talk 1: Amber VLSI practice talk (Alex)
-    Talk 2: Available
-June 15 
-June 22 
 June 29 -
-    Talk 1: Mflowgen DAC practice talk
+    Talk 1: Mflowgen DAC practice talk (Chris)
     Talk 2: Available
 July 6 (Affiliates Meeting)
+July 13
+July 20
+July 27 - 
+    Talk 1: Sneha
+    Talk 2: Analysis of fully statically scheduled vs valid only vs ready-valid dense memories for CGRAs (Jake)
+Aug 3
+Aug 10 - 
+    Talk 1: Amber JSSC paper review (Kathleen)
+    Talk 2: Chip design review (Kavya)
+Aug 17
+Aug 24 - AHA Retreat
+Aug 31
+Sep 7 (Affiliates Meeting)
+Sep 14
+Sep 21
 </pre>
 
 
@@ -98,6 +102,13 @@ Apr 27 - Cancelled
 May 4 - Talk 1: Kavya's chip architecture and tapeout update (Kavya), Talk 2: hgdb (Keyi)
 May 11 - Cancelled
 May 18 - How to maintain large codebases (Chris, Clark)
+May 25 - 
+    Talk 1: Stream abstractions (Pat)
+    Talk 2: Dense memory tile optimizations (Jake)
+June 1 (Affiliates Meeting) - 
+    Talk 1: Algorithms, Architectures, and Silicon for Accurate and Energy-Efficient Natural Language Processing (Thierry Tambe, Harvard University)
+June 8 - 
+    Talk 1: Amber VLSI practice talk (Alex)
 ```
 #### Past events - 2021
 ```
