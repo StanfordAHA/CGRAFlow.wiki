@@ -58,7 +58,7 @@ Sep 7 (Affiliates Meeting)
     Talk 2:
 Sep 14
 Sep 21
-    Talk 1: 
+    Talk 1: PEak tutorial (Caleb)
     Talk 2:
 </pre>
 
