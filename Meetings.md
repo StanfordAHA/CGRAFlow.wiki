@@ -40,8 +40,8 @@ June 29 -
     Talk 2: Available
 July 6 
 July 13 (Affiliates Meeting)
-    Talk 1:
-    Talk 2:
+    Talk 1: James
+    Talk 2: Ankita
 July 20
 July 27 -
     Talk 1: Sneha
