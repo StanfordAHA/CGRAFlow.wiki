@@ -1,43 +1,18 @@
 ### Summer 2022
 
+Note for summer quarter, we will be meeting every other week instead of weekly, see schedule below.
+
 Wed 1:30-3pm in Fujitsu Room 403 in Gates. 
 
 NOTE First meeting of each month is usually our monthly affiliates meeting. It uses a different zoom:<br>
 https://stanford.zoom.us/j/96451940327 ... see email and/or ask Eiko for password.
 
-Regular weekly zoom: <br>
+Regular (bi)weekly zoom: <br>
 Join from PC, Mac, Linux, iOS or Android: https://stanford.zoom.us/j/92743153085 <br>
 See Eiko e-mail for password and more details about alternative ways to join the Zoom meeting.
 
-
-<!--
-Monthly "big" meetings with industry members generally take place on the first Thursday of each month, check your email for updates. For password see email, or ask Eiko or any fellow group member. 
-
-Details for attending the *big meeting* with affiliates:
-```
-Join from PC, Mac, Linux, iOS or Android: https://stanford.zoom.us/j/94808050496?pwd=ZDFZd0xFNGdOYzFUbS9saDR0SktvUT09 
-    Password: see email and/or ask Eiko for password
-
-Or iPhone one-tap (US Toll): +18333021536,,94808050496# or +16507249799,,94808050496#
-
-Or Telephone:
-    Dial: +1 650 724 9799 (US, Canada, Caribbean Toll) or +1 833 302 1536 (US, Canada, Caribbean Toll Free)
-         
-    Meeting ID: 948 0805 0496
-    Password: see email and/or ask Eiko for password
-    International numbers available: https://stanford.zoom.us/u/at4Ut8UvW 
-
-    Meeting ID: 948 0805 0496
-    Password: see email and/or ask Eiko for password
-    SIP: 94808050496@zoomcrc.com
-    Password: see email and/or ask Eiko for password
-```
--->
 <b>Upcoming</b>
 <pre>
-June 29 -
-    Talk 1: Mflowgen DAC practice talk (Chris)
-    Talk 2: Available
 July 6 
 July 13 (Affiliates Meeting)
     Talk 1: James
@@ -115,6 +90,9 @@ June 1 (Affiliates Meeting) -
     Talk 1: Algorithms, Architectures, and Silicon for Accurate and Energy-Efficient Natural Language Processing (Thierry Tambe, Harvard University)
 June 8 - 
     Talk 1: Amber VLSI practice talk (Alex)
+June 29 -
+    Talk 1: Mflowgen DAC practice talk (Chris)
+    Talk 2: Available
 ```
 #### Past events - 2021
 ```
