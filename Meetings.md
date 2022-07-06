@@ -13,28 +13,28 @@ See Eiko e-mail for password and more details about alternative ways to join the
 
 <b>Upcoming</b>
 <pre>
-July 6 
-July 13 (Affiliates Meeting)
+July 6 - No meeting
+July 13 (Affiliates Meeting) -
     Talk 1: James
     Talk 2: Ankita
-July 20
+July 20 - No meeting
 July 27 -
     Talk 1: Sneha
     Talk 2: Analysis of fully statically scheduled vs valid only vs ready-valid dense memories for CGRAs (Jake)
-Aug 3
+Aug 3 - No meeting
 Aug 10 -
     Talk 1: Amber JSSC paper review (Kathleen)
     Talk 2: VDF and ECC point multiplication chip design review (Kavya)
-Aug 17
+Aug 17 - No meeting
 Aug 24 - AHA Retreat
-Aug 31
+Aug 31 - No meeting
 Sep 7 (Affiliates Meeting)
     Talk 1:
     Talk 2:
-Sep 14
+Sep 14 - No meeting
 Sep 21
     Talk 1: PEak tutorial (Caleb)
-    Talk 2:
+    Talk 2: Available
 </pre>
 
 
