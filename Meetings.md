@@ -13,32 +13,13 @@ See Eiko e-mail for password and more details about alternative ways to join the
 
 <b>Upcoming</b>
 <pre>
-Jul 6 - No meeting
-Jul 13 (Affiliates Meeting) -
-    Talk 1: James
-    Talk 2: Ankita
-
-Jul 20 - No meeting
-Jul 27 -
-    Talk 1: Sneha
-    Talk 2: Analysis of fully statically scheduled vs valid only vs ready-valid dense memories for CGRAs (Jake)
-
-Aug 3 - No meeting
-Aug 10 -
-    Talk 1: Amber JSSC paper review (Kathleen)
-    Talk 2: VDF and ECC point multiplication chip design review (Kavya)
-
-Aug 17 - No meeting
-Aug 24 - AHA Retreat
-Aug 31 - No meeting
-Sep 7 (Affiliates Meeting)
-    Talk 1: Available
-    Talk 2: Available
-
-Sep 14 - No meeting
-Sep 21
-    Talk 1: PEak tutorial (Caleb)
-    Talk 2: Available
+Sep 7 - Design review of each onyx component (PE, pond, dense MEM, sparse MEM, GLB, GLC, SoC) in terms of features, functional verification/unit tests, timing, area, power) - Onyx Team
+Sep 14 - Available
+Sep 21 - PEak tutorial (Caleb)
+Sep 28 - Available
+Oct 5 - Affiliates meeting
+Oct 12 - Meta mapper extensions based on the Buchwald work (Ross)
+Oct 19 - Agda and space time scheduling (Pat)
 </pre>
 
 
@@ -97,6 +78,24 @@ June 8 -
 June 29 -
     Talk 1: Mflowgen DAC practice talk (Chris)
     Talk 2: Available
+Jul 6 - No meeting
+Jul 13 (Affiliates Meeting) -
+    Talk 1: James
+    Talk 2: Ankita
+
+Jul 20 - No meeting
+Jul 27 -
+    Talk 1: Sneha
+    Talk 2: Analysis of fully statically scheduled vs valid only vs ready-valid dense memories for CGRAs (Jake)
+
+Aug 3 - No meeting
+Aug 10 -
+    Talk 1: Amber JSSC paper review (Kathleen)
+    Talk 2: VDF and ECC point multiplication chip design review (Kavya)
+
+Aug 17 - No meeting
+Aug 24 - AHA Retreat
+Aug 31 - No meeting
 ```
 #### Past events - 2021
 ```
