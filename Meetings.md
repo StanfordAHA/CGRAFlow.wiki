@@ -16,7 +16,7 @@ See Eiko e-mail for password and more details about alternative ways to join the
 Sep 7 - Design review of each onyx component (PE, pond, dense MEM, sparse MEM, GLB, GLC, SoC) in terms of features, functional verification/unit tests, timing, area, power) - Onyx Team
 Sep 14 - Available
 Sep 21 - PEak tutorial (Caleb)
-Sep 28 - IIBAB: If it has been asked before (Chris)
+Sep 28 - IIBAB: If it has been asked before (Chris), Unified Buffer vs PolyEDDO (Qiaoyi)
 Oct 5 - Affiliates meeting - Hardware and software of sparse ML (Fred)
 Oct 12 - Meta mapper extensions based on the Buchwald work (Ross), Analog LISP
 Oct 19 - Agda and space time scheduling (Pat)
