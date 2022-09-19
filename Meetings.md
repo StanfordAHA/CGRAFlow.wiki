@@ -13,8 +13,6 @@ See Eiko e-mail for password and more details about alternative ways to join the
 
 <b>Upcoming</b>
 <pre>
-Sep 7 - Design review of each onyx component (PE, pond, dense MEM, sparse MEM, GLB, GLC, SoC) in terms of features, functional verification/unit tests, timing, area, power) - Onyx Team
-Sep 14 - Available
 Sep 21 - PEak tutorial (Caleb)
 Sep 28 - IIBAB: If it has been asked before (Chris), Unified Buffer vs PolyEDDO (Qiaoyi)
 Oct 5 - Affiliates meeting - Hardware and software for sparse ML (Fred)
@@ -97,6 +95,8 @@ Aug 10 -
 Aug 17 - No meeting
 Aug 24 - AHA Retreat
 Aug 31 - No meeting
+Sep 7 - Design review of each onyx component (PE, pond, dense MEM, sparse MEM, GLB, GLC, SoC) in terms of features, functional verification/unit tests, timing, area, power) - Onyx Team
+Sep 14 - No meeting
 ```
 #### Past events - 2021
 ```
