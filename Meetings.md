@@ -16,7 +16,7 @@ See Eiko e-mail for password and more details about alternative ways to join the
 Sep 21 - PEak tutorial (Caleb)
 Sep 28 - IIBAB: If it has been asked before (Chris), Unified Buffer vs PolyEDDO (Qiaoyi)
 Oct 5 - Affiliates meeting - Hardware and software for sparse ML (Fred)
-Oct 12 - Meta mapper extensions based on the Buchwald work (Ross), Analog LISP (Sara)
+Oct 12 - Meta mapper extensions based on the Buchwald work (Ross)
 Oct 19 - Agda and space time scheduling (Pat), Sparsity support in Oynx (Max)
 Oct 26 - Optimization in SMT solving (Nestan)
 </pre>
