@@ -15,7 +15,7 @@ See Eiko e-mail for password and more details about alternative ways to join the
 <pre>
 Sep 21 - PEak tutorial (Caleb)
 Sep 28 - IIBAB: If it has been asked before (Chris)
-Oct 5 - Affiliates meeting - Hardware and software for sparse ML (Fred)
+Oct 5 - Affiliates meeting - Hardware and software for sparse ML (Fred), Summary of the PCAST report on Revitalizing the U.S. Semiconductor Ecosystem (Priyanka)
 Oct 12 - Meta mapper extensions based on the Buchwald work (Ross), Unified Buffer vs PolyEDDO (Qiaoyi)
 Oct 19 - Agda and space time scheduling (Pat), Sparsity support in Oynx (Max)
 Oct 26 - Optimization in SMT solving (Nestan)
