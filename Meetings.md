@@ -19,6 +19,8 @@ Oct 5 - Affiliates meeting - Hardware and software for sparse ML (Fred), Summary
 Oct 12 - FMCAD practice talk (Ross), Unified Buffer vs PolyEDDO (Qiaoyi)
 Oct 19 - Sparsity support in Oynx (Max)
 Oct 26 - Optimization in SMT solving (Nestan)
+Nov 2 - Onyx tapeout review (Chris and the tapeout team)
+Nov 9 - Brainstorming for the next AHA chip and tools
 </pre>
 
 
