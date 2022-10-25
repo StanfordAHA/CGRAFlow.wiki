@@ -21,6 +21,12 @@ Oct 19 - Sparsity support in Oynx (Max)
 Oct 26 - Optimization in SMT solving (Nestan)
 Nov 2 - Onyx tapeout review (Chris and the tapeout team)
 Nov 9 - Brainstorming for the next AHA chip and tools
+Nov 16 - No AHA meeting. Please attend the SystemX fall conference.
+Nov 23 - No AHA meeting due to Thanksgiving
+Nov 30 - Available
+Dec 7 - Available
+Dec 14 - Available
+Dec 21 - No AHA meeting due to winter break
 </pre>
 
 
