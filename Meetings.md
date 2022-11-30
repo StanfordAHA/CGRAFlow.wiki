@@ -12,7 +12,7 @@ See Eiko e-mail for password and more details about alternative ways to join the
 <b>Upcoming</b>
 <pre>
 Nov 23 - No AHA meeting due to Thanksgiving
-Nov 30 - Available
+Nov 30 - Brainstorming for next chip
 Dec 07 - Available
 Dec 14 - Available
 Dec 21 - No AHA meeting due to winter break
