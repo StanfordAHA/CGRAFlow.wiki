@@ -5,7 +5,7 @@ Wed 1:30-3pm in Fujitsu Room 403 in Gates.
 NOTE First meeting of each month is usually our monthly affiliates meeting. It uses a different zoom:<br>
 https://stanford.zoom.us/j/96451940327 ... see email and/or ask Eiko for password.
 
-Regular (bi)weekly zoom: <br>
+Regular zoom: <br>
 Join from PC, Mac, Linux, iOS or Android: https://stanford.zoom.us/j/92743153085 <br>
 See Eiko e-mail for password and more details about alternative ways to join the Zoom meeting.
 
