@@ -1,6 +1,4 @@
-### Summer 2022
-
-Note for summer quarter, we will be meeting every other week instead of weekly, see schedule below.
+### Fall 2022
 
 Wed 1:30-3pm in Fujitsu Room 403 in Gates. 
 
@@ -13,15 +11,6 @@ See Eiko e-mail for password and more details about alternative ways to join the
 
 <b>Upcoming</b>
 <pre>
-Sep 21 - PEak tutorial (Caleb)
-Sep 28 - IIBAB: If it has been asked before (Chris)
-Oct 5 - Affiliates meeting - Hardware and software for sparse ML (Fred), Summary of the PCAST report on Revitalizing the U.S. Semiconductor Ecosystem (Priyanka)
-Oct 12 - FMCAD practice talk (Ross), Unified Buffer vs PolyEDDO (Qiaoyi)
-Oct 19 - Sparsity support in Oynx (Max)
-Oct 26 - Optimization in SMT solving (Nestan)
-Nov 2 - Onyx tapeout review (Chris and the tapeout team), Brainstorming for the next AHA chip and tools
-Nov 9 - Talks by Qualcomm (1) SOC design lifecycle at Qualcomm (Madan) (2) ML Assisted SOC design (Rajeev) 
-Nov 16 - No AHA meeting. Please attend the SystemX fall conference.
 Nov 23 - No AHA meeting due to Thanksgiving
 Nov 30 - Available
 Dec 7 - Available
@@ -105,6 +94,15 @@ Aug 24 - AHA Retreat
 Aug 31 - No meeting
 Sep 7 - Design review of each onyx component (PE, pond, dense MEM, sparse MEM, GLB, GLC, SoC) in terms of features, functional verification/unit tests, timing, area, power) - Onyx Team
 Sep 14 - No meeting
+Sep 21 - PEak tutorial (Caleb)
+Sep 28 - IIBAB: If it has been asked before (Chris)
+Oct 5 - Affiliates meeting - Hardware and software for sparse ML (Fred), Summary of the PCAST report on Revitalizing the U.S. Semiconductor Ecosystem (Priyanka)
+Oct 12 - FMCAD practice talk (Ross), Unified Buffer vs PolyEDDO (Qiaoyi)
+Oct 19 - Sparsity support in Oynx (Max)
+Oct 26 - Optimization in SMT solving (Nestan)
+Nov 2 - Onyx tapeout review (Chris and the tapeout team), Brainstorming for the next AHA chip and tools
+Nov 9 - Talks by Qualcomm (1) SOC design lifecycle at Qualcomm (Madan) (2) ML Assisted SOC design (Rajeev) 
+Nov 16 - No AHA meeting. Please attend the SystemX fall conference.
 ```
 #### Past events - 2021
 ```
