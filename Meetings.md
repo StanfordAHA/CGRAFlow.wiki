@@ -13,9 +13,9 @@ See Eiko e-mail for password and more details about alternative ways to join the
 <pre>
 Nov 23 - No AHA meeting due to Thanksgiving
 Nov 30 - Brainstorming for next chip
-Dec 07 - Available
-Dec 14 - Available
-Dec 21 - No AHA meeting due to winter break
+Dec 07 - Next chip discussion continued
+Dec 14 - Affiliates meeting: SpDISTAL: Compiling Distributed Sparse Tensor Computations (Rohan Yadav), DALA: Distribution-Agnostic Level Allocation for Multiple Bits-Per-Cell RRAM​ (Anjiang Wei)
+Dec 21 - No AHA meeting due to winter break. Will regroup on Jan 11.
 </pre>
 
 
