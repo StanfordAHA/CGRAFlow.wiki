@@ -14,6 +14,10 @@ See Eiko e-mail for password and more details about alternative ways to join the
 Jan 11 - Affiliates meeting: Talk 1 - Cascade: An Application Pipeline Tool for CGRAs (Jack Melchert, Yuchen Mei), Talk 2 - Available
 Jan 18 - Available
 Jan 25 - Gedeon
+Feb 1
+Feb 8
+Feb 15 - Smart components (Caleb)
+
 </pre>
 
 
