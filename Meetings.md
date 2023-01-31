@@ -15,7 +15,7 @@ Jan 11 - Affiliates meeting: Talk 1 - Cascade: An Application Pipeline Tool for 
 Jan 18 - Available
 Jan 25 - Gedeon : SoC Generation Methodology
 Feb 1
-Feb 8
+Feb 8 - Affiliates meeting: Jack Melchert on Verified Agile Hardware; Mark Horowitz on The Future of High-Speed Links
 Feb 15 - Smart components (Caleb)
 
 </pre>
