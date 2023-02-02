@@ -13,7 +13,7 @@ See Eiko e-mail for password and more details about alternative ways to join the
 <pre>
 Jan 11 - Affiliates meeting: Talk 1 - Cascade: An Application Pipeline Tool for CGRAs (Jack Melchert, Yuchen Mei), Talk 2 - Available
 Jan 18 - No meeting
-Jan 25 - Gedeon : SoC Generation Methodology
+Jan 25 - Gedeon: SoC Generation Methodology
 Feb 1 - No meeting
 Feb 8 - Affiliates meeting: Jack Melchert on Verified Agile Hardware; Mark Horowitz on The Future of High-Speed Links
 Feb 15 - Smart components (Caleb)
