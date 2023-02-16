@@ -16,10 +16,10 @@ Jan 18 - No meeting
 Jan 25 - Gedeon: SoC Generation Methodology
 Feb 1 - No meeting
 Feb 8 - Affiliates meeting: Jack Melchert on Verified Agile Hardware; Mark Horowitz on The Future of High-Speed Links
-Feb 15 - Available
+Feb 15 - No meeting
 Feb 22 - Sneha
 Mar 1 - Smart components (Caleb)
-Mar 8 - Affiliates meeting
+Mar 8 - Affiliates meeting: Jin Yang (Intel) on A Scalable Formal Approach for Correctness-Assured Hardware Design; Yu-Neng Wang on Agile Application-Centric Design of Reconfigurable Analog Circuits
 Mar 15 - Available
 Mar 22 - Perhaps ASPLOS practice talks
 </pre>
