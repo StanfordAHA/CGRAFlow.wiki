@@ -21,7 +21,7 @@ Feb 22 - Sneha
 Mar 1 - Smart components (Caleb)
 Mar 8 - Affiliates meeting: Jin Yang (Intel) on A Scalable Formal Approach for Correctness-Assured Hardware Design; Yu-Neng Wang on Agile Application-Centric Design of Reconfigurable Analog Circuits
 Mar 15 - Available
-Mar 22 - Perhaps ASPLOS practice talks
+Mar 22 - Jack and Olivia: ASPLOS practice talks
 </pre>
 
 
