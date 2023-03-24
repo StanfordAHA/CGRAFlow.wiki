@@ -38,6 +38,8 @@ Su Mo Tu We Th Fr Sa    Su Mo Tu We Th Fr Sa    Su Mo Tu We Th Fr Sa
 [https://registrar.stanford.edu/academic-calendar Stanford Academic Calendar] 
 (https://registrar.stanford.edu)/academic-calendar)
 
+### Past Events
+
 #### Past events - 2023
 ```
 Jan 11 - Affiliates meeting: Talk 1 - Cascade: An Application Pipeline Tool for CGRAs (Jack Melchert, Yuchen Mei), Talk 2 - Available
