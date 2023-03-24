@@ -274,7 +274,7 @@ Dec 21 - No AHA meeting due to winter break. Will regroup on Jan 11.
   (The agenda will be updated on this website if there is any change.)
 </pre>
 
-#### Past events - 2018 ====
+#### Past events - 2018
 <pre>
 5/29 small groups
 6/06 CoreIR group presentation
@@ -300,7 +300,7 @@ Dec 21 - No AHA meeting due to winter break. Will regroup on Jan 11.
       Priyanka/Alex (physical design)
 </pre>
 
-**Past events - further back:**
+### Past events - further back
 <pre>
 dec 07: ISTC Agile Annual Review at Intel
 jan 17: whole group meet, create goals and a schedule
