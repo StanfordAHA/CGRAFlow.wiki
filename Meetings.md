@@ -11,17 +11,9 @@ See Eiko e-mail for password and more details about alternative ways to join the
 
 <b>Upcoming</b>
 <pre>
-Jan 11 - Affiliates meeting: Talk 1 - Cascade: An Application Pipeline Tool for CGRAs (Jack Melchert, Yuchen Mei), Talk 2 - Available
-Jan 18 - No meeting
-Jan 25 - Gedeon: SoC Generation Methodology
-Feb 1 - No meeting
-Feb 8 - Affiliates meeting: Jack Melchert on Verified Agile Hardware; Mark Horowitz on The Future of High-Speed Links
-Feb 15 - No meeting
-Feb 22 - Sneha
-Mar 1 - Smart components (Caleb)
-Mar 8 - Affiliates meeting: Jin Yang (Intel) on A Scalable Formal Approach for Correctness-Assured Hardware Design; Yu-Neng Wang on Agile Application-Centric Design of Reconfigurable Analog Circuits
 Mar 15 - Available
 Mar 22 - Jack and Olivia: ASPLOS practice talks
+Mar 19 - Spring Break?
 </pre>
 
 
@@ -45,6 +37,19 @@ Su Mo Tu We Th Fr Sa    Su Mo Tu We Th Fr Sa    Su Mo Tu We Th Fr Sa
 
 [https://registrar.stanford.edu/academic-calendar Stanford Academic Calendar] 
 (https://registrar.stanford.edu)/academic-calendar)
+
+#### Past events - 2023
+```
+Jan 11 - Affiliates meeting: Talk 1 - Cascade: An Application Pipeline Tool for CGRAs (Jack Melchert, Yuchen Mei), Talk 2 - Available
+Jan 18 - No meeting
+Jan 25 - Gedeon: SoC Generation Methodology
+Feb 1 - No meeting
+Feb 8 - Affiliates meeting: Jack Melchert on Verified Agile Hardware; Mark Horowitz on The Future of High-Speed Links
+Feb 15 - No meeting
+Feb 22 - Sneha
+Mar 1 - Smart components (Caleb)
+Mar 8 - Affiliates meeting: Jin Yang (Intel) on A Scalable Formal Approach for Correctness-Assured Hardware Design; Yu-Neng Wang on Agile Application-Centric Design of Reconfigurable Analog Circuits
+```
 
 #### Past events - 2022
 ```
