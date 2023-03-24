@@ -302,7 +302,7 @@ Dec 21 - No AHA meeting due to winter break. Will regroup on Jan 11.
       Priyanka/Alex (physical design)
 </pre>
 
-### Past events - further back
+#### Past events - further back
 <pre>
 dec 07: ISTC Agile Annual Review at Intel
 jan 17: whole group meet, create goals and a schedule
