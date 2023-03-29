@@ -13,7 +13,7 @@ See Eiko e-mail for password and more details about alternative ways to join the
 <pre>
 Mar 15 - Available
 Mar 22 - Jack and Olivia: ASPLOS practice talks
-Mar 19 - Spring Break?
+Mar 29 - Spring Break?
 </pre>
 
 
