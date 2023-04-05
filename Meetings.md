@@ -13,7 +13,12 @@ See Eiko e-mail for password and more details about alternative ways to join the
 <pre>
 Mar 15 - Available
 Mar 22 - Jack and Olivia: ASPLOS practice talks
-Mar 29 - Spring Break?
+Mar 29 - Spring break
+Apr 5 - No meeting
+Apr 12 - Affiliates Meeting - Talk 1: Enable Resource-Aware Scheduling for Reconfigurable Hardware Accelerators by Qiaoyi Liu, Talk 2: Complete Rewrite Rule Set Generation Using SMT by Ross Daly
+Apr 19 - Available
+Apr 26 - Available
+May 3 - Available
 </pre>
 
 
