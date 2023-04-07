@@ -20,7 +20,7 @@ Apr 19 - Available
 Apr 26 - Available
 May 3 - Available
 May 10 - Affiliates Meeting - Available
-May 17 - Talk 1: Manya
+May 17 - Talk 1: Mosaic: An Interoperable Compiler for Tensor Algebra by Manya Bansal, Talk 2: Available
 May 24 - Available
 May 31 - Available
 June 7 - Available
