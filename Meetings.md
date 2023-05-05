@@ -11,16 +11,16 @@ See Eiko e-mail for password and more details about alternative ways to join the
 
 <b>Upcoming</b>
 <pre>
-Mar 15 - Available
+Mar 15 - No meeting
 Mar 22 - Jack and Olivia: ASPLOS practice talks
 Mar 29 - Spring break
 Apr 5 - No meeting
 Apr 12 - Affiliates Meeting - Talk 1: Enable Resource-Aware Scheduling for Reconfigurable Hardware Accelerators by Qiaoyi Liu, Talk 2: Complete Rewrite Rule Set Generation Using SMT by Ross Daly
-Apr 19 - Available
-Apr 26 - Available
-May 3 - Available
-May 10 - Affiliates Meeting - Talk 1: Mosaic: An Interoperable Compiler for Tensor Algebra by Manya Bansal, Talk 2: Available
-May 17 - Available
+Apr 19 - No meeting
+Apr 26 - Discussion on AHA meeting topics
+May 3 - No meeting
+May 10 - Affiliates Meeting - Talk 1: Mosaic: An Interoperable Compiler for Tensor Algebra by Manya Bansal, Talk 2: MINOTAUR: Enabling Transformer Models at the Edge with Posits and Resistive RAM by Kartik Prabhu
+May 17 - Talk 1: Graph Hardware by Mark Jeffrey, Talk 2: Bringing up a new technology in mflowgen by Po-Han Chen
 May 24 - Available
 May 31 - Available
 June 7 - Available
