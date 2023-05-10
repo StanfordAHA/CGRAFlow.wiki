@@ -11,7 +11,10 @@ See Eiko e-mail for password and more details about alternative ways to join the
 
 <b>Upcoming</b>
 <pre>
-May 10 - Affiliates Meeting - Talk 1: Mosaic: An Interoperable Compiler for Tensor Algebra by Manya Bansal, Talk 2: MINOTAUR: Enabling Transformer Models at the Edge with Posits and Resistive RAM by Kartik Prabhu
+May 10 - Affiliates Meeting
+         Talk 1: Mosaic: An Interoperable Compiler for Tensor Algebra by Manya Bansal
+         Talk 2: MINOTAUR: Enabling Transformer Models at the Edge with Posits and Resistive RAM by Kartik Prabhu
+
 May 17 - Talk 1: Graph Hardware by Mark Jeffrey, Talk 2: Bringing up a new technology in mflowgen by Po-Han Chen
 May 24 - Available
 May 31 - Available
