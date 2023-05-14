@@ -15,12 +15,21 @@ May 10 - Affiliates Meeting
          Talk 1: Mosaic: An Interoperable Compiler for Tensor Algebra by Manya Bansal
          Talk 2: MINOTAUR: Enabling Transformer Models at the Edge with Posits and Resistive RAM by Kartik Prabhu
 
-May 17 - Talk 1: Graph Hardware by Mark Jeffrey
+May 17 - Talk 1: Graph hardware by Mark Jeffrey
          Talk 2: Bringing up a new technology in mflowgen by Po-Han Chen
 
-May 24 - Available
-May 31 - Available
+May 24 - Talk 1: Halide to hardware design review by Jeff Setter
+         Talk 2: Sparse hardware design review by Kalhan Koul
+
+May 31 - Talk 1: Sparse data reorganization by AJ
+         Talk 2: P&R design review by Jack Melchert
+ 
 June 7 - Available
+
+Jun 14 - Available
+
+Jun 21 - Available
+
 </pre>
 
 
