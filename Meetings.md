@@ -24,7 +24,7 @@ May 24 - Talk 1: Halide to hardware design review by Jeff Setter
 May 31 - Talk 1: Sparse data reorganization by AJ
          Talk 2: P&R design review by Jack Melchert
  
-June 7 - Available
+June 7 - Talk 1: Using FPGAs for emulation by Brianna McColm
 
 Jun 14 - Available
 
