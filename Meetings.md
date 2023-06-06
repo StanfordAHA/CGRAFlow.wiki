@@ -16,7 +16,6 @@ May 10 - Affiliates Meeting
          Talk 2: MINOTAUR: Enabling Transformer Models at the Edge with Posits and Resistive RAM by Kartik Prabhu
 
 May 17 - Talk 1: Graph hardware by Mark Jeffrey
-         Talk 2: Bringing up a new technology in mflowgen by Po-Han Chen
 
 May 24 - Talk 1: Halide to hardware design review by Jeff Setter
          Talk 2: Sparse hardware design review by Kalhan Koul
@@ -25,10 +24,17 @@ May 31 - Talk 1: Sparse data reorganization by AJ
          Talk 2: P&R design review by Jack Melchert
  
 June 7 - Talk 1: Using FPGAs for emulation by Brianna McColm
+         Talk 2: Analog verification with digital model checkers by Aron and Akshay 
 
-Jun 14 - Available
+Jun 14 - Affiliates Meeting
+         Talk 1: Sneha
+         Talk 2: GQED by Saranyu Chattopadhyay
 
-Jun 21 - Available
+Jun 21 - Talk 1: Bridging the gap from STA to timing closure by Raj Setaluri
+         Talk 2: Bringing up a new technology in mflowgen by Po-Han Chen
+
+Jun 28 - Talk 1: On-device ML for 5G modems by Ankita Nayak
+         Talk 2: Available
 
 </pre>
 
