@@ -11,29 +11,22 @@ See Eiko e-mail for password and more details about alternative ways to join the
 
 <b>Upcoming</b>
 <pre>
-May 10 - Affiliates Meeting
-         Talk 1: Mosaic: An Interoperable Compiler for Tensor Algebra by Manya Bansal
-         Talk 2: MINOTAUR: Enabling Transformer Models at the Edge with Posits and Resistive RAM by Kartik Prabhu
-
-May 17 - Talk 1: Graph hardware by Mark Jeffrey
-
-May 24 - Talk 1: Halide to hardware design review by Jeff Setter
-         Talk 2: Sparse hardware design review by Kalhan Koul
-
-May 31 - Talk 1: Sparse data reorganization by AJ
-         Talk 2: P&R design review by Jack Melchert
- 
-June 7 - Talk 1: Using FPGAs for emulation by Brianna McColm
-         Talk 2: Analog verification with digital model checkers by Aron and Akshay 
 
 Jun 14 - Affiliates Meeting
-         Talk 1: Sneha
-         Talk 2: GQED by Saranyu Chattopadhyay
+         Talk 1: Biology needs computer architects: Keeping up with genomic-scale data by Sneha Goenka
+         Talk 2: G-QED: Generalized QED pre-silicon verification beyond non-interfering hardware accelerators by Saranyu Chattopadhyay
 
 Jun 21 - Talk 1: Bridging the gap from STA to timing closure by Raj Setaluri
          Talk 2: Bringing up a new technology in mflowgen by Po-Han Chen
 
 Jun 28 - Talk 1: On-device ML for 5G modems by Ankita Nayak
+         Talk 2: Available
+
+Jul 5  - Talk 1: Chris
+         Talk 2: Available
+
+Jul 12 - Affiliates Meeting
+         Talk 1: Deegen: A meta-compiler approach for high performance VMs at low engineering cost by Haoran Xu
          Talk 2: Available
 
 </pre>
@@ -81,6 +74,21 @@ Apr 12 - Affiliates Meeting - Talk 1: Enable Resource-Aware Scheduling for Recon
 Apr 19 - No meeting
 Apr 26 - Discussion on AHA meeting topics
 May 3 - No meeting
+May 10 - Affiliates Meeting
+         Talk 1: Mosaic: An Interoperable Compiler for Tensor Algebra by Manya Bansal
+         Talk 2: MINOTAUR: Enabling Transformer Models at the Edge with Posits and Resistive RAM by Kartik Prabhu
+
+May 17 - Talk 1: Graph hardware by Mark Jeffrey
+
+May 24 - Talk 1: Halide to hardware design review by Jeff Setter
+         Talk 2: Sparse hardware design review by Kalhan Koul
+
+May 31 - Talk 1: Sparse data reorganization by AJ
+         Talk 2: P&R design review by Jack Melchert
+ 
+June 7 - Talk 1: Using FPGAs for emulation by Brianna McColm
+         Talk 2: Analog verification with digital model checkers by Aron and Akshay 
+
 ```
 
 #### Past events - 2022
