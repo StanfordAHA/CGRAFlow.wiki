@@ -29,6 +29,13 @@ Jul 12 - Affiliates Meeting
          Talk 1: Deegen: A meta-compiler approach for high performance VMs at low engineering cost by Haoran Xu
          Talk 2: Available
 
+Jul 19 - Available
+
+Jul 26 - Talk 1: Workload-driven system-level architecture evaluation by Dinesh Gaitonde (AMD)
+         Talk 2: Available
+
+Aug 2 - Talk 1: Chris
+        Talk 2: Available
 </pre>
 
 
