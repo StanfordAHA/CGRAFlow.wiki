@@ -1,6 +1,8 @@
-### Winter 2023
+### Summer 2023
 
-Wed 1:30-3pm in Fujitsu Room 403 in Gates. 
+Wed 1:30-3pm in Gates Building Room 459.
+
+NOTE NEW ROOM for meeting as of Summer 2023, we are going to try room 459 instead of the previous room 403.
 
 NOTE First meeting of each month is usually our monthly affiliates meeting. It uses a different zoom:<br>
 https://stanford.zoom.us/j/96451940327 ... see email and/or ask Eiko for password.
