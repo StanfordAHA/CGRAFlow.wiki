@@ -24,7 +24,7 @@ Jun 21 - Talk 1: Bridging the gap from STA to timing closure by Raj Setaluri
 Jun 28 - Talk 1: On-device ML for 5G modems by Ankita Nayak
          Talk 2: Available
 
-Jul 5  - Talk 1: Chris
+Jul 5  - Talk 1: Building First-Order Energy Modeling Intuition in Computer Architecture Lectures by Chris Torng
          Talk 2: Available
 
 Jul 12 - Affiliates Meeting
