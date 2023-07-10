@@ -14,24 +14,11 @@ See Eiko e-mail for password and more details about alternative ways to join the
 <b>Upcoming</b>
 <pre>
 
-Jun 14 - Affiliates Meeting
-         Talk 1: Biology needs computer architects: Keeping up with genomic-scale data by Sneha Goenka
-         Talk 2: G-QED: Generalized QED pre-silicon verification beyond non-interfering hardware accelerators by Saranyu Chattopadhyay
+Jul 12 - No meeting
 
-Jun 21 - Talk 1: Bridging the gap from STA to timing closure by Raj Setaluri
-         Talk 2: Bringing up a new technology in mflowgen by Po-Han Chen
-
-Jun 28 - Talk 1: On-device ML for 5G modems by Ankita Nayak
-         Talk 2: Available
-
-Jul 5  - Talk 1: Building First-Order Energy Modeling Intuition in Computer Architecture Lectures by Chris Torng
-         Talk 2: Available
-
-Jul 12 - Affiliates Meeting
+Jul 19 - Affiliates Meeting
          Talk 1: Deegen: A meta-compiler approach for high performance VMs at low engineering cost by Haoran Xu
-         Talk 2: Available
-
-Jul 19 - Available
+         Talk 2: Life Post Moore’s Law: The New CAD Frontier by Mark Horowitz
 
 Jul 26 - Talk 1: Workload-driven system-level architecture evaluation by Dinesh Gaitonde (AMD)
          Talk 2: Available
@@ -97,6 +84,19 @@ May 31 - Talk 1: Sparse data reorganization by AJ
  
 June 7 - Talk 1: Using FPGAs for emulation by Brianna McColm
          Talk 2: Analog verification with digital model checkers by Aron and Akshay 
+
+Jun 14 - Affiliates Meeting
+         Talk 1: Biology needs computer architects: Keeping up with genomic-scale data by Sneha Goenka
+         Talk 2: G-QED: Generalized QED pre-silicon verification beyond non-interfering hardware accelerators by Saranyu Chattopadhyay
+
+Jun 21 - Talk 1: Bridging the gap from STA to timing closure by Raj Setaluri
+         Talk 2: Bringing up a new technology in mflowgen by Po-Han Chen
+
+Jun 28 - Talk 1: On-device ML for 5G modems by Ankita Nayak
+         Talk 2: Available
+
+Jul 5  - Talk 1: Building First-Order Energy Modeling Intuition in Computer Architecture Lectures by Chris Torng
+         Talk 2: Available
 
 ```
 
