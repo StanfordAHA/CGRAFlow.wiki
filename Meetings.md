@@ -26,8 +26,7 @@ Aug 30 - Available
 
 Sep 6 - Available
 
-Sep 13 - Talk 1: Accelerating Vision Transformer Applications by Kavya Sreedhar
-         Talk 2: Available
+Sep 13 - Available
 
 Sep 20 - Available
 
