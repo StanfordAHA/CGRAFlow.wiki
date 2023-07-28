@@ -13,23 +13,27 @@ See Eiko e-mail for password and more details about alternative ways to join the
 
 <b>Upcoming</b>
 <pre>
+Aug 2 - Talk 1: An Architecture-VLSI Abstraction for Full-Stack Energy-Aware Design-Space Exploration by Chris Torng
+        Talk 2: Onyx Bring Up Update by Kalhan Koul
 
-Jul 12 - No meeting
+Aug 9 - Available
 
-Jul 19 - Affiliates Meeting
-         Talk 1: Deegen: A meta-compiler approach for high performance VMs at low engineering cost by Haoran Xu
-         Talk 2: Life Post Moore’s Law: The New CAD Frontier by Mark Horowitz
+Aug 16 - Available
 
-Jul 26 - Talk 1: Workload-driven system-level architecture evaluation by Dinesh Gaitonde (AMD)
+Aug 23 - No AHA meeting because of AHA retreat
+
+Aug 30 - Available
+
+Sep 6 - Available
+
+Sep 13 - Talk 1: Accelerating Vision Transformer Applications by Kavya Sreedhar
          Talk 2: Available
 
-Aug 2 - Talk 1: Chris
-        Talk 2: Available
+Sep 20 - Available
+
 </pre>
 
-
 <!-- note: to work correctly, the reminder robot needs the above schedule to be framed by "Upcoming" and "\pre" -->
-
 
 <b>Calendars</b>
 <pre>
@@ -97,6 +101,14 @@ Jun 28 - Talk 1: On-device ML for 5G modems by Ankita Nayak
 
 Jul 5  - Talk 1: Building First-Order Energy Modeling Intuition in Computer Architecture Lectures by Chris Torng
          Talk 2: Available
+
+Jul 12 - No meeting
+
+Jul 19 - Affiliates Meeting
+         Talk 1: Deegen: A meta-compiler approach for high performance VMs at low engineering cost by Haoran Xu
+         Talk 2: Life Post Moore’s Law: The New CAD Frontier by Mark Horowitz
+
+Jul 26 - Talk 1: Workload-driven system-level architecture evaluation by Dinesh Gaitonde (AMD)
 
 ```
 
