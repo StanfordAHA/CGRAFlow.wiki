@@ -28,7 +28,8 @@ Sep 6 - Available
 
 Sep 13 - Available
 
-Sep 20 - Available
+Sep 20 - Talk 1: eDRAM ML Training Chip by Thierry Tambe
+         Talk 2: Available
 
 </pre>
 
