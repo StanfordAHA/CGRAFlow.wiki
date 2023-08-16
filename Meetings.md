@@ -16,13 +16,13 @@ See Eiko e-mail for password and more details about alternative ways to join the
 Aug 2 - Talk 1: An Architecture-VLSI Abstraction for Full-Stack Energy-Aware Design-Space Exploration by Chris Torng
         Talk 2: Onyx Bring Up Update by Kalhan Koul
 
-Aug 9 - Available
+Aug 9 - No meeting
 
-Aug 16 - Available
+Aug 16 - No meeting
 
-Aug 23 - No AHA meeting because of AHA retreat
+Aug 23 - Opal timing closure methodology by Po-Han Chen
 
-Aug 30 - Available
+Aug 30 - AHA retreat
 
 Sep 6 - Available
 
