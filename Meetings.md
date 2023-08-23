@@ -13,14 +13,8 @@ See Eiko e-mail for password and more details about alternative ways to join the
 
 <b>Upcoming</b>
 <pre>
-Aug 2 - Talk 1: An Architecture-VLSI Abstraction for Full-Stack Energy-Aware Design-Space Exploration by Chris Torng
-        Talk 2: Onyx Bring Up Update by Kalhan Koul
-
-Aug 9 - No meeting
-
-Aug 16 - No meeting
-
-Aug 23 - Opal timing closure methodology by Po-Han Chen
+Aug 23 - Talk 1: Opal Timing Closure Methodology by Po-Han Chen
+         Talk 2: Learnings from Edge AI Chip Designs with Applications in Probabilistic and NLP Inference and Training by Thierry Tambe
 
 Aug 30 - AHA retreat
 
@@ -109,6 +103,13 @@ Jul 19 - Affiliates Meeting
          Talk 2: Life Post Moore’s Law: The New CAD Frontier by Mark Horowitz
 
 Jul 26 - Talk 1: Workload-driven system-level architecture evaluation by Dinesh Gaitonde (AMD)
+
+Aug 2 - Talk 1: An Architecture-VLSI Abstraction for Full-Stack Energy-Aware Design-Space Exploration by Chris Torng
+        Talk 2: Onyx Bring Up Update by Kalhan Koul
+
+Aug 9 - No meeting
+
+Aug 16 - No meeting
 
 ```
 
