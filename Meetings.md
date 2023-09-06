@@ -18,7 +18,7 @@ Aug 23 - Talk 1: Opal Timing Closure Methodology by Po-Han Chen
 
 Aug 30 - AHA retreat
 
-Sep 6 - Available
+Sep 6  - Available
 
 Sep 13 - Talk 1: Sparse ML Benchmarks for Opal CGRA by Bo Wun Cheng
          Talk 2: Available
