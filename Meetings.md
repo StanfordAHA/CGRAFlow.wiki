@@ -20,7 +20,8 @@ Aug 30 - AHA retreat
 
 Sep 6 - Available
 
-Sep 13 - Available
+Sep 13 - Talk 1: Sparse ML Benchmarks for Opal CGRA by Bo Wun Cheng
+         Talk 2: Available
 
 Sep 20 - Talk 1: eDRAM ML Training Chip by Thierry Tambe
          Talk 2: Available
