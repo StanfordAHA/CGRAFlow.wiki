@@ -13,13 +13,6 @@ See Eiko e-mail for password and more details about alternative ways to join the
 
 <b>Upcoming</b>
 <pre>
-Aug 23 - Talk 1: Opal Timing Closure Methodology by Po-Han Chen
-         Talk 2: Learnings from Edge AI Chip Designs with Applications in Probabilistic and NLP Inference and Training by Thierry Tambe
-
-Aug 30 - AHA retreat
-
-Sep 6  - Available
-
 Sep 13 - Talk 1: Sparse ML Benchmarks for Opal by Bo Wun Cheng
          Talk 2: Onyx Results Analysis and Issues to Fix in the AHA Compiler and Opal by Kalhan Koul
 
@@ -72,45 +65,35 @@ May 3 - No meeting
 May 10 - Affiliates Meeting
          Talk 1: Mosaic: An Interoperable Compiler for Tensor Algebra by Manya Bansal
          Talk 2: MINOTAUR: Enabling Transformer Models at the Edge with Posits and Resistive RAM by Kartik Prabhu
-
 May 17 - Talk 1: Graph hardware by Mark Jeffrey
-
 May 24 - Talk 1: Halide to hardware design review by Jeff Setter
          Talk 2: Sparse hardware design review by Kalhan Koul
-
 May 31 - Talk 1: Sparse data reorganization by AJ
          Talk 2: P&R design review by Jack Melchert
- 
 June 7 - Talk 1: Using FPGAs for emulation by Brianna McColm
          Talk 2: Analog verification with digital model checkers by Aron and Akshay 
-
 Jun 14 - Affiliates Meeting
          Talk 1: Biology needs computer architects: Keeping up with genomic-scale data by Sneha Goenka
          Talk 2: G-QED: Generalized QED pre-silicon verification beyond non-interfering hardware accelerators by Saranyu Chattopadhyay
-
 Jun 21 - Talk 1: Bridging the gap from STA to timing closure by Raj Setaluri
          Talk 2: Bringing up a new technology in mflowgen by Po-Han Chen
-
 Jun 28 - Talk 1: On-device ML for 5G modems by Ankita Nayak
          Talk 2: Available
-
-Jul 5  - Talk 1: Building First-Order Energy Modeling Intuition in Computer Architecture Lectures by Chris Torng
+Jul  5 - Talk 1: Building First-Order Energy Modeling Intuition in Computer Architecture Lectures by Chris Torng
          Talk 2: Available
-
 Jul 12 - No meeting
-
 Jul 19 - Affiliates Meeting
          Talk 1: Deegen: A meta-compiler approach for high performance VMs at low engineering cost by Haoran Xu
          Talk 2: Life Post Moore’s Law: The New CAD Frontier by Mark Horowitz
-
 Jul 26 - Talk 1: Workload-driven system-level architecture evaluation by Dinesh Gaitonde (AMD)
-
-Aug 2 - Talk 1: An Architecture-VLSI Abstraction for Full-Stack Energy-Aware Design-Space Exploration by Chris Torng
+Aug  2 - Talk 1: An Architecture-VLSI Abstraction for Full-Stack Energy-Aware Design-Space Exploration by Chris Torng
         Talk 2: Onyx Bring Up Update by Kalhan Koul
-
-Aug 9 - No meeting
-
+Aug  9 - No meeting
 Aug 16 - No meeting
+Aug 23 - Talk 1: Opal Timing Closure Methodology by Po-Han Chen
+         Talk 2: Learnings from Edge AI Chip Designs with Applications in Probabilistic and NLP Inference and Training by Thierry Tambe
+Aug 30 - AHA retreat
+Sep  6  - Available
 
 ```
 
