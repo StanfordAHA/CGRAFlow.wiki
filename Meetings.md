@@ -1,6 +1,6 @@
 ### Summer 2023
 
-Wed 1:30-3pm in Gates Building Room 459.
+Wed 1-2:30pm in Gates Building Room 459.
 
 NOTE NEW ROOM for meeting as of Summer 2023, we are going to try room 459 instead of the previous room 403.
 
@@ -18,6 +18,8 @@ Sep 13 - Talk 1: Sparse ML Benchmarks for Opal by Bo Wun Cheng
 
 Sep 20 - Talk 1: eDRAM ML Training Chip by Thierry Tambe
          Talk 2: Available
+
+Sep 27 - Working session: Writing/debugging halide application schedules
 
 </pre>
 
