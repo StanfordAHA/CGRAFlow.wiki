@@ -11,13 +11,10 @@ See Eiko e-mail for password and more details about alternative ways to join the
 
 <b>Upcoming</b>
 <pre>
-Sep 13 - Talk 1: Sparse ML Benchmarks for Opal by Bo Wun Cheng
-         Talk 2: Onyx Results Analysis and Issues to Fix in the AHA Compiler and Opal by Kalhan Koul
+Oct 04 - Monthly Affiliates Meeting
+         Talk 1: EMBER: A 100 MHz, 0.86 mm^2, Multiple-Bits-per-Cell RRAM Macro in 40 nm CMOS with Compact Peripherals and 1.0 pJ/bit Read Circuitry (Akash Levy and Luke Upton)
+         Talk 2: PBA: Percentile-Based Level Allocation for Multiple-Bits-Per-Cell RRAM (Anjiang Wei)
 
-Sep 20 - Talk 1: eDRAM ML Training Chip by Thierry Tambe
-         Talk 2: Available
-
-Sep 27 - Working session: Writing/debugging halide application schedules
 
 </pre>
 
@@ -94,7 +91,13 @@ Aug 23 - Talk 1: Opal Timing Closure Methodology by Po-Han Chen
          Talk 2: Learnings from Edge AI Chip Designs with Applications in Probabilistic and NLP Inference and Training by Thierry Tambe
 Aug 30 - AHA retreat
 Sep  6  - Available
+Sep 13 - Talk 1: Sparse ML Benchmarks for Opal by Bo Wun Cheng
+         Talk 2: Onyx Results Analysis and Issues to Fix in the AHA Compiler and Opal by Kalhan Koul
 
+Sep 20 - Talk 1: eDRAM ML Training Chip by Thierry Tambe
+         Talk 2: Available
+
+Sep 27 - Working session: Writing/debugging halide application schedules
 ```
 
 #### Past events - 2022
