@@ -5,7 +5,7 @@ Wed 1-2:30pm in Gates Building Room 459.
 NOTE First meeting of each month is usually our monthly affiliates meeting. It uses a different zoom:<br>
 https://stanford.zoom.us/j/91319555315 ... see email and/or ask Eiko for password.
 
-Regular zoom regular non-affiliate meetings: <br>
+Regular zoom for regular non-affiliate meetings: <br>
 Join from PC, Mac, Linux, iOS or Android: https://stanford.zoom.us/j/92743153085 <br>
 See Eiko e-mail for password and more details about alternative ways to join the Zoom meeting.
 
