@@ -15,6 +15,7 @@ Oct 04 - Monthly Affiliates Meeting
          Talk 1: EMBER: A 100 MHz, 0.86 mm^2, Multiple-Bits-per-Cell RRAM Macro in 40 nm CMOS with Compact Peripherals and 1.0 pJ/bit Read Circuitry (Akash Levy and Luke Upton)
          Talk 2: PBA: Percentile-Based Level Allocation for Multiple-Bits-Per-Cell RRAM (Anjiang Wei)
 
+Oct 11 - OOPSLA practice talk by Luke Yi
 
 </pre>
 
