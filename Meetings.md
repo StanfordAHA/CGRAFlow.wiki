@@ -17,7 +17,7 @@ Oct 04 - Monthly Affiliates Meeting
 
 Oct 11 - OOPSLA Practice Talk by Luke Yi
 
-Oct 18 - Available
+Oct 18 - No meeting
 
 Oct 25 - Available  
 
