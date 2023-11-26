@@ -11,25 +11,7 @@ See Eiko e-mail for password and more details about alternative ways to join the
 
 <b>Upcoming</b>
 <pre>
-Oct 04 - Monthly Affiliates Meeting
-         Talk 1: EMBER: A 100 MHz, 0.86 mm^2, Multiple-Bits-per-Cell RRAM Macro in 40 nm CMOS with Compact Peripherals and 1.0 pJ/bit Read Circuitry (Akash Levy and Luke Upton)
-         Talk 2: PBA: Percentile-Based Level Allocation for Multiple-Bits-Per-Cell RRAM (Anjiang Wei)
-
-Oct 11 - OOPSLA Practice Talk by Luke Yi
-
-Oct 18 - No meeting
-
-Oct 25 - Available  
-
-Nov 1 - UCIe Overview by Joe Wu (Intel) 
-
-Nov 8 - SystemX Conference
- 
-Nov 15 - Sophia Shao (UC Berkeley)
-
-Nov 22 - No meeting (Thanksgiving)
-
-Nov 29 - Distributed Sparse Computing in Python by Rohan Yadav
+Nov 29 - Distributed Sparse Computing in Python by Rohan Yadav, Managing the Accelerator:  Tensilica’s Extensible ISA & Contemporary Alternatives by Chris Rowen
 
 Dec 6 - Available
 
@@ -119,6 +101,24 @@ Sep 20 - Talk 1: eDRAM ML Training Chip by Thierry Tambe
          Talk 2: Available
 
 Sep 27 - Working session: Writing/debugging halide application schedules
+
+Oct 04 - Monthly Affiliates Meeting
+         Talk 1: EMBER: A 100 MHz, 0.86 mm^2, Multiple-Bits-per-Cell RRAM Macro in 40 nm CMOS with Compact Peripherals and 1.0 pJ/bit Read Circuitry (Akash Levy and Luke Upton)
+         Talk 2: PBA: Percentile-Based Level Allocation for Multiple-Bits-Per-Cell RRAM (Anjiang Wei)
+
+Oct 11 - OOPSLA Practice Talk by Luke Yi
+
+Oct 18 - No meeting
+
+Oct 25 - Available  
+
+Nov 1 - UCIe Overview by Joe Wu (Intel) 
+
+Nov 8 - SystemX Conference
+ 
+Nov 15 - Sophia Shao (UC Berkeley)
+
+Nov 22 - No meeting (Thanksgiving)
 ```
 
 #### Past events - 2022
