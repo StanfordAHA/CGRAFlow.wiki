@@ -11,11 +11,11 @@ See Eiko e-mail for password and more details about alternative ways to join the
 
 <b>Upcoming</b>
 <pre>
-Nov 29 - Distributed Sparse Computing in Python by Rohan Yadav, Managing the Accelerator:  Tensilica’s Extensible ISA & Contemporary Alternatives by Chris Rowen
+Nov 29 - Distributed Sparse Computing in Python by Rohan Yadav, Automating Processor Design: Tensilica Technology and History by Chris Rowen
 
 Dec 6 - Affiliates Meeting
     Talk 1: LLM-aided verification
-    Talk 2: TBD
+    Talk 2: Opal architecture
 
 Dec 13 - Quantum compilation by Ritvik Sharma
 
