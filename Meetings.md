@@ -11,7 +11,7 @@ See Eiko e-mail for password and more details about alternative ways to join the
 
 <b>Upcoming</b>
 <pre>
-Nov 29 - Distributed Sparse Computing in Python by Rohan Yadav, Automating Processor Design: Tensilica Technology and History by Chris Rowen
+Nov 29 - Automating Processor Design: Tensilica Technology and History by Chris Rowen and Distributed Sparse Computing in Python by Rohan Yadav
 
 Dec 6 - Affiliates Meeting
     Talk 1: LLM-aided verification
