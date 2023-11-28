@@ -11,15 +11,17 @@ See Eiko e-mail for password and more details about alternative ways to join the
 
 <b>Upcoming</b>
 <pre>
-Nov 29 - Automating Processor Design: Tensilica Technology and History by Chris Rowen and Distributed Sparse Computing in Python by Rohan Yadav
+Nov 29 - Talk 1: Automating Processor Design: Tensilica Technology and History by Chris Rowen 
+         Talk 2: Distributed Sparse Computing in Python by Rohan Yadav
 
 Dec 6 - Affiliates Meeting
-    Talk 1: LLM-aided verification
-    Talk 2: Opal architecture
+         Talk 1: LLM-aided verification
+         Talk 2: Opal architecture
 
-Dec 13 - Quantum compilation by Ritvik Sharma
+Dec 13 - Talk 1: Quantum compilation by Ritvik Sharma
+         Talk 2: Top-down SoC integration by Abhilash Chittala
 
-Dec 20 - Available
+Dec 20 - Cancelled
 
 </pre>
 
