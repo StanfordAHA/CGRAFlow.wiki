@@ -19,7 +19,7 @@ Dec 6 - Affiliates Meeting
          Talk 2: Opal architecture
 
 Dec 13 - Talk 1: Quantum compilation by Ritvik Sharma
-         Talk 2: Top-down SoC integration by Abhilash Chittala
+         Talk 2: Developing the iibab app (If it's been asked before) for USC chips class by Yaoyue Wang
 
 Dec 20 - Cancelled
 
