@@ -1,6 +1,8 @@
 ### Autumn 2023
 
-Wed 1-2:30pm in Gates Building Room 459.
+Wed 1-2:30pm in Gates Building Room 304 (updated for winter quarter 2024).
+
+(Note: Jan 10 affiliates meeting will begin at 1:30 pm and run for one hour only!)
 
 NOTE First meeting of each month is usually our monthly affiliates meeting. It uses a different zoom:<br>
 https://stanford.zoom.us/j/91319555315 ... see email and/or ask Eiko for password.
@@ -11,18 +13,8 @@ See Eiko e-mail for password and more details about alternative ways to join the
 
 <b>Upcoming</b>
 <pre>
-Nov 29 - Talk 1: Automating Processor Design: Tensilica Technology and History by Chris Rowen 
-         Talk 2: Distributed Sparse Computing in Python by Rohan Yadav
-
-Dec 6 - Affiliates Meeting
-         Talk 1: LLM-aided verification
-         Talk 2: Opal architecture
-
-Dec 13 - Talk 1: Quantum compilation by Ritvik Sharma
-         Talk 2: Developing the iibab app (If it's been asked before) for USC chips class by Yaoyue Wang
-
-Dec 20 - Cancelled
-
+Jan 10 - 8-bit Transformer Inference and Fine-tuning for Edge Accelerators by Jeffrey Yu
+         Note: This meeting starts at 1:30 instead of 1:00
 </pre>
 
 <!-- note: to work correctly, the reminder robot needs the above schedule to be framed by "Upcoming" and "\pre" -->
