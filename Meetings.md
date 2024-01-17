@@ -12,7 +12,6 @@ See Eiko e-mail for password and more details about alternative ways to join the
 <b>Upcoming</b>
 <pre>
 Jan 10 - (Affiliates meeting) 8-bit Transformer Inference and Fine-tuning for Edge Accelerators by Jeffrey Yu 
-         Note: This meeting starts at 1:30 instead of 1:00
 Jan 17 - No meeting
 Jan 24 - Opal physical design in Intel 16 - Review and current challenges by Po-Han Chen
 Jan 31 - Available
