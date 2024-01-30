@@ -1,6 +1,6 @@
 ### Winter 2023
 
-Wed 1:30-2:30pm in Gates Building Room 304 (updated for winter quarter 2024).
+Wed 1:30-2:30pm in Gates Building Room 459 (updated again for winter quarter 2024).
 
 NOTE First meeting of each month is usually our monthly affiliates meeting. It uses a different zoom:<br>
 https://stanford.zoom.us/j/91319555315 ... see email and/or ask Eiko for password.
