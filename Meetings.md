@@ -15,7 +15,7 @@ Jan 10 - (Affiliates meeting) 8-bit Transformer Inference and Fine-tuning for Ed
 Jan 17 - No meeting
 Jan 24 - Opal physical design in Intel 16 - Review and current challenges by Po-Han Chen
 Jan 31 - Available
-Feb 7 - (Affiliates meeting) Available
+Feb 7 - (Affiliates meeting) Memory Consistency Model-Aware Cache Coherence for Heterogeneous Shared Memory Systems by Rachel Cleaveland
 Feb 14 - Available
 Feb 21 - Available
 Feb 28 - Available
