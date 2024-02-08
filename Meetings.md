@@ -23,7 +23,7 @@ Mar 6 - (Affiliates meeting) Post-silicon results of eDRAM ML training chip by T
 Mar 13 - Available
 Mar 20 - Top design integration flow for chip class by Chris Torng
 Mar 27 - Available
-Apr 3 - Verified quantized neural networks
+Apr 3 - (Affiliates meeting) Verified quantized neural networks
 </pre>
 
 <!-- note: to work correctly, the reminder robot needs the above schedule to be framed by "Upcoming" and "\pre" -->
