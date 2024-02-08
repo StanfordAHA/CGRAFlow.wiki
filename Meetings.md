@@ -17,7 +17,7 @@ Jan 24 - Opal physical design in Intel 16 - Review and current challenges by Po-
 Jan 31 - Available
 Feb 7 - (Affiliates meeting) Memory Consistency Model-Aware Cache Coherence for Heterogeneous Shared Memory Systems by Rachel Cleaveland
 Feb 14 - Available
-Feb 21 - Available
+Feb 21 - Research ideas for center
 Feb 28 - Available
 Mar 6 - (Affiliates meeting) Post-silicon results of eDRAM ML training chip by Thierry Tambe
 Mar 13 - Available
