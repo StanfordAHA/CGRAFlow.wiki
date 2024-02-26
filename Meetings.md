@@ -18,12 +18,10 @@ Jan 31 - Available
 Feb 7 - (Affiliates meeting) Memory Consistency Model-Aware Cache Coherence for Heterogeneous Shared Memory Systems by Rachel Cleaveland
 Feb 14 - Available
 Feb 21 - Research ideas for center
-Feb 28 - Available
 Mar 6 - (Affiliates meeting) Post-silicon results of eDRAM ML training chip by Thierry Tambe
-Mar 13 - Available
 Mar 20 - Top design integration flow for chip class by Chris Torng
-Mar 27 - Available
 Apr 3 - (Affiliates meeting) Verified quantized neural networks
+Apr 17 - Rewrite rule set generation by Caleb Terrill
 </pre>
 
 <!-- note: to work correctly, the reminder robot needs the above schedule to be framed by "Upcoming" and "\pre" -->
