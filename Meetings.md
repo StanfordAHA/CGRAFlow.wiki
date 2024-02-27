@@ -18,7 +18,7 @@ Jan 31 - Available
 Feb 7 - (Affiliates meeting) Memory Consistency Model-Aware Cache Coherence for Heterogeneous Shared Memory Systems by Rachel Cleaveland
 Feb 14 - Available
 Feb 21 - Research ideas for center
-Mar 6 - (Affiliates meeting) Post-silicon results of eDRAM ML training chip by Thierry Tambe
+Mar 6 - (Affiliates meeting) A 64.5 TFLOPS/W SoC for Edge AI Training with Activation Rematerialization, Spatial-Invariant 2D Block Floating-Point, and In-Place Transpose by Thierry Tambe
 Mar 20 - Top design integration flow for chip class by Chris Torng
 Apr 3 - (Affiliates meeting) Verified quantized neural networks
 Apr 17 - Rewrite rule set generation by Caleb Terrill
