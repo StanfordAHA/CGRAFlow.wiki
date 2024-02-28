@@ -13,7 +13,8 @@ See Eiko e-mail for password and more details about alternative ways to join the
 <pre>
 Feb 21 - Research ideas for center
 Feb 28 - No meeting
-Mar 6 - (Affiliates meeting) A 64.5 TFLOPS/W SoC for Edge AI Training with Activation Rematerialization, Spatial-Invariant 2D Block Floating-Point, and In-Place Transpose by Thierry Tambe
+Mar 6 - (Affiliates meeting) A 64.5 TFLOPS/W SoC for Edge AI Training with Activation Rematerialization, 
+         Spatial-Invariant 2D Block Floating-Point, and In-Place Transpose by Thierry Tambe
 Mar 20 - Top design integration flow for chip class by Chris Torng
 Apr 3 - (Affiliates meeting) Verified quantized neural networks
 Apr 17 - Rewrite rule set generation by Caleb Terrill
@@ -46,7 +47,8 @@ Jan 10 - (Affiliates meeting) 8-bit Transformer Inference and Fine-tuning for Ed
 Jan 17 - No meeting
 Jan 24 - Opal physical design in Intel 16 - Review and current challenges by Po-Han Chen
 Jan 31 - Available
-Feb 7 - (Affiliates meeting) Memory Consistency Model-Aware Cache Coherence for Heterogeneous Shared Memory Systems by Rachel Cleaveland
+Feb 7 - (Affiliates meeting) Memory Consistency Model-Aware Cache Coherence for
+         Heterogeneous Shared Memory Systems by Rachel Cleaveland
 Feb 14 - Available
 ```
 #### Past events - 2023
@@ -59,15 +61,17 @@ Feb 8 - Affiliates meeting: Jack Melchert on Verified Agile Hardware; Mark Horow
 Feb 15 - No meeting
 Feb 22 - Sneha
 Mar 1 - Smart components (Caleb)
-Mar 8 - Affiliates meeting: Jin Yang (Intel) on A Scalable Formal Approach for Correctness-Assured Hardware Design; Yu-Neng Wang on Agile Application-Centric Design of Reconfigurable Analog Circuits
+Mar 8 - Affiliates meeting: Jin Yang (Intel) on A Scalable Formal Approach for Correctness-Assured Hardware Design;
+        Yu-Neng Wang on Agile Application-Centric Design of Reconfigurable Analog Circuits
 Mar 15 - No meeting
 Mar 22 - Jack and Olivia: ASPLOS practice talks
 Mar 29 - Spring break
-Apr 5 - No meeting
-Apr 12 - Affiliates Meeting - Talk 1: Enable Resource-Aware Scheduling for Reconfigurable Hardware Accelerators by Qiaoyi Liu, Talk 2: Complete Rewrite Rule Set Generation Using SMT by Ross Daly
+Apr  5 - No meeting
+Apr 12 - Affiliates Meeting - Talk 1: Enable Resource-Aware Scheduling for Reconfigurable Hardware Accelerators by Qiaoyi Liu
+         Talk 2: Complete Rewrite Rule Set Generation Using SMT by Ross Daly
 Apr 19 - No meeting
 Apr 26 - Discussion on AHA meeting topics
-May 3 - No meeting
+May  3 - No meeting
 May 10 - Affiliates Meeting
          Talk 1: Mosaic: An Interoperable Compiler for Tensor Algebra by Manya Bansal
          Talk 2: MINOTAUR: Enabling Transformer Models at the Edge with Posits and Resistive RAM by Kartik Prabhu
@@ -131,14 +135,18 @@ Nov 22 - No meeting (Thanksgiving)
 ```
 05 Jan - First meeting of 2022
 12 Jan - Winter Goals (Everyone presenting)
-19 Jan - Talk 1: DISTAL: The distributed tensor algebra compiler (Rohan Yadav), Talk 2: Discussion on CGRA memories with a ready/valid interface (Qiaoyi Liu, Max Strange, Taeyoung Kong)
+19 Jan - Talk 1: DISTAL: The distributed tensor algebra compiler (Rohan Yadav),
+         Talk 2: Discussion on CGRA memories with a ready/valid interface (Qiaoyi Liu, Max Strange, Taeyoung Kong)
 26 Jan - Talk 1: Smart component demonstration on Onyx (Lenny), Talk 2: Available
 02 Feb - Available
-09 Feb - Affiliates meeting. Talk 1: Amber architecture and results (Kathleen Feng), Talk 2: Automatic pipelining for CGRAs - Techniques, analysis and future directions (Jack Melchert) 
+09 Feb - Affiliates meeting. Talk 1: Amber architecture and results (Kathleen Feng),
+         Talk 2: Automatic pipelining for CGRAs - Techniques, analysis and future directions (Jack Melchert) 
 16 Feb - Onyx Magma Update Hackathon
-23 Feb - Talk 1: Global buffer power optimizations and DPR improvements (Taeyoung, Kalhan), Talk 2: GOMACTech practice talk (Ross)
+23 Feb - Talk 1: Global buffer power optimizations and DPR improvements (Taeyoung, Kalhan),
+         Talk 2: GOMACTech practice talk (Ross)
 02 Mar - Affiliates meeting. Talk 1: Sara Achour, Talk 2: Fuzzing SMT Solvers (Aina Niemetz)
-09 Mar - Talk 1: CGRA DSE for Onyx including PE, MEM and interconnect exploration (Po-Han), Talk 2: Memory hardware with sparsity support (Max)
+09 Mar - Talk 1: CGRA DSE for Onyx including PE, MEM and interconnect exploration (Po-Han),
+         Talk 2: Memory hardware with sparsity support (Max)
 Mar 30 - Spring quarter goals meeting
 Apr 6 (Affiliates meeting) -
     Talk 1: Use of MLIR in magma (Raj, Ross, Lenny) 
@@ -155,7 +163,8 @@ May 25 -
     Talk 1: Stream abstractions (Pat)
     Talk 2: Dense memory tile optimizations (Jake)
 June 1 (Affiliates Meeting) - 
-    Talk 1: Algorithms, Architectures, and Silicon for Accurate and Energy-Efficient Natural Language Processing (Thierry Tambe, Harvard University)
+    Talk 1: Algorithms, Architectures, and Silicon for Accurate and Energy-Efficient
+            Natural Language Processing (Thierry Tambe, Harvard University)
 June 8 - 
     Talk 1: Amber VLSI practice talk (Alex)
 June 29 -
@@ -179,21 +188,24 @@ Aug 10 -
 Aug 17 - No meeting
 Aug 24 - AHA Retreat
 Aug 31 - No meeting
-Sep 7 - Design review of each onyx component (PE, pond, dense MEM, sparse MEM, GLB, GLC, SoC) in terms of features, functional verification/unit tests, timing, area, power) - Onyx Team
+Sep  7 - Design review of each onyx component (PE, pond, dense MEM, sparse MEM, GLB, GLC, SoC)
+         in terms of features, functional verification/unit tests, timing, area, power) - Onyx Team
 Sep 14 - No meeting
 Sep 21 - PEak tutorial (Caleb)
 Sep 28 - IIBAB: If it has been asked before (Chris)
-Oct 5 - Affiliates meeting - Hardware and software for sparse ML (Fred), Summary of the PCAST report on Revitalizing the U.S. Semiconductor Ecosystem (Priyanka)
+Oct  5 - Affiliates meeting - Hardware and software for sparse ML (Fred), Summary of the
+         PCAST report on Revitalizing the U.S. Semiconductor Ecosystem (Priyanka)
 Oct 12 - FMCAD practice talk (Ross), Unified Buffer vs PolyEDDO (Qiaoyi)
 Oct 19 - Sparsity support in Oynx (Max)
 Oct 26 - Optimization in SMT solving (Nestan)
-Nov 2 - Onyx tapeout review (Chris and the tapeout team), Brainstorming for the next AHA chip and tools
-Nov 9 - Talks by Qualcomm (1) SOC design lifecycle at Qualcomm (Madan) (2) ML Assisted SOC design (Rajeev) 
+Nov  2 - Onyx tapeout review (Chris and the tapeout team), Brainstorming for the next AHA chip and tools
+Nov  9 - Talks by Qualcomm (1) SOC design lifecycle at Qualcomm (Madan) (2) ML Assisted SOC design (Rajeev) 
 Nov 16 - No AHA meeting. Please attend the SystemX fall conference.
 Nov 23 - No AHA meeting due to Thanksgiving
 Nov 30 - Brainstorming for next chip
 Dec 07 - Next chip discussion continued
-Dec 14 - Affiliates meeting: SpDISTAL: Compiling Distributed Sparse Tensor Computations (Rohan Yadav), DALA: Distribution-Agnostic Level Allocation for Multiple Bits-Per-Cell RRAM​ (Anjiang Wei)
+Dec 14 - Affiliates meeting: SpDISTAL: Compiling Distributed Sparse Tensor Computations (Rohan Yadav),
+         DALA: Distribution-Agnostic Level Allocation for Multiple Bits-Per-Cell RRAM​ (Anjiang Wei)
 Dec 21 - No AHA meeting due to winter break. Will regroup on Jan 11.
 ```
 #### Past events - 2021
