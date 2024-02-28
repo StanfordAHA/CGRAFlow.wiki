@@ -11,13 +11,8 @@ See Eiko e-mail for password and more details about alternative ways to join the
 
 <b>Upcoming</b>
 <pre>
-Jan 10 - (Affiliates meeting) 8-bit Transformer Inference and Fine-tuning for Edge Accelerators by Jeffrey Yu 
-Jan 17 - No meeting
-Jan 24 - Opal physical design in Intel 16 - Review and current challenges by Po-Han Chen
-Jan 31 - Available
-Feb 7 - (Affiliates meeting) Memory Consistency Model-Aware Cache Coherence for Heterogeneous Shared Memory Systems by Rachel Cleaveland
-Feb 14 - Available
 Feb 21 - Research ideas for center
+Feb 28 - No meeting
 Mar 6 - (Affiliates meeting) A 64.5 TFLOPS/W SoC for Edge AI Training with Activation Rematerialization, Spatial-Invariant 2D Block Floating-Point, and In-Place Transpose by Thierry Tambe
 Mar 20 - Top design integration flow for chip class by Chris Torng
 Apr 3 - (Affiliates meeting) Verified quantized neural networks
@@ -45,7 +40,15 @@ Su Mo Tu We Th Fr Sa    Su Mo Tu We Th Fr Sa    Su Mo Tu We Th Fr Sa
 (https://registrar.stanford.edu)/academic-calendar)
 
 ### Past Events
-
+#### Past events - 2024
+```
+Jan 10 - (Affiliates meeting) 8-bit Transformer Inference and Fine-tuning for Edge Accelerators by Jeffrey Yu 
+Jan 17 - No meeting
+Jan 24 - Opal physical design in Intel 16 - Review and current challenges by Po-Han Chen
+Jan 31 - Available
+Feb 7 - (Affiliates meeting) Memory Consistency Model-Aware Cache Coherence for Heterogeneous Shared Memory Systems by Rachel Cleaveland
+Feb 14 - Available
+```
 #### Past events - 2023
 ```
 Jan 11 - Affiliates meeting: Talk 1 - Cascade: An Application Pipeline Tool for CGRAs (Jack Melchert, Yuchen Mei), Talk 2 - Available
