@@ -19,6 +19,7 @@ Mar 20 - Top design integration flow for chip class by Chris Torng
 Apr 3 - (Affiliates meeting) Verified quantized neural networks
 Apr 10 - Vision transformer inference (ISPASS practice talk) by Kavya Shreedhar
 Apr 17 - Rewrite rule set generation by Caleb Terrill
+May 1 - Dynamic Reflexive Tiling (DRT/TacTile) and TeAAL by Nandeeka Divya Nayak and Toluwanimi Odemuyiwa
 </pre>
 
 <!-- note: to work correctly, the reminder robot needs the above schedule to be framed by "Upcoming" and "\pre" -->
