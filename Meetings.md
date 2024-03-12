@@ -17,7 +17,7 @@ Mar 6 - (Affiliates meeting) A 64.5 TFLOPS/W SoC for Edge AI Training with Activ
          Spatial-Invariant 2D Block Floating-Point, and In-Place Transpose by Thierry Tambe
 Mar 20 - Top design integration flow for chip class by Chris Torng
 Apr 3 - (Affiliates meeting) Verified quantized neural networks
-Apr 10 - Vision transformer inference (ISPASS practice talk) by Kavya Shreedhar
+Apr 10 - Vision transformer inference (ISPASS practice talk) by Kavya Sreedhar
 Apr 17 - Rewrite rule set generation by Caleb Terrill
 May 1 - Extended Einsums: Domain-Specific Kernels in the Language of Tensor Algebra by Nandeeka Divya Nayak and Toluwanimi Odemuyiwa
 </pre>
