@@ -11,7 +11,7 @@ See Eiko e-mail for password and more details about alternative ways to join the
 
 <b>Upcoming</b>
 <pre>
-Apr 3 - (Affiliates meeting) Towards Efficient Verification of Quantized Neural Networks
+Apr 3 - (Affiliates meeting) Towards Efficient Verification of Quantized Neural Networks Pei Huang
 Apr 17 - Rewrite rule set generation by Caleb Terrill
 Apr 24 - Vision transformer inference (ISPASS practice talk) by Kavya Sreedhar
 May 1 - Extended Einsums: Domain-Specific Kernels in the Language of Tensor Algebra by Nandeeka Divya Nayak and Toluwanimi Odemuyiwa
