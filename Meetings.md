@@ -11,10 +11,7 @@ See Eiko e-mail for password and more details about alternative ways to join the
 
 <b>Upcoming</b>
 <pre>
-Apr 3 - (Affiliates meeting) Towards Efficient Verification of Quantized Neural Networks Pei Huang
-Apr 10 - Vision transformer inference (ISPASS practice talk) by Kavya Sreedhar
-Apr 17 - Rewrite rule set generation by Caleb Terrill
-May 1 - Extended Einsums: Domain-Specific Kernels in the Language of Tensor Algebra by Nandeeka Divya Nayak and Toluwanimi Odemuyiwa
+May 8 (Affiliates mtg) Domain-Specific Software, Hardware, and their Composition by Fredrik Kjoelstad
 </pre>
 
 <!-- note: to work correctly, the reminder robot needs the above schedule to be framed by "Upcoming" and "\pre" -->
@@ -52,6 +49,10 @@ Feb 28 - No meeting
 Mar 6 - (Affiliates meeting) A 64.5 TFLOPS/W SoC for Edge AI Training with Activation Rematerialization, 
          Spatial-Invariant 2D Block Floating-Point, and In-Place Transpose by Thierry Tambe
 Mar 20 - Top design integration flow for chip class by Chris Torng
+Apr 3 - (Affiliates meeting) Towards Efficient Verification of Quantized Neural Networks Pei Huang
+Apr 10 - Vision transformer inference (ISPASS practice talk) by Kavya Sreedhar
+Apr 17 - Rewrite rule set generation by Caleb Terrill
+May 1 - Extended Einsums: Domain-Specific Kernels in the Language of Tensor Algebra by Nandeeka Divya Nayak and Toluwanimi Odemuyiwa
 ```
 #### Past events - 2023
 ```
