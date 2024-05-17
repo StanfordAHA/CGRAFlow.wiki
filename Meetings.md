@@ -13,6 +13,7 @@ See Eiko e-mail for password and more details about alternative ways to join the
 <pre>
 May 8 (Affiliates mtg) Domain-Specific Software, Hardware, and their Composition by Fredrik Kjoelstad
 May 22 VLSI Practice Talk by Kalhan Koul
+June 5 Faster Algorithms for Automated Reasoning and LLM Programs by Ying Sheng
 June 19 Sunil Sudhakaran
 July 10 Alex Carsello
 </pre>
