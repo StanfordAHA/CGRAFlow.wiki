@@ -11,9 +11,6 @@ See Eiko e-mail for password and more details about alternative ways to join the
 
 <b>Upcoming</b>
 <pre>
-May 8 (Affiliates mtg) Domain-Specific Software, Hardware, and their Composition by Fredrik Kjoelstad
-May 22 VLSI Practice Talk by Kalhan Koul
-June 5 Faster Algorithms for LLM Inference and Serving by Ying Sheng
 June 19 Sunil Sudhakaran
 July 10 Alex Carsello
 </pre>
@@ -57,6 +54,9 @@ Apr 3 - (Affiliates meeting) Towards Efficient Verification of Quantized Neural 
 Apr 10 - Vision transformer inference (ISPASS practice talk) by Kavya Sreedhar
 Apr 17 - Rewrite rule set generation by Caleb Terrill
 May 1 - Extended Einsums: Domain-Specific Kernels in the Language of Tensor Algebra by Nandeeka Divya Nayak and Toluwanimi Odemuyiwa
+May 8 (Affiliates mtg) Domain-Specific Software, Hardware, and their Composition by Fredrik Kjoelstad
+May 22 VLSI Practice Talk by Kalhan Koul
+June 5 Faster Algorithms for LLM Inference and Serving by Ying Sheng
 ```
 #### Past events - 2023
 ```
