@@ -12,7 +12,6 @@ See Eiko e-mail for password and more details about alternative ways to join the
 <b>Upcoming</b>
 <pre>
 June 19 Sunil Sudhakaran
-July 10 Alex Carsello
 </pre>
 
 <!-- note: to work correctly, the reminder robot needs the above schedule to be framed by "Upcoming" and "\pre" -->
