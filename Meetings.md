@@ -11,7 +11,7 @@ See Eiko e-mail for password and more details about alternative ways to join the
 
 <b>Upcoming</b>
 <pre>
-July 3rd - Applications of Discrete Optimization Techniques to Solve Assorted Hardware Design Problems by Sunil Sudhakaran
+July 10th - Applications of Discrete Optimization Techniques to Solve Assorted Hardware Design Problems by Sunil Sudhakaran
 </pre>
 
 <!-- note: to work correctly, the reminder robot needs the above schedule to be framed by "Upcoming" and "\pre" -->
