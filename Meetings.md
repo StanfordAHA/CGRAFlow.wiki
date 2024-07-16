@@ -11,7 +11,6 @@ See Eiko e-mail for password and more details about alternative ways to join the
 
 <b>Upcoming</b>
 <pre>
-July 10th - Applications of Discrete Optimization Techniques to Solve Assorted Hardware Design Problems by Sunil Sudhakaran
 </pre>
 
 <!-- note: to work correctly, the reminder robot needs the above schedule to be framed by "Upcoming" and "\pre" -->
@@ -56,6 +55,7 @@ May 1 - Extended Einsums: Domain-Specific Kernels in the Language of Tensor Alge
 May 8 (Affiliates mtg) Domain-Specific Software, Hardware, and their Composition by Fredrik Kjoelstad
 May 22 VLSI Practice Talk by Kalhan Koul
 June 5 Faster Algorithms for LLM Inference and Serving by Ying Sheng
+July 10th - Applications of Discrete Optimization Techniques to Solve Assorted Hardware Design Problems by Sunil Sudhakaran
 ```
 #### Past events - 2023
 ```
